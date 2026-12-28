@@ -3,6 +3,7 @@
 Dear user,
 Welcome to Sleepy_Thespian's Skyscrapersim GitHub repo!
 Here, you'll find anything and everything I publish for Skyscrapersim. I'll try including links to download data for my stuff when I release updates. All of my builds require Skyscrapersim 2.1 Alpha or later and Lift Excelsior Integration Project as all of my buildings are made using NewBuild which is part of that.
+If your build says "Skyscraper 2.0.3", please update to the latest 2.1 Alpha build. If it says "Skyscraper 2.1 Alpha", you are already on the correct build.
 Whether you found me via Discord, or on google when looking for more custom buildings for Skyscrapersim, I'm glad you're here.
 
 ## TO DOWNLOAD BUILDINGS FROM HERE:  
