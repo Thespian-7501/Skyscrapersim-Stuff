@@ -40,3 +40,7 @@ C = Dev Cycle, where 0 means early development, 1 means basics are complete but 
 i = Increment of release in current cycle.  
 A = Alpha tag.
 _P = Patch number. Used mostly in dev builds, but may be used in live releases on Skyscraper forum for hotfixes.
+
+## Dependencies:
+-Skyscrapersim 2.1 Alpha
+-LiftExcelsior NewBuild version 5A
