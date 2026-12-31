@@ -1,0 +1,445 @@
+#FERRARI
+NB_SignDefine(Used_Skateboards, UsedSkateboardsSign)
+<floors 0 to 1>
+	NB_FloorTexture(Tile5)
+	NB_CeilingTexture(Ceiling)
+	NB_WindowsTexture(WindowsC)
+	if[%floor% = 0]	NB_WindowsTexture(WindowsInt)
+	NB_RoofTexture(Grey2)
+	NB_TrimTexture(Trim6)
+	NB_DoorTexture(Door6)
+	NB_CladdingTexture(TrussPlate2)
+	NB_WallTexture(Wall2)
+	NB_Build(-345, 25, -195, 125)
+
+	NB_Cladding(-345, 25, -295, 25, false)	
+	#NB_Cladding(-295, 25, -295, 125, true)	
+	NB_Cladding(-195, 25, -195, 125, true)	
+	NB_Cladding(-345, 25, -345, 125, false)	
+	NB_Cladding(-295, 25, -295, 125, false)	
+	NB_Cladding(-345, 125, -195, 125, true)	
+	NB_Cladding(-345, 75, -195, 75, false)	
+	if[%floor% = 1] NB_CladdingTexture(Red)
+	NB_InterfloorCladding(-295, 25, -195, 25, false)
+
+	NB_ColumnTexture(Red)	
+	NB_Columns(-295, 25, 5, 3, 25, false)
+
+	if[%floor% = 0] NB_Portico(-245, 20, -270, 25)
+	if[%floor% = 0] NB_SlidingDoor(-257.5, 25, 2, front, true)
+
+	if[%floor% = 0] NB_WallDecor(-282.5, 24.77, front, 0,  FerrariDealerSign, 6.25, 2, 11)
+	if[%floor% = 0] NB_WallDecor(-257.5, 20, front, 0,  FerrariDealerSign, 6.25, 2, 11)
+	if[%floor% = 0] NB_WallDecor(-232.5, 24.77, front, 0,  FerrariDealerSign, 6.25, 2, 11)
+	if[%floor% = 0] NB_WallDecor(-207.5, 24.77, front, 0,  FerrariDealerSign, 6.25, 2, 11)
+
+	NB_Atrium(-295+0.01, 75+0.01, -195-0.01, 125-0.01, true, true, true, true, 0, 1, false)
+	if[%floor% = 0] NB_Path(-295, 75, -195, 125)
+
+	NB_Path(-270, 75, -295, 55)
+	NB_TrimTexture(Trim4)
+	NB_Wall(-270.5, 74, -270.5, 52)
+	NB_Wall(-270.5, 55, -295, 55)
+
+	NB_DoorTexture(Door4)
+	if[%floor% = 0] NB_Shutter(-210, 125, 18.75, false)
+	if[%floor% = 0] NB_Shutter(-240, 125, 18.75, false)
+	if[%floor% = 0] NB_Door(-225, 125, 1, back, right)
+	if[%floor% = 0] NB_Door(-265, 75, 1, back, right)
+	if[%floor% = 0] NB_Door(-280, 75, 1, back, right)
+	if[%floor% = 0]	NB_WindowsTexture(WindowsC)
+	if[%floor% = 0] NB_Window(-265, 125, 12.5, back)
+	if[%floor% = 0] NB_Window(-285, 125, 12.5, back)
+	if[%floor% = 1] NB_OpenableWindow(-310, 25, 12.5, front)
+	if[%floor% = 1] NB_OpenableWindow(-335, 25, 12.5, front)
+	if[%floor% = 0] NB_Opening(-345, 110, 12.5, true, true)
+	NB_DoorTexture(Door9)
+	if[%floor% = 0] NB_Door(-345, 110, 2, right)
+	NB_TrimTexture(Trim6)
+	NB_DoorTexture(Door6)
+
+	NB_WallTexture(Trim6)
+	NB_Wall(-323.25, 105, -295, 105)
+	NB_Wall(-323.25, 91.25, -323.25, 75)
+	NB_Wall(-323.25, 105, -323.25, 101.24)
+	NB_Wall(-295.3, 105, -295.3, 125)
+	NB_GlassWall(-332.16, 124.78, -332.16, 108.75)
+	NB_DoorTexture(Door3)
+	NB_Door(-332.16, 112.5, 1, left, left)
+
+	NB_Decor(-304.5, 120, back, 0,  Skateboards, Mirror, 6.25, 6, 2.5)
+	NB_Decor(-304.5, 120, front, 0,  Skateboards, Mirror, 6.25, 6, 2.5)
+	NB_Decor(-304.5-12.5, 120, back, 0,  Skateboards, Mirror, 6.25, 6, 2.5)
+	NB_Decor(-304.5-12.5, 120, front, 0,  Skateboards, Mirror, 6.25, 6, 2.5)
+	NB_Decor(-304.5, 112, back, 0,  Skateboards, Mirror, 6.25, 6, 2.5)
+	NB_Decor(-304.5, 112, front, 0,  Skateboards, Mirror, 6.25, 6, 2.5)
+	NB_Decor(-304.5-12.5, 112, back, 0,  Skateboards, Mirror, 6.25, 6, 2.5)
+	NB_Decor(-304.5-12.5, 112, front, 0,  Skateboards, Mirror, 6.25, 6, 2.5)
+
+	if[%floor% = 1] NB_Sign(-332.16, 112.5, left, UsedSkateboardsSign, 9)
+
+	if[%floor% = 0] NB_ShopTill(-340.5, 118.5, front, Trim6)
+	if[%floor% = 0] NB_WallDecor(-338.67, 124.78, front, 0,  AlansSkateSign, 5, 2, 5)
+	if[%floor% = 0] NB_WallDecor(-323.25, 86, left, 0,  OTReceptionSign, 5, 2, 5)
+	#if[%floor% = 0] NB_WallDecor(-333.75, 105, left, 0,  OTSign, 5, 2, 9)
+	if[%floor% = 0] NB_WallDecor(-345.22, 90, left, 0,  OTSign, 5, 2, 9)
+
+	NB_PathTexture(Carpet2)
+	NB_Path(-345, 125, -295, 75)
+	NB_PathTexture(TileBlue)
+	if[%floor% = 0] NB_Path(-295, 25, -345, 75)
+
+	NB_TrimTexture(Trim4)
+	if[%floor% = 0] NB_Opening(-310, 25, 12.5, false, true)
+	NB_DoorTexture(Door9)
+	if[%floor% = 0] NB_Door(-310, 25, 2, front)
+	NB_TrimTexture(Trim6)
+	NB_DoorTexture(Door6)
+
+	if[%floor% = 0] NB_WallDecor(-310, 24.77, front, 0,  SpinStationSign, 6.25, 2, 11)
+
+	NB_WallTexture(Wall2)
+	NB_TrimTexture(Trim6)
+
+	if[%floor% = 0] NB_CarLiftX(-205, 90)
+	if[%floor% = 0] NB_CarLiftX(-230, 90)
+	if[%floor% = 0] NB_CarLiftX(-255, 90)
+
+	if[%floor% = 1] NB_PathTexture(Tile7)
+	if[%floor% = 1] NB_Path(-323.25, 91.25, -333.75, 85)
+	if[%floor% = 1] NB_WallTexture(Tile7)
+	if[%floor% = 1] NB_Room(-333.75+0.01, 85+0.01, -323.25-0.01, 91.25-0.02, true, true, true, true)
+	if[%floor% = 1] NB_WallTexture(Wall2)
+	if[%floor% = 1] NB_Door(-333.75, 88, 1, left, left)
+	if[%floor% = 1] NB_Key(-330, 55)
+	if[%floor% = 1] NB_Door(-340, 75, 1, back, right)
+	if[%floor% = 1] NB_Toilet(-323.25, 88, left)
+	if[%floor% = 1] NB_ToiletRoll(-323.25, 90, left)
+	if[%floor% = 1] NB_PaperTowel(-328.5, 91.25, back)
+	if[%floor% = 1] NB_BathroomSink(-328.5, 86.02, back)
+	if[%floor% = 1] NB_WallDecor(-328.5, 85.01, back, 18)
+	if[%floor% = 1] NB_Soap(-326.5, 85.01, back)
+	if[%floor% = 1] NB_PedalBin(-324.75, 90, left)
+	if[%floor% = 1] NB_Planter(-325.46, 83.34)
+
+	if[%floor% = 1] NB_FloorTexture(Blue)
+	if[%floor% = 1] NB_CeilingTexture(CouchNavy)
+	if[%floor% = 1] NB_Floors(-323.25, 75, -295.25, 105)
+	if[%floor% = 1] NB_CeilingTexture(Ceiling)
+	if[%floor% = 1] NB_WallTexture(CouchBrightBlue)
+	if[%floor% = 1] NB_Wall(-323.25, 82.5, -316.25, 85)
+	if[%floor% = 1] NB_Wall(-316.25, 85, -316.25, 105)
+	if[%floor% = 1] NB_Wall(-316.25, 104.99, -295.25, 104.99)
+	if[%floor% = 1] NB_Wall(-295.25, 104.99, -295.25, 75.22)
+	if[%floor% = 1] NB_Wall(-295.25, 75.23, -323.25, 75.23)
+	if[%floor% = 1] NB_WallTexture(Wall2)
+
+	NB_DoorTexture(Door6)
+	if[%floor% = 1] NB_Door(-323.25, 79, 1, left, left)
+
+	NB_Wall(-270, 62.5, -270, 74)
+	NB_Wall(-257.5, 62.5, -257.5, 75)
+	NB_Wall(-245, 70, -257.5, 70)
+	NB_PathTexture(Tile7)
+	NB_Path(-245, 62.5, -257.5, 70)
+	NB_Door(-257.5, 67.5, 1, right, left)
+
+	NB_Toilet(-245, 66.3, left)
+	NB_ToiletRoll(-245, 68.3, left)
+	NB_PaperTowel(-252.5, 70, back)
+	NB_BathroomSink(-252.5, 63.51, back)
+	NB_WallDecor(-252.5, 62.5, back, 18)
+	NB_Soap(-249, 62.51, back)
+	NB_PedalBin(-246, 68.75, left)
+
+	NB_WallDecor(-330, 75.23, back, 5)
+	NB_WallDecor(-330, 75.23, back, 1)
+	NB_WallDecor(-335, 124.78, front, 1)
+<endfloors>
+<floor 0>
+	NB_WallTexture(Blue)
+	NB_Wall(-323, 25, -323, 50)
+	NB_Wall(-323, 50, -296, 50)
+	NB_Wall(-296.5, 50, -296.5, 25)
+	NB_WasherDryer(-323 + 2.01, 27.5, right)
+	NB_WasherDryer(-323 + 2.01, 31.5, right)
+	NB_WasherDryer(-323 + 2.01, 35.5, right)
+	NB_WasherDryer(-323 + 2.01, 39.5, right)
+	NB_WasherDryer(-296.5 + -2.01, 27.5, left)
+	NB_WasherDryer(-296.5 + -2.01, 31.5, left)
+	NB_WasherDryer(-296.5 + -2.01, 35.5, left)
+	NB_WasherDryer(-296.5 + -2.01, 39.5, left)
+	NB_WasherDryer(-312.5, 50-2.01, front)
+	NB_WasherDryer(-308.5, 50-2.01, front)
+	NB_WasherDryer(-304.5, 50-2.01, front)
+	NB_WasherDryer(-300.5, 50-2.01, front)
+	NB_Planter(-318.91, 46.27)
+	NB_Decor(338.96 * -1, 24.77, front, 10)
+	NB_Decor(324.16 * -1, 24.77, front, 9)
+	NB_WallTexture(Wall2)
+	NB_TrimTexture(Trim6)
+
+	if[%floor% = 0] NB_LouverX(-295, 50, 25, 1, false)
+	if[%floor% = 0] NB_LouverX(-220.5, 62.5, 25, 1, false)
+	if[%floor% = 0] NB_WallTexture(Trim8)
+	if[%floor% = 0] NB_Wall(-295, 50, -270, 50)
+	if[%floor% = 0] NB_Wall(-220, 62.5, -195, 62.5)
+	if[%floor% = 0] NB_WallTexture(Wall2)
+	if[%floor% = 0] NB_Wall(-270, 50, -270, 62.5)
+	if[%floor% = 0] NB_Wall(-270, 62.5, -245, 62.5)
+	if[%floor% = 0] NB_Wall(-245, 50, -245, 75)
+	if[%floor% = 0] NB_Wall(-245, 50, -220, 50)
+	if[%floor% = 0] NB_Wall(-220, 50, -220, 62.5)
+
+	if[%floor% = 0] NB_PathTexture(Path)
+	if[%floor% = 0] NB_Path(-345, -20, -175, 25)
+	if[%floor% = 0] NB_PathTexture(Tile7)
+	if[%floor% = 0] NB_Path(-295, 25, -195, 12.5)
+
+	NB_Lamppost(-315, 0)
+	NB_Lamppost(-290, 0)
+	NB_Lamppost(-265, 0)
+	NB_Lamppost(-240, 0)
+	NB_Lamppost(-215, 0)
+
+	NB_HedgeZ(-210, -20, 0)
+	NB_HedgeZ(-320, -20, 0)
+
+	NB_GutterZ(-317, 0, 25)
+	NB_GutterZ(-295, 0, 25)
+	NB_GutterZ(-195, 0, 25)
+	NB_GutterX(-205, -175, -0.25)
+
+	NB_FloorDecor(-310, 10, 1)
+	NB_FloorDecor(-250, 10, 1)
+	NB_FloorDecor(-185, 10, 1)
+	NB_FloorDecor(-335, 10, 2)
+
+	if[%floor% = 0] NB_PathTexture(Path)
+	#if[%floor% = 0] NB_Path(-125, 31.25, -150, 38)
+
+	if[%floor% = 0] NB_PathTexture(ParkingPath)
+	if[%floor% = 0] NB_Path(-325, 0, -205, -20)
+	if[%floor% = 0] NB_ParkingIsland(-325, 0, -205, -20, false, 1)
+
+	if[%floor% = 0] NB_ComputerDesk2(-250+1.5, 50, back, Trim6, Trim6)
+	if[%floor% = 0] NB_ComputerDesk2(-255+1.5, 50, back, Trim6, Trim6)
+
+	if[%floor% = 0] NB_KitchenCabinets(-252.01, 62.5, 4, front, true, true, 3, Black, Tile1a)
+
+	#if[%floor% = 0] NB_WallDecor(-233.5, 50, front, 0,  FerrariQuote, 10, 3, 8)
+
+	if[%floor% = 0]  NB_Opening(-232.5, 50, 18.75, false, true)
+	if[%floor% = 0]  NB_DoorTexture(Door3)
+	if[%floor% = 0] NB_Door(-225, 50, 1, front, left)
+	if[%floor% = 0]  NB_DoorTexture(Door6)
+
+	NB_PathTexture(CustomCarpet)
+	if[%floor% = 0] NB_Path(-245, 50, -220, 75)
+	NB_WallTexture(Wood1)
+	if[%floor% = 0] NB_Wall(-220.5, 51, -220.5, 74)
+	NB_WallTexture(Wall2)
+
+	NB_ComputerDesk2(-332.25, 91.23-2.5, right, Trim8, Trim2)
+	NB_ComputerDesk2(-332.25, 91.23-7.5, right, Trim8, Trim2)
+	NB_Armchair(-336.81, 77.5, back, Gold)
+	NB_2SeatCouch(-341.73, 88.28, right, Purple)
+	NB_Planter(-342.23, 78.68)
+	NB_WallDecor(-337.81, 75.22, back, 15)
+
+	if[%floor% = 0] NB_Planter(-243, 53.88)
+	drawwalls=true,true,true,true,true,true
+	if[%floor% = 0] NB_Locker(-243.24, 59, right, Wood1)
+	if[%floor% = 0] NB_Locker(-243.24, 63, right, Wood1)
+	if[%floor% = 0] NB_Locker(-243.24, 67, right, Wood1)
+	if[%floor% = 0] NB_Locker(-243.24, 71, right, Wood1)
+	if[%floor% = 0] NB_ComputerDesk(-235, 60, back, Trim6)
+	if[%floor% = 0] NB_ComputerDesk(-235, 70, back, Trim6)
+	if[%floor% = 0] NB_ComputerDesk(-227.5, 60, back, Trim6)
+	if[%floor% = 0] NB_ComputerDesk(-227.5, 70, back, Trim6)
+
+	NB_LargePlanter(-251.25, 17.5, true, 0)
+	NB_LargePlanter(-263.75, 17.5, true, 0)
+
+	NB_WallDecor(-345.22, 110, left, 0,  AlansSkateSign, 5, 2, 11)
+
+	NB_Table(-275, 110, 4, 20, Steel1)
+	NB_Table(-275, 90, 4, 20, Steel1)
+	NB_ShopShelfZ(-285, 85, Black)
+	NB_ShopShelfZ(-285, 95, Black)
+	NB_ShopShelfZ(-285, 105, Black)
+	NB_ShopShelfZ(-285, 115, Black)
+	NB_ShopShelfWall(-195.22-0.13, 112.5, left, Black)
+
+	if[%floor% = 0] NB_Door(-265, 62.5, 2, front)
+
+	NB_WallDecor(-270, 57, right, 1)
+	NB_WallDecor(-270, 57, right, 5)
+	NB_WallDecor(-270, 67.5, right, 15)
+	NB_WallDecor(-245, 57, left, 1)
+	NB_WallDecor(-245, 57, left, 2)
+	NB_FireAlarm(-270, 49, front)
+	NB_FireAlarm(-220, 57, right)
+	NB_WallDecor(-220, 57, right, 1)
+	NB_WallDecor(-220, 55, left, 1)
+	NB_WallDecor(-220, 65, left, 1)
+	NB_WallDecor(-220, 60, left, 5)
+	NB_CeilingDecor(-270, 35, 10)
+	NB_CeilingDecor(-230, 40, 9)
+	NB_CeilingDecor(-215, 35, 8)
+	NB_CeilingDecor(-210, 55, 8)
+	NB_WallDecor(-257.5, 25, front, 31)
+
+	NB_WallTexture(Wood2)
+	NB_Wall(-294.5, 26, -294.5, 49)
+	NB_Wall(-195.5, 26, -195.5, 62.5)
+	NB_WallTexture(Wall2)
+
+	NB_PathTexture(Carpet5)
+	NB_Path(-245, 45, -255, 30)
+	NB_3SeatCouch(-245, 37.5, left, Gold)
+	NB_Armchair(-250, 30, back, Gold)
+	NB_CoffeeTable(-250, 37.5, 4, 6)
+	NB_Planter(-270, 27.5)
+
+	NB_Decor(-295, 64-0, right, 3)
+	NB_Decor(-285, 64-0, right, 3)
+	NB_Decor(-270, 64-0, left, 3)
+	NB_CeilingDecor(-280, 65, 7)
+
+	if[%floor% = 0] NB_WallDecor(-294.5, 37.5, right, 0,  FerrariFranchiseSign, 1.5, 3.5, 4)
+	if[%floor% = 0] NB_WallDecor(-195.5, 37.5, left, 0,  FerrariQuote, 6.25, 3, 5)
+
+	NB_WallDecor(-338, 125, back, 19)
+
+	NB_Decor(-345, 35, left, 19)
+	NB_Decor(-345, 45, left, 20)
+	NB_Decor(-345, 55, left, 21)
+
+	NB_PathTexture(Road)
+	NB_Path(-365, -20, -345, 125)
+
+	NB_WallDecor(-345, 65, left, 30)
+
+	if[%floor% = 0] NB_Car(-285, 32.5, right, Supercar, Ferrari, Red)
+	if[%floor% = 0] NB_Car(-285, 42.5, right, Supercar, Ferrari, Yellow)
+	if[%floor% = 0] NB_Car(-232.5, 32.5, left, Supercar, Ferrari, Yellow)
+	if[%floor% = 0] NB_Car(-232.5, 42.5, left, Supercar, Ferrari, Red)
+	if[%floor% = 0] NB_Car(-207.5, 32.5, left, Supercar, Ferrari, Black)
+	if[%floor% = 0] NB_Car(-207.5, 42.5, left, SUV, Ferrari, Red)
+
+	if[%floor% = 0] NB_Car(-310, -10, front, SUV, Ferrari, Black)
+	if[%floor% = 0] NB_Car(-300, -10, front, Supercar, Ferrari, Black)
+	if[%floor% = 0] NB_Car(-290, -10, front, Supercar, Ferrari, Red)
+	if[%floor% = 0] NB_Car(-280, -10, front, Supercar, Ferrari, Red)
+	if[%floor% = 0] NB_Car(-270, -10, front, Supercar, Ferrari, Yellow)
+	if[%floor% = 0] NB_Car(-260, -10, front, Supercar, Ferrari, Red)
+	if[%floor% = 0] NB_Car(-250, -10, front, Supercar, Ferrari, Blue)
+
+	if[%floor% = 0] NB_Car(-240, 112.5, right, Supercar, Ferrari, Blue)
+
+	if[%floor% = 0] NB_SupercarChance(1)
+	if[%floor% = 0] NB_Cars(-240, -10, false, 3)
+<endfloor>
+<floor 1>
+	if[%floor% = 1] NB_Car(-205, 90, back, Supercar, Ferrari, Red)
+	if[%floor% = 1] NB_Car(-230, 90, back, Supercar, Ferrari, Green)
+	if[%floor% = 1] NB_Car(-255, 90, back, Supercar, Ferrari, Red)
+<endfloor>
+<floor 2>
+	NB_CladdingTexture(TrussPlate2)
+	NB_PathTexture(Grey2)
+	NB_Path(-345-0.525, 25-0.525, -195--0.525, 125--0.525)
+
+	NB_Parapet(-345-0.75, 25-0.75, -195--0.75, 25-0.75)
+	NB_Parapet(-195--0.75, 25-0.75, -195--0.75, 125--0.75)
+	NB_Parapet(-345-0.75, 125--0.75, -195--0.75, 125--0.75)
+	NB_Parapet(-345-0.75, 25-0.75, -345-0.75, 125--0.75)
+
+	NB_HVAC(-333.5, 36.34)
+	NB_HVAC(-303.5, 36.34)
+	NB_HVAC(-333.5, 66.34)
+	NB_HVAC(-303.5, 66.34)
+<Endfloor>
+
+NB_FloorTexture(Carpet2)
+NB_TrimTexture(Trim6)
+NB_WallTexture(Wall2)
+NB_Stairs(-333.75, 101.25-5.01, left, 0, 1, 1, true, true, true)
+
+NB_ElevWallTexture(Wall3b)
+NB_ButtonPanelTexture(Black)
+NB_ElevPanelTexture(White)
+NB_ElevDoorTexture(LiftDoor5)
+NB_ElevTrimTexture(Blue)
+NB_ShaftDoorTexture(BlueDoor)
+NB_Elevator(0, 1,  0, 1, 1,  -330, 105,  1, 5, 1, 3,  Blue, true, 1)
+<elevator %NB_liftnum%>
+	Speed = 1
+
+	CarUpStartSound = LiftExcelsior/dmg/hydro-start.wav
+	CarUpMoveSound = LiftExcelsior/dmg/hydro-start.wav
+	CarUpStopSound = LiftExcelsior/dmg/hydro-start.wav
+	CarDownStartSound = LiftExcelsior/kone/hydro-start.wav
+	CarDownMoveSound = LiftExcelsior/kone/hydro-start.wav
+	CarDownStopSound = LiftExcelsior/kone/hydro-start.wav
+
+	wallorientation=left
+	AddWall bob, Black, 0.25, 0 - 0.75, 2 - 0.2 - 0.01, 0 + 0.75, 2 - 0.2 - 0.01, 7.98, 7.98, 0.01, 0.01, 0, 0
+	wallorientation=center
+	AddWall bob, Steel1, 0, 0 - 0.75, 2 - 0.2 - 0.015, 0 + 0.75, 2 - 0.2 - 0.015, 5, 5, 2, 2, 0, 0
+	AddWall bob, Black, 0, 0 - 0.25, 2 - 0.2 - 0.02, 0 + 0.25, 2 - 0.2 - 0.02, 0.5, 0.5, 5.375, 5.375, 0, 0
+	CreatePanel Clear, 6, 2, front, 0, 2 - 0.2 - 0.02, 0.3, 0.15, 0.1, 0.1, 3.75, 0, 0
+	AddButton 1, LiftExcelsior/otis/s1-press.wav, S1_Open, S1_Open, 3, 1, open, 1, 1, 0, 0
+	AddButton 1, LiftExcelsior/otis/s1-press.wav, S1_Alarm, S1_Alarm, 3, 2, alarm, 1, 1, 0, 0
+	AddButton 1, LiftExcelsior/otis/s1-press.wav, S1_Nameplate, S1_Nameplate, 2, 1, off, 1, 1, 0, 0
+	AddButton 1, LiftExcelsior/otis/s1-press.wav, S1_Plate, S1_Plate, 1, 2, off, 1, 1, 0, 0
+	AddControl 1, switch.wav, 1, 1, 1, 1, 0, 0, 1, IndOff, IndOn, S1_IndOff, S1_IndOn
+
+	AddButton 1, LiftExcelsior/otis/s1-press.wav, S1_Europa, S1_Europa, 2, 2, off, 1, 1, 0, 0
+	AddButton 1, LiftExcelsior/otis/s1-press.wav, S1_Button_0, S1_ButtonLit_0, 5, 1, 0, 1, 1, 0, 0
+	AddButton 1, LiftExcelsior/otis/s1-press.wav, S1_Button_1, S1_ButtonLit_1, 5, 2, 1, 1, 1, 0, 0
+
+	AddFloorIndicator Green_, Clear, front, 0, 2 - 0.2 - 0.03, 0.25, 0.25, 5.5
+<Endelevator>
+<floors 0 to 1>
+	CallButtonElevators = %NB_liftnum%
+	CreateCallButtons LiftExcelsior/otis/press1.wav, Panel, S1_Up, S1_UpLit, S1_Down, S1_DownLit, -333.75 - 0.01, 107.81, 3.45, left, 0.8, 0.8, true, 0, 0
+<endfloors>
+
+<floors 0 to 1>
+	NB_TrimTexture(Trim4)
+	NB_WindowsTexture(WindowsC)
+	NB_Window(-305, 125, 12.5, back)
+	 NB_Window(-325, 125, 12.5, back)
+	NB_Window(-345, 90, 12.5, left)
+	if[%floor% = 1] NB_Window(-345, 110, 12.5, left)
+	if[%floor% = 1] NB_Window(-345, 65, 6.25, left)
+<Endfloors>
+
+<floor 0>
+	TextureOverride FerrariBanner, BannerBack, BannerBack, BannerBack, Metal1, Metal1
+	AddWall bob, FerrariBanner, 1, -322.5, -10.25 - 3, -322.5, -10.25 + 3, 18, 18, 0, 0, 0, 0, false
+	TextureOverride BannerBack, FerrariBanner, BannerBack, BannerBack, Metal1, Metal1
+	AddWall bob, FerrariBanner, 1, -207.5, -10.25 - 3, -207.5, -10.25 + 3, 18, 18, 0, 0, 0, 0, false
+<endfloor>
+
+NB_AmbientSound(-257, -1.5,  0,  4)
+NB_AmbientSound(-265, 95,  0,  6)
+
+#Fixes
+<floor 0>
+	NB_WallTexture(Trim8)
+	NB_Wall(-195.505, 26, -195.505, 49)
+	NB_Planter(-259.43, 73)
+	NB_WallDecor(-259.28, 62.5, back, 1)
+	NB_WallDecor(-259.28, 62.5, back, 2)
+	NB_WallDecor(-245, 66.36, left, 16)
+	NB_Camera(-289.61, 29.58)
+	#NB_PedalBin(-324.77, 90.14, left)
+	NB_FloorDecor(-321.76, 96.55, 1)
+	NB_WallDecor(-345.23, 72.11, left, Fusebox)	
+<endfloor>
+<floor 1>
+	NB_WallDecor(-339.88, 124.78, front, Fusebox2)
+<endfloor>

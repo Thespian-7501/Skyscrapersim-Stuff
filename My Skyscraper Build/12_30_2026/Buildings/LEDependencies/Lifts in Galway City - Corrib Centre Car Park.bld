@@ -1,0 +1,992 @@
+<Globals>
+CameraFloor = 0
+CameraPosition = 0, 0
+CameraRotation = 0, 0, 0
+InterfloorOnTop = true
+<EndGlobals>
+<Textures>
+#Lift lobby signs
+Load data/LiftExcelsior/level1parking.png, Level1Parking, 1, 1, false
+Load data/LiftExcelsior/level2parking.png, Level2Parking, 1, 1, false
+Load data/LiftExcelsior/level3parking.png, Level3Parking, 1, 1, false
+Load data/LiftExcelsior/level4parking.png, Level4Parking, 1, 1, false
+Load data/LiftExcelsior/level5parking.png, Level5Parking, 1, 1, false
+#Trim
+Load data/LiftExcelsior/greytrim.png, GreyTrim, 1, 1, false
+Load data/LiftExcelsior/bluetrim.png, BlueTrim, 1, 1, false
+#Floors, walls and ceilings
+Load data/LiftExcelsior/tileblock.png, Floor, 0.2, 0.2
+Load data/LiftExcelsior/tile.png, FloorTrim, 3, 1, false
+Load data/LiftExcelsior/wall.jpg, Wall, 1, 1, false
+Load data/LiftExcelsior/wall-red.jpg, WallRed, 1, 1, false
+Load data/LiftExcelsior/wall-blue.jpg, WallBlue, 1, 1, false
+Load data/LiftExcelsior/wall-gold.jpg, WallGold, 1, 1, false
+Load data/LiftExcelsior/wall-corribgreen.jpg, WallGreen, 1, 1, false
+Load data/LiftExcelsior/wall-pink.jpg, WallPink, 1, 1, false
+Load data/LiftExcelsior/brownmarble.jpg, BrownMarble, 0.2, 0.2
+Load data/marble22.jpg, GreenMarble, 0.2, 0.2
+Load data/floor065.jpg, Floor2, 0.2, 0.2
+Load data/windows11h_inside.gif, Windows, 1, 1, false
+#Doors, cabs and shaft decor
+Load data/aluminumdoor.jpg, ShaftDoor, 1, 1, false
+Load data/aluminumdoor.jpg, ShaftDoorFlipped, -1, 1, false
+Load data/LiftExcelsior/liftdoor-left.png, InternalDoorLeft, 1, 1, false
+Load data/LiftExcelsior/liftdoor-right.png, InternalDoorRight, 1, 1, false
+Load data/panel-back3.jpg, Steel, 1, 1, false
+Load data/panel-back4.jpg, Brass, 1, 1, false
+Load data/LiftExcelsior/from-others/Otis67_MetalCabine.jpg, CabWall, 1, 1, false
+Load data/metal1.jpg, CabTrim, 0.2, 0.2
+#Fixtures
+Load data/LiftExcelsior/corrib-fixtures/blank.png, Button, 1, 1, false
+Load data/LiftExcelsior/corrib-fixtures/blanklit.png, ButtonLit, 1, 1, false
+Load data/LiftExcelsior/corrib-fixtures/arrow.png, CallButtonUp, 1, 1, false
+Load data/LiftExcelsior/corrib-fixtures/arrowlit.png, CallButtonUpLit, 1, 1, false
+Load data/LiftExcelsior/corrib-fixtures/arrow.png, CallButtonDown, 1, -1, false
+Load data/LiftExcelsior/corrib-fixtures/arrowlit.png, CallButtonDownLit, 1, -1, false
+Load data/LiftExcelsior/corrib-fixtures/open.png, ButtonOpen, 1, 1, false
+Load data/LiftExcelsior/corrib-fixtures/close.png, ButtonClose, 1, 1, false
+Load data/LiftExcelsior/corrib-fixtures/alarm.png, ButtonAlarm, 1, 1, false
+Load data/LiftExcelsior/corrib-fixtures/light.png, PanelLight, 1, 1, false
+Load data/LiftExcelsior/corrib-fixtures/keyswitch.png, Keyswitch, 1, 1, false
+Load data/LiftExcelsior/corrib-fixtures/keyswitchlit.png, KeyswitchLit, 1, 1, false
+Load data/LiftExcelsior/corribsquare-white.png, SquareWhite, 1, 1, false
+Load data/LiftExcelsior/corribsquare-red.png, SquareRed, 1, 1, false
+Load data/LiftExcelsior/corribsquare-blue.png, SquareBlue, 1, 1, false
+Load data/LiftExcelsior/corribsquare-gold.png, SquareGold, 1, 1, false
+Load data/LiftExcelsior/corribsquare-green.png, SquareGreen, 1, 1, false
+Load data/LiftExcelsior/corribsquare-pink.png, SquarePink, 1, 1, false
+Load data/LiftExcelsior/corribmax.png, CapPlateMax, 1, 1, false
+Load data/LiftExcelsior/corrib1600.png, CapPlate1600, 1, 1, false
+Load data/LiftExcelsior/corribkg.png, CapPlateKG, 1, 1, false
+Load data/LiftExcelsior/corrib21.png, CapPlate21, 1, 1, false
+Load data/LiftExcelsior/corribpers.png, CapPlatePers, 1, 1, false
+Load data/LiftExcelsior/corrib1990.png, CapPlate1990, 1, 1, false
+Load data/LiftExcelsior/corribserial1.png, CapPlateSerial1, 1, 1, false
+Load data/LiftExcelsior/corribserial2.png, CapPlateSerial2, 1, 1, false
+Load data/LiftExcelsior/corribserial3.png, CapPlateSerial3, 1, 1, false
+Load data/LiftExcelsior/corribserial4.png, CapPlateSerial4, 1, 1, false
+Load data/LiftExcelsior/corribgrille.png, PanelSpeaker, 1, 1, false
+Load data/LiftExcelsior/bolt.png, Bolt, 1, 1, false
+Load data/LiftExcelsior/konemlantern.png, LanternUp, 1, 1, false
+Load data/LiftExcelsior/konemlanternlit.png, LanternUpLit, 1, 1, false
+Load data/LiftExcelsior/konemlantern.png, LanternDown, 1, -1, false
+Load data/LiftExcelsior/konemlanternlit.png, LanternDownLit, 1, -1, false
+Load data/LiftExcelsior/speaker-3x3.png, ChimeSpeaker, 1, 1, false
+Load data/LiftExcelsior/kone-grey.jpg, CallLogo, 1, 1, false
+Load data/LiftExcelsior/kone-white.jpg, IndicatorLogo, 1, 1, false
+AddText Button, ButtonG, arial.ttf, 140, G, -1, -1, -1, -1, center, center, 255, 255, 255
+AddTextRange 1, 5, Button, Button%number%, arial.ttf, 140, %number%, -1, -1, -1, -1, center, center, 255, 255, 255
+AddText ButtonLit, ButtonLitG, arial.ttf, 140, G, -1, -1, -1, -1, center, center, 255, 255, 255
+AddTextRange 1, 5, ButtonLit, ButtonLit%number%, arial.ttf, 140, %number%, -1, -1, -1, -1, center, center, 255, 255, 255
+#Additional textures
+Load data/black.jpg, Black, 1, 1, false
+Load data/white.jpg, White, 1, 1, false
+Load data/LiftExcelsior/clear.gif, Clear, 1, 1, false
+Load data/brick1.jpg, Brick, 0.269, 0.25
+Load data/downtown.jpg, Downtown, 0.5, 0.5
+#Connection overrides
+Load data/LiftExcelsior/clear.gif, Connection, 1, 1
+Load data/LiftExcelsior/clear.gif, ConnectionWall, 1, 1
+#Lift equipment
+Load data/ropes.png, Ropes, 1, 1, false
+Load data/counterweight_frame.png, CounterweightFrame, 1, 1, false
+Load data/counterweight.png, Counterweight, 1, 1, false
+<EndTextures>
+<Floor 0>
+ID = G
+Name = bob
+Type = Lobby
+Height = 12
+InterfloorHeight = 2.5
+#Altitude = -%interfloorheight%
+<EndFloor>
+<Floor -1>
+ID = -1
+Name = bob
+Type = Basement
+Height = 4
+InterfloorHeight = 2.5
+<EndFloor>
+<Floors 1 to 5>
+ID = %floor%
+Name = bob
+Type = Parking
+Height = 12
+InterfloorHeight = 2.5
+<EndFloor>
+<Floor 6>
+ID = R
+Name = bob
+Type = Roof
+Height = 12
+InterfloorHeight = 2.5
+<EndFloor>
+<Floors -1 to 6>
+Group = -1 - 6
+<EndFloors>
+AddShaft 1, 0, -35, -1, 6
+AddShaft 2, 0, 15, -1, 6
+ShaftShowFloors 1 = -1 - 6
+ShaftShowFloors 2 = -1 - 6
+ShaftShowInterfloors 1 = -1 - 6
+ShaftShowInterfloors 2 = -1 - 6
+ShaftShowOutside 1 = -1 - 6
+ShaftShowOutside 2 = -1 - 6
+ShowFullShaft 1 = true
+ShowFullShaft 2 = true
+
+AddGround Ground, Downtown, -158400, -158400, 158400, 158400, 0, 7920, 7920
+Cut Landscape, -18, -1, -42, 18, 1, 22, true, true
+
+<Floors 0 to 5>
+DrawWalls = true, true, true, true, true, true
+
+#L1&2 main shaft wall
+if[%floor% = 0] TextureOverride BrownMarble, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 0] AddShaftWall 2, bob, BrownMarble, 2, -6, -6, 6, -6, 12, 12, 0, 0, 0, 0
+if[%floor% = 1] TextureOverride WallRed, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 1] AddShaftWall 2, bob, WallRed, 2, -6, -7, 6, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 1] AddShaftWall 2, bob, Black, 0.25, -6, -7.25, 6, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 1] AddShaftWall 2, bob, GreyTrim, 0.25, -6, -7.25, -0.5, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 1] AddShaftWall 2, bob, GreyTrim, 0.25, 0.5, -7.25, 6, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 1] AddShaftWall 2, bob, Level1Parking, 0, -1.25, -7.01, 1.25, -7.01, 4, 4, 6, 6, 0, 0
+if[%floor% = 2] TextureOverride WallBlue, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 2] AddShaftWall 2, bob, WallBlue, 2, -6, -7, 6, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 2] AddShaftWall 2, bob, Black, 0.25, -6, -7.25, 6, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 2] AddShaftWall 2, bob, GreyTrim, 0.25, -6, -7.25, -0.5, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 2] AddShaftWall 2, bob, GreyTrim, 0.25, 0.5, -7.25, 6, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 2] AddShaftWall 2, bob, Level2Parking, 0, -1.25, -7.01, 1.25, -7.01, 4, 4, 6, 6, 0, 0
+if[%floor% = 3] TextureOverride WallGold, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 3] AddShaftWall 2, bob, WallGold, 2, -6, -7, 6, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 3] AddShaftWall 2, bob, Black, 0.25, -6, -7.25, 6, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 3] AddShaftWall 2, bob, GreyTrim, 0.25, -6, -7.25, -0.5, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 3] AddShaftWall 2, bob, GreyTrim, 0.25, 0.5, -7.25, 6, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 3] AddShaftWall 2, bob, Level3Parking, 0, -1.25, -7.01, 1.25, -7.01, 4, 4, 6, 6, 0, 0
+if[%floor% = 4] TextureOverride WallGreen, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 4] AddShaftWall 2, bob, WallGreen, 2, -6, -7, 6, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 4] AddShaftWall 2, bob, Black, 0.25, -6, -7.25, 6, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 4] AddShaftWall 2, bob, GreyTrim, 0.25, -6, -7.25, -0.5, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 4] AddShaftWall 2, bob, GreyTrim, 0.25, 0.5, -7.25, 6, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 4] AddShaftWall 2, bob, Level4Parking, 0, -1.25, -7.01, 1.25, -7.01, 4, 4, 6, 6, 0, 0
+if[%floor% = 5] TextureOverride WallPink, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 5] AddShaftWall 2, bob, WallPink, 2, -6, -7, 6, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 5] AddShaftWall 2, bob, Black, 0.25, -6, -7.25, 6, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 5] AddShaftWall 2, bob, GreyTrim, 0.25, -6, -7.25, -0.5, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 5] AddShaftWall 2, bob, GreyTrim, 0.25, 0.5, -7.25, 6, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 5] AddShaftWall 2, bob, Level5Parking, 0, -1.25, -7.01, 1.25, -7.01, 4, 4, 6, 6, 0, 0
+
+#L1&2 call panel
+WallOrientation = right
+if[%floor% = 0] AddShaftWall 2, bob, Brass, 0.1, -0.5, -7, 0.5, -7, 2, 2, 3.75, 3.75, 0, 0
+if[%floor% = 0] AddShaftWall 2, bob, Brass, 0, -0.4, -7.11, 0.4, -7.11, 1.8, 1.8, 3.85, 3.85, 0, 0
+if[%floor% = 0] AddShaftWall 2, bob, Bolt, 0, -0.05, -7.12, 0.05, -7.12, 0.1, 0.1, 4, 4, 0, 0
+if[%floor% = 0] AddShaftWall 2, bob, CallLogo, 0, -0.15, -7.12, 0.15, -7.12, 0.15, 0.15, 5.375, 5.375, 0, 0
+if[%floor% ! 0] AddShaftWall 2, bob, Steel, 0.1, -0.5, -7, 0.5, -7, 2, 2, 3.75, 3.75, 0, 0
+if[%floor% ! 0] AddShaftWall 2, bob, Steel, 0, -0.4, -7.11, 0.4, -7.11, 1.8, 1.8, 3.85, 3.85, 0, 0
+if[%floor% ! 0] AddShaftWall 2, bob, Bolt, 0, -0.05, -7.12, 0.05, -7.12, 0.1, 0.1, 4, 4, 0, 0
+if[%floor% ! 0] AddShaftWall 2, bob, CallLogo, 0, -0.15, -7.12, 0.15, -7.12, 0.15, 0.15, 5.375, 5.375, 0, 0
+
+#Shaft wall (over doorways)
+WallOrientation = left
+if[%floor% = 0] TextureOverride BrownMarble, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 0] AddShaftWall 2, bob, BrownMarble, 2, -14, -7, -6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 0] TextureOverride BrownMarble, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 0] AddShaftWall 2, bob, BrownMarble, 2, 14, -7, 6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 1] TextureOverride WallRed, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 1] AddShaftWall 2, bob, WallRed, 2, -14, -7, -6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 1] TextureOverride WallRed, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 1] AddShaftWall 2, bob, WallRed, 2, 14, -7, 6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 2] TextureOverride WallBlue, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 2] AddShaftWall 2, bob, WallBlue, 2, -14, -7, -6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 2] TextureOverride WallBlue, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 2] AddShaftWall 2, bob, WallBlue, 2, 14, -7, 6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 3] TextureOverride WallGold, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 3] AddShaftWall 2, bob, WallGold, 2, -14, -7, -6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 3] TextureOverride WallGold, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 3] AddShaftWall 2, bob, WallGold, 2, 14, -7, 6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 4] TextureOverride WallGreen, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 4] AddShaftWall 2, bob, WallGreen, 2, -14, -7, -6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 4] TextureOverride WallGreen, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 4] AddShaftWall 2, bob, WallGreen, 2, 14, -7, 6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 5] TextureOverride WallPink, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 5] AddShaftWall 2, bob, WallPink, 2, -14, -7, -6, -7, 2, 2, 10, 10, 0, 0
+if[%floor% = 5] TextureOverride WallPink, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 5] AddShaftWall 2, bob, WallPink, 2, 14, -7, 6, -7, 2, 2, 10, 10, 0, 0
+
+#Shaft wall ends
+if[%floor% = 0] TextureOverride BrownMarble, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 0] AddShaftWall 2, bob, BrownMarble, 2, -14, -7, -18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 0] TextureOverride BrownMarble, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 0] AddShaftWall 2, bob, BrownMarble, 2, 14, -7, 18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 1] TextureOverride WallRed, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 1] AddShaftWall 2, bob, WallRed, 2, -14, -7, -18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 1] TextureOverride WallRed, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 1] AddShaftWall 2, bob, WallRed, 2, 14, -7, 18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 1] AddShaftWall 2, bob, Black, 0.25, -14, -7.25, -18, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 1] AddShaftWall 2, bob, Black, 0.25, 14, -7.25, 18, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 1] AddShaftWall 2, bob, GreyTrim, 0.25, -14, -7.25, -18, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 1] AddShaftWall 2, bob, GreyTrim, 0.25, 14, -7.25, 18, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 2] TextureOverride WallBlue, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 2] AddShaftWall 2, bob, WallBlue, 2, -14, -7, -18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 2] TextureOverride WallBlue, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 2] AddShaftWall 2, bob, WallBlue, 2, 14, -7, 18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 2] AddShaftWall 2, bob, Black, 0.25, -14, -7.25, -18, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 2] AddShaftWall 2, bob, Black, 0.25, 14, -7.25, 18, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 2] AddShaftWall 2, bob, GreyTrim, 0.25, -14, -7.25, -18, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 2] AddShaftWall 2, bob, GreyTrim, 0.25, 14, -7.25, 18, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 3] TextureOverride WallGold, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 3] AddShaftWall 2, bob, WallGold, 2, -14, -7, -18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 3] TextureOverride WallGold, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 3] AddShaftWall 2, bob, WallGold, 2, 14, -7, 18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 3] AddShaftWall 2, bob, Black, 0.25, -14, -7.25, -18, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 3] AddShaftWall 2, bob, Black, 0.25, 14, -7.25, 18, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 3] AddShaftWall 2, bob, GreyTrim, 0.25, -14, -7.25, -18, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 3] AddShaftWall 2, bob, GreyTrim, 0.25, 14, -7.25, 18, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 4] TextureOverride WallGreen, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 4] AddShaftWall 2, bob, WallGreen, 2, -14, -7, -18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 4] TextureOverride WallGreen, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 4] AddShaftWall 2, bob, WallGreen, 2, 14, -7, 18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 4] AddShaftWall 2, bob, Black, 0.25, -14, -7.25, -18, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 4] AddShaftWall 2, bob, Black, 0.25, 14, -7.25, 18, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 4] AddShaftWall 2, bob, GreyTrim, 0.25, -14, -7.25, -18, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 4] AddShaftWall 2, bob, GreyTrim, 0.25, 14, -7.25, 18, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 5] TextureOverride WallPink, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 5] AddShaftWall 2, bob, WallPink, 2, -14, -7, -18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 5] TextureOverride WallPink, Brick, Brick, Brick, Brick, Brick
+if[%floor% = 5] AddShaftWall 2, bob, WallPink, 2, 14, -7, 18, -7, 12, 12, 0, 0, 0, 0
+if[%floor% = 5] AddShaftWall 2, bob, Black, 0.25, -14, -7.25, -18, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 5] AddShaftWall 2, bob, Black, 0.25, 14, -7.25, 18, -7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 5] AddShaftWall 2, bob, GreyTrim, 0.25, -14, -7.25, -18, -7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 5] AddShaftWall 2, bob, GreyTrim, 0.25, 14, -7.25, 18, -7.25, 1, 1, 4, 4, 0, 0
+
+#Lantern panels
+AddShaftWall 2, bob, Steel, 0.1, -11.625, -7.1, -8.375, -7.1, 1, 1, 10.5, 10.5, 0, 0
+AddShaftWall 2, bob, Steel, 0.1, 11.625, -7.1, 8.375, -7.1, 1, 1, 10.5, 10.5, 0, 0
+
+#Back shaft walls
+WallOrientation = right
+AddShaftWall 2, bob, Brick, 0.5, -18, -6.5, -18, 7.5, 14.5, 14.5, 0, 0, 0, 0
+WallOrientation = left
+AddShaftWall 2, bob, Brick, 0.5, 18, -6.5, 18, 7.5, 14.5, 14.5, 0, 0, 0, 0
+AddShaftWall 2, bob, Brick, 0.5, -18, 7, 18, 7, 14.5, 14.5, 0, 0, 0, 0
+
+<EndFloors>
+<Floor -1>
+
+#Lift pits
+AddShaftFloor 2, bob, Brick, 0.5, -18, -6.5, 18, 7, 0, 0, false, false, 0, 0
+WallOrientation = right
+AddShaftWall 2, bob, Brick, 0.5, -18, -6.5, -18, 7.5, 6.5, 6.5, 0, 0, 0, 0
+WallOrientation = left
+AddShaftWall 2, bob, Brick, 2, -18, -7, -13, -7, 6.5, 6.5, 0, 0, 0, 0
+AddShaftWall 2, bob, Brick, 2, -13, -7, -7, -7, 6.49, 6.49, 0, 0, 0, 0
+AddShaftWall 2, bob, Brick, 2, -7, -7, 7, -7, 6.5, 6.5, 0, 0, 0, 0
+AddShaftWall 2, bob, Brick, 2, 7, -7, 13, -7, 6.49, 6.49, 0, 0, 0, 0
+AddShaftWall 2, bob, Brick, 2, 13, -7, 18, -7, 6.5, 6.5, 0, 0, 0, 0
+AddShaftWall 2, bob, Brick, 0.5, 18, -6.5, 18, 7.5, 6.5, 6.5, 0, 0, 0, 0
+AddShaftWall 2, bob, Brick, 0.5, -18, 7, 18, 7, 6.5, 6.5, 0, 0, 0, 0
+
+<EndFloor>
+<Floors 0 to 5>
+
+#Interfloor walls at the front of the shaft
+AddShaftWall 2, bob, Brick, 2, -18, -7, -13, -7, 2.5, 2.5, 12, 12, 0, 0
+AddShaftWall 2, bob, Brick, 2, -13, -7, -7, -7, 2.49, 2.49, 12, 12, 0, 0
+AddShaftWall 2, bob, Brick, 2, -7, -7, 7, -7, 2.5, 2.5, 12, 12, 0, 0
+AddShaftWall 2, bob, Brick, 2, 7, -7, 13, -7, 2.49, 2.49, 12, 12, 0, 0
+AddShaftWall 2, bob, Brick, 2, 13, -7, 18, -7, 2.5, 2.5, 12, 12, 0, 0
+<EndFloors>
+<Floor 6>
+
+#Machine room floor
+AddShaftFloor 2, bob, Brick, 0.5, -18, -6.5, 18, 7, 0, 0, false, false, 0, 0
+
+#Machine room walls
+WallOrientation = right
+AddShaftWall 2, bob, Brick, 0.5, -18, -6.5, -18, 7.5, 14.5, 14.5, 0, 0, 0, 0
+WallOrientation = left
+AddShaftWall 2, bob, Brick, 0.5, 18, -6.5, 18, 7.5, 14.5, 14.5, 0, 0, 0, 0
+AddShaftWall 2, bob, Brick, 0.5, -18, 7, 18, 7, 14.5, 14.5, 0, 0, 0, 0
+AddShaftWall 2, bob, Brick, 2, -18, -7, 18, -7, 14.5, 14.5, 0, 0, 0, 0
+
+#Machine room roof
+AddShaftFloor 2, bob, Brick, 0.5, -18, -6.5, 18, 7, 14.5, 14.5, false, false, 0, 0
+
+<EndFloor>
+
+#Lifts 1 & 2 creation code
+<Elevator 1>
+Name = Lift 1
+Type = Local
+Speed = 10
+Acceleration = 0.5
+Deceleration = 0.5
+AssignedShaft = 2
+Doors = 1
+ServicedFloors = 0 - 5
+CreateElevator true, -10, 0.5, 2
+OpenSound 1 = LiftExcelsior/corrib-sounds/tmsopen-lift1.wav
+CloseSound 1 = LiftExcelsior/corrib-sounds/tmsclose.wav
+UpChimeSound 1 = LiftExcelsior/corrib-sounds/tmsupchime.wav
+DownChimeSound 1 = LiftExcelsior/corrib-sounds/tmsdownchime.wav
+MotorStartSound = LiftExcelsior/from-others/elevstart10.wav
+MotorRunSound = LiftExcelsior/from-others/elevmove10.wav
+MotorStopSound = LiftExcelsior/from-others/elevstop10.wav
+CarIdleSound =
+AlarmSound = bell2.wav
+AlarmStopSound = bell2-stop.wav
+LevelingSpeed = 0.0300
+LevelingOffset = 0.0001
+ArrivalDelay = 1
+ChimeOnArrival = true
+LimitQueue = true
+NotifyEarly = 1
+AutoEnable = false
+<EndElevator>
+<Elevator 2>
+Name = Lift 2
+Type = Local
+Speed = 10
+Acceleration = 0.5
+Deceleration = 0.5
+AssignedShaft = 2
+Doors = 1
+ServicedFloors = 0 - 5
+CreateElevator true, 10, 0.5, 4
+OpenSound 1 = LiftExcelsior/corrib-sounds/tmsopen-lift2.wav
+CloseSound 1 = LiftExcelsior/corrib-sounds/tmsclose.wav
+UpChimeSound 1 = LiftExcelsior/corrib-sounds/tmsupchime.wav
+DownChimeSound 1 = LiftExcelsior/corrib-sounds/tmsdownchime.wav
+MotorStartSound = LiftExcelsior/from-others/elevstart10.wav
+MotorRunSound = LiftExcelsior/from-others/elevmove10.wav
+MotorStopSound = LiftExcelsior/from-others/elevstop10.wav
+CarIdleSound =
+AlarmSound = bell2.wav
+AlarmStopSound = bell2-stop.wav
+LevelingSpeed = 0.0300
+LevelingOffset = 0.0001
+ArrivalDelay = 1
+ChimeOnArrival = true
+LimitQueue = true
+NotifyEarly = 1
+AutoEnable = false
+<EndElevator>
+<Elevators 1 to 2>
+
+#Floor
+TextureOverride CabTrim, GreyTrim, CabTrim, CabTrim, CabTrim, CabTrim
+AddFloor bob, GreyTrim, 0.5, -4, -4.5, 4.5, 4.5, 0, 0, false, false, 0, 0
+
+#Ceiling
+AddFloor bob, CabTrim, 0.5, -4, -4.5, 4.5, 4.5, 9.5, 9.5, false, false, 0, 0
+
+#Back wall
+TextureOverride CabWall, CabTrim, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, CabWall, 0.5, -4, 4, 4, 4, 9, 9, 0, 0, 0, 0
+
+#Side walls
+WallOrientation = left
+TextureOverride CabWall, CabTrim, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, CabWall, 0.5, 4, -4, 4, 4.5, 9, 9, 0, 0, 0, 0
+TextureOverride CabTrim, CabWall, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, CabWall, 0.5, -4, -4, -4, 4, 9, 9, 0, 0, 0, 0
+
+#Internal doors
+AddDoorComponent 1, bob, InternalDoorRight, InternalDoorRight, 0.2, left, 1, 0.6, 0, -4.7, -2.9, -4.7, 8.5, 0, 0, 0, 0, 0
+AddDoorComponent 1, bob, InternalDoorLeft, InternalDoorLeft, 0.2, right, 1, 0.6, 0, -4.7, 2.9, -4.7, 8.5, 0, 0, 0, 0, 0
+AddDoorComponent 1, bob, Black, Black, 0.2, left, 1, 0.6, -0.1, -4.9, -3, -4.9, 8.5, 0, 0, 0, 0, 0
+AddDoorComponent 1, bob, Black, Black, 0.2, right, 1, 0.6, 0.1, -4.9, 3, -4.9, 8.5, 0, 0, 0, 0, 0
+FinishDoors 1
+
+#Shaft doors
+AddShaftDoorsComponent 1, bob, ShaftDoor, ShaftDoor, 0.2, left, 1, 0.6, 0, -5.5, -2.9, -5.5, 9, 0, 0, 0, 0, 0
+AddShaftDoorsComponent 1, bob, ShaftDoorFlipped, ShaftDoorFlipped, 0.2, right, 1, 0.6, 0, -5.5, 2.9, -5.5, 9, 0, 0, 0, 0, 0
+AddShaftDoorsComponent 1, bob, Black, Black, 0.2, left, 1, 0.6, -0.1, -5.3, -3, -5.3, 9, 0, 0, 0, 0, 0
+AddShaftDoorsComponent 1, bob, Black, Black, 0.2, right, 1, 0.6, 0.1, -5.3, 3, -5.3, 9, 0, 0, 0, 0, 0
+FinishShaftDoors 1
+
+#Internal door entrance plate
+AddFloor bob, CabTrim, 0, -2.9, -4.5, 2.9, -4, 0.01, 0.01, false, false, 0, 0
+
+#Internal door jambs
+TextureOverride CabTrim, Steel, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, Steel, 0.5, -2.9, -4.5, -4, -4.5, 9, 9, 0, 0, 0, 0
+TextureOverride CabTrim, Steel, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, Steel, 0.5, 2.9, -4.5, 4.5, -4.5, 9, 9, 0, 0, 0, 0
+TextureOverride CabTrim, Steel, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, Steel, 1, -2.9, -5, 2.9, -5, 0.5, 0.5, 8.5, 8.5, 0, 0
+
+#COP - trim
+AddWall bob, CabTrim, 0.1, -3.5, -3.9, -3.5, -2.55, 0.1, 0.1, 3.875, 3.875, 0, 0
+AddWall bob, CabTrim, 0.5, -3.5, -3.9, -3.5, -2.55, 0.1, 0.1, 8.4, 8.4, 0, 0
+AddWall bob, CabTrim, 0.1, -3.5, -3.9, -3.5, -3.8, 4.275, 4.275, 3.975, 3.975, 0, 0
+AddWall bob, CabTrim, 0.1, -3.5, -2.65, -3.5, -2.55, 4.275, 4.275, 3.975, 3.975, 0, 0
+AddWall bob, CabTrim, 0.1, -3.4, -3.9, -3, -3.9, 1.025, 0, 7.225, 8.25, 0, 0
+AddWall bob, CabTrim, 0.1, -3.4, -2.65, -3, -2.65, 1.025, 0, 7.225, 8.25, 0, 0
+AddWall bob, CabTrim, 0.5, -3.5, -3.9, -3.5, -3.8, 0.15, 0.15, 8.25, 8.25, 0, 0
+AddWall bob, CabTrim, 0.5, -3.5, -2.65, -3.5, -2.55, 0.15, 0.15, 8.25, 8.25, 0, 0
+
+#surface
+AddWall bob, Steel, 0.05, -3.5, -3.8, -3.5, -2.65, 4.45, 4.45, 3.975, 3.975, 0, 0
+
+#indicator
+AddFloor bob, Black, 0, -3.45, -3.8, -3.4, -2.65, 7.225, 7.225, false, false, 0, 0
+AddFloor bob, Black, 0, -3.4, -3.8, -3, -2.65, 7.225, 8.25, true, false, 0, 0
+AddWall bob, Black, 0, -3, -3.8, -3, -2.65, 0.15, 0.15, 8.25, 8.25, 0, 0
+AddWall bob, IndicatorLogo, 0, -2.99, -3.35, -2.99, -3.1, 0.12, 0.12, 8.265, 8.265, 0, 0
+
+#speaker
+AddWall bob, PanelSpeaker, 0, -3.44, -3.5, -3.44, -2.95, 0.18, 0.18, 6.965, 6.965, 0, 0
+
+#floor button panel
+CreatePanel Clear, 4, 3, right, -3.44, -3.225, 0.15, 0.15, 0.5, 0.5, 5, 0, 0
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, ButtonG, ButtonLitG, 3, 1, 0, 1, 1
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, Button1, ButtonLit1, 3, 2, 1, 1, 1
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, Button2, ButtonLit2, 3, 3, 2, 1, 1
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, Button3, ButtonLit3, 1, 1, 3, 1, 1
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, Button4, ButtonLit4, 1, 2, 4, 1, 1
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, Button5, ButtonLit5, 1, 3, 5, 1, 1
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 4, 1, 1, 1, 0, 0, 1, Off, SquareWhite
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 4, 2, 1, 1, 0, 0, 1, Off, SquareRed
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 4, 3, 1, 1, 0, 0, 1, Off, SquareBlue
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 2, 1, 1, 1, 0, 0, 1, Off, SquareGold
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 2, 2, 1, 1, 0, 0, 1, Off, SquareGreen
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 2, 3, 1, 1, 0, 0, 1, Off, SquarePink
+
+#control button panel
+CreatePanel Clear, 4, 1, right, -3.44, -3.55, 0.15, 0.15, 0.5, 0.5, 5.3, 0, 0
+AddControl 2, LiftExcelsior/corrib-sounds/tmspress.wav, 1, 1, 1, 1, 0, 0, 1, Open 1, ButtonOpen
+AddControl 2, LiftExcelsior/corrib-sounds/tmspress.wav, 1, 2, 1, 1, 0, 0, 1, Close 1, ButtonClose
+AddControl 2, LiftExcelsior/corrib-sounds/tmspress.wav, 1, 3, 1, 1, 0, 0, 1, Alarm, ButtonAlarm
+AddControl 2, LiftExcelsior/corrib-sounds/tmspress.wav, 1, 4, 1, 1, 0, 0, 1, Off, PanelLight
+
+#keyswitch panel
+CreatePanel Clear, 4, 1, right, -3.44, -3.45, 0.15, 0.15, 0.5, 0.5, 5.6, 0, 0
+AddControl 3, switch.wav, 1, 1, 1, 1, 0, 0, 1, Run, Stop, Keyswitch, KeyswitchLit
+AddControl 3, switch.wav, 1, 2, 1, 1, 0, 0, 1, IndOff, IndOn, Keyswitch, KeyswitchLit
+AddControl 3, switch.wav, 1, 3, 1, 1, 0, 0, 1, InsOff, InsOn, Keyswitch, KeyswitchLit
+
+#Door tracks
+AddFloor bob, Steel, 0.25, -6.5, -4.5, 6.5, -4.9, 0, 0, false, false, 0, 0
+AddFloor bob, Steel, 0.25, -6.5, -4.5, 6.5, -4.9, 9.5, 9.5, false, false, 0, 0
+AddWall bob, Steel, 0.25, -6.5, -4.5, -6.5, -4.9, 9.25, 9.25, 0, 0, 0, 0
+AddWall bob, Steel, 0.25, 6.25, -4.5, 6.25, -4.9, 9.25, 9.25, 0, 0, 0, 0
+
+#Chassis
+AddWall bob, GreyTrim, 1, -4, -0.5, 4.5, -0.5, 2, 2, 9.5, 9.5, 0, 0
+AddWall bob, GreyTrim, 1, -4, -0.5, 4.5, -0.5, 2, 2, -2.5, -2.5, 0, 0
+AddWall bob, GreyTrim, 1, -4, -0.5, -5, -0.5, 14, 14, -2.5, -2.5, 0, 0
+AddWall bob, GreyTrim, 1, 4.5, -0.5, 5.5, -0.5, 14, 14, -2.5, -2.5, 0, 0
+
+<EndElevators>
+<Elevators 1 to 2>
+
+#Ropes, counterweight and rails
+if[%elevator% = 1] MotorPosition = -9, 90, 0
+if[%elevator% = 2] MotorPosition = 9, 90, 0
+RopePosition = 0, 11.5, 0
+RopeTexture = Ropes
+if[%elevator% = 1] CreateCounterweight CounterweightFrame, Counterweight, 7, 0, 0.5, 6, 2, 0
+if[%elevator% = 2] CreateCounterweight CounterweightFrame, Counterweight, -7, 0, 0.5, 6, 2, 0
+AddRails Steel, Steel, 4.56, 0, true, 4, 0.25
+AddRails Steel, Steel, -4.06, 0, true, 4, 0.25
+
+<EndElevators>
+<Floors 0 to 5>
+
+#Lift 1 shaft decor - left door jamb
+WallOrientation = left
+AddShaftWall 2, bob, Steel, 1, -14, -7.5, -14, -5.5, 9, 9, 0, 0, 0, 0
+AddShaftWall 2, bob, Steel, 1.05, -13.95, -5.5, -13.95, -5, 9, 9, 0, 0, 0, 0
+
+#Lift 1 shaft decor - right door jamb
+WallOrientation = right
+AddShaftWall 2, bob, Steel, 1, -6, -7.5, -6, -5.5, 9, 9, 0, 0, 0, 0
+AddShaftWall 2, bob, Steel, 1.05, -6.05, -5.5, -6.05, -5, 9, 9, 0, 0, 0, 0
+
+#Lift 1 shaft decor - top door jamb
+WallOrientation = left
+AddShaftWall 2, bob, Steel, 2.5, -14, -7.5, -6, -7.5, 1, 1, 9, 9, 0, 0
+AddShaftWall 2, bob, Steel, 0.5, -12.9, -5.5, -7.1, -5.5, 0.1, 0.1, 8.9, 8.9, 0, 0
+
+#Lift 1 shaft decor - entrance plate
+AddShaftFloor 2, bob, CabTrim, 0, -13, -5.75, -7, -5, 0, 0, false, false, 0, 0
+if[%floor% = 0] AddShaftFloor 2, bob, Floor2, 0, -13, -7, -7, -5.75, 0, 0, false, false, 0, 0
+if[%floor% ! 0] AddShaftFloor 2, bob, FloorTrim, 0, -13, -7, -7, -5.75, 0, 0, false, false, 0, 0
+
+#Lift 2 shaft decor - left door jamb
+WallOrientation = right
+AddShaftWall 2, bob, Steel, 1, 14, -7.5, 14, -5.5, 9, 9, 0, 0, 0, 0
+AddShaftWall 2, bob, Steel, 1.05, 13.95, -5.5, 13.95, -5, 9, 9, 0, 0, 0, 0
+
+#Lift 2 shaft decor - right door jamb
+WallOrientation = left
+AddShaftWall 2, bob, Steel, 1, 6, -7.5, 6, -5.5, 9, 9, 0, 0, 0, 0
+AddShaftWall 2, bob, Steel, 1.05, 6.05, -5.5, 6.05, -5, 9, 9, 0, 0, 0, 0
+
+#Lift 2 shaft decor - top door jamb
+AddShaftWall 2, bob, Steel, 2.5, 14, -7.5, 6, -7.5, 1, 1, 9, 9, 0, 0
+AddShaftWall 2, bob, Steel, 0.5, 12.9, -5.5, 7.1, -5.5, 0.1, 0.1, 8.9, 8.9, 0, 0
+
+#Lift 2 shaft decor - entrance plate
+AddShaftFloor 2, bob, CabTrim, 0, 13, -5.75, 7, -5, 0, 0, false, false, 0, 0
+if[%floor% = 0] AddShaftFloor 2, bob, Floor2, 0, 13, -7, 7, -5.75, 0, 0, false, false, 0, 0
+if[%floor% ! 0] AddShaftFloor 2, bob, FloorTrim, 0, 13, -7, 7, -5.75, 0, 0, false, false, 0, 0
+
+#Shaft door tracks
+AddShaftFloor 2, bob, Steel, 0.25, 16.5, -5, 3.5, -4.6, 0, 0, false, false, 0, 0
+AddShaftFloor 2, bob, Steel, 0.25, 16.5, -5, 3.5, -4.6, 9.5, 9.5, false, false, 0, 0
+AddShaftWall 2, bob, Steel, 0.25, 16.25, -5, 16.25, -4.6, 9.5, 9.5, 0, 0, 0, 0
+AddShaftWall 2, bob, Steel, 0.25, 3.5, -5, 3.5, -4.6, 9.5, 9.5, 0, 0, 0, 0
+
+#Lanterns
+if[%floor% = 0] AddDirectionalIndicator 1, false, true, false, Clear, LanternUp, LanternUpLit, Clear, Clear, -10.55, 7.89, 10.5, front, 1.25, 1, false, 0, 0
+if[%floor% ! 0 & %floor% ! 5] AddDirectionalIndicator 1, false, false, false, Clear, LanternUp, LanternUpLit, LanternDown, LanternDownLit, -10.55, 7.89, 10.5, front, 2, 1, false, 0, 0
+if[%floor% = 5] AddDirectionalIndicator 1, false, true, false, Clear, LanternDown, LanternDownLit, LanternDown, LanternDownLit, -10.55, 7.89, 10.5, front, 1.25, 1, false, 0, 0
+if[%floor% = 0] AddDirectionalIndicator 2, false, true, false, Clear, LanternUp, LanternUpLit, Clear, Clear, 9.45, 7.89, 10.5, front, 1.25, 1, false, 0, 0
+if[%floor% ! 0 & %floor% ! 5] AddDirectionalIndicator 2, false, false, false, Clear, LanternUp, LanternUpLit, LanternDown, LanternDownLit, 9.45, 7.89, 10.5, front, 2, 1, false, 0, 0
+if[%floor% = 5] AddDirectionalIndicator 2, false, true, false, Clear, LanternDown, LanternDownLit, LanternDown, LanternDownLit, 9.45, 7.89, 10.5, front, 1.25, 1, false, 0, 0
+
+#L3&4 main shaft wall
+WallOrientation = right
+if[%floor% = 0] TextureOverride Brick, BrownMarble, Brick, Brick, Brick, Brick
+if[%floor% = 0] AddShaftWall 1, bob, BrownMarble, 2, -6, 7, 6, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 1] TextureOverride Brick, WallRed, Brick, Brick, Brick, Brick
+if[%floor% = 1] AddShaftWall 1, bob, WallRed, 2, -6, 7, 6, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 1] AddShaftWall 1, bob, Black, 0.25, -6, 7.25, 6, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 1] AddShaftWall 1, bob, GreyTrim, 0.25, -6, 7.25, -0.5, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 1] AddShaftWall 1, bob, GreyTrim, 0.25, 0.5, 7.25, 6, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 1] AddShaftWall 1, bob, Level1Parking, 0, -1.25, 7.01, 1.25, 7.01, 4, 4, 6, 6, 0, 0
+if[%floor% = 2] TextureOverride Brick, WallBlue, Brick, Brick, Brick, Brick
+if[%floor% = 2] AddShaftWall 1, bob, WallBlue, 2, -6, 7, 6, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 2] AddShaftWall 1, bob, Black, 0.25, -6, 7.25, 6, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 2] AddShaftWall 1, bob, GreyTrim, 0.25, -6, 7.25, -0.5, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 2] AddShaftWall 1, bob, GreyTrim, 0.25, 0.5, 7.25, 6, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 2] AddShaftWall 1, bob, Level2Parking, 0, -1.25, 7.01, 1.25, 7.01, 4, 4, 6, 6, 0, 0
+if[%floor% = 3] TextureOverride Brick, WallGold, Brick, Brick, Brick, Brick
+if[%floor% = 3] AddShaftWall 1, bob, WallGold, 2, -6, 7, 6, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 3] AddShaftWall 1, bob, Black, 0.25, -6, 7.25, 6, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 3] AddShaftWall 1, bob, GreyTrim, 0.25, -6, 7.25, -0.5, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 3] AddShaftWall 1, bob, GreyTrim, 0.25, 0.5, 7.25, 6, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 3] AddShaftWall 1, bob, Level3Parking, 0, -1.25, 7.01, 1.25, 7.01, 4, 4, 6, 6, 0, 0
+if[%floor% = 4] TextureOverride Brick, WallGreen, Brick, Brick, Brick, Brick
+if[%floor% = 4] AddShaftWall 1, bob, WallGreen, 2, -6, 7, 6, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 4] AddShaftWall 1, bob, Black, 0.25, -6, 7.25, 6, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 4] AddShaftWall 1, bob, GreyTrim, 0.25, -6, 7.25, -0.5, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 4] AddShaftWall 1, bob, GreyTrim, 0.25, 0.5, 7.25, 6, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 4] AddShaftWall 1, bob, Level4Parking, 0, -1.25, 7.01, 1.25, 7.01, 4, 4, 6, 6, 0, 0
+if[%floor% = 5] TextureOverride Brick, WallPink, Brick, Brick, Brick, Brick
+if[%floor% = 5] AddShaftWall 1, bob, WallPink, 2, -6, 7, 6, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 5] AddShaftWall 1, bob, Black, 0.25, -6, 7.25, 6, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 5] AddShaftWall 1, bob, GreyTrim, 0.25, -6, 7.25, -0.5, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 5] AddShaftWall 1, bob, GreyTrim, 0.25, 0.5, 7.25, 6, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 5] AddShaftWall 1, bob, Level5Parking, 0, -1.25, 7.01, 1.25, 7.01, 4, 4, 6, 6, 0, 0
+
+#L3&4 call panel
+WallOrientation = left
+if[%floor% = 0] AddShaftWall 1, bob, Brass, 0.1, -0.5, 7, 0.5, 7, 2, 2, 3.75, 3.75, 0, 0
+if[%floor% = 0] AddShaftWall 1, bob, Brass, 0, -0.4, 7.11, 0.4, 7.11, 1.8, 1.8, 3.85, 3.85, 0, 0
+if[%floor% = 0] AddShaftWall 1, bob, Bolt, 0, -0.05, 7.12, 0.05, 7.12, 0.1, 0.1, 4, 4, 0, 0
+if[%floor% = 0] AddShaftWall 1, bob, CallLogo, 0, -0.15, 7.12, 0.15, 7.12, 0.15, 0.15, 5.375, 5.375, 0, 0
+if[%floor% ! 0] AddShaftWall 1, bob, Steel, 0.1, -0.5, 7, 0.5, 7, 2, 2, 3.75, 3.75, 0, 0
+if[%floor% ! 0] AddShaftWall 1, bob, Steel, 0, -0.4, 7.11, 0.4, 7.11, 1.8, 1.8, 3.85, 3.85, 0, 0
+if[%floor% ! 0] AddShaftWall 1, bob, Bolt, 0, -0.05, 7.12, 0.05, 7.12, 0.1, 0.1, 4, 4, 0, 0
+if[%floor% ! 0] AddShaftWall 1, bob, CallLogo, 0, -0.15, 7.12, 0.15, 7.12, 0.15, 0.15, 5.375, 5.375, 0, 0
+
+#Shaft wall (over doorways)
+WallOrientation = right
+if[%floor% = 0] TextureOverride Brick, BrownMarble, Brick, Brick, Brick, Brick
+if[%floor% = 0] AddShaftWall 1, bob, BrownMarble, 2, -14, 7, -6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 0] TextureOverride Brick, BrownMarble, Brick, Brick, Brick, Brick
+if[%floor% = 0] AddShaftWall 1, bob, BrownMarble, 2, 14, 7, 6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 1] TextureOverride Brick, WallRed, Brick, Brick, Brick, Brick
+if[%floor% = 1] AddShaftWall 1, bob, WallRed, 2, -14, 7, -6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 1] TextureOverride Brick, WallRed, Brick, Brick, Brick, Brick
+if[%floor% = 1] AddShaftWall 1, bob, WallRed, 2, 14, 7, 6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 2] TextureOverride Brick, WallBlue, Brick, Brick, Brick, Brick
+if[%floor% = 2] AddShaftWall 1, bob, WallBlue, 2, -14, 7, -6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 2] TextureOverride Brick, WallBlue, Brick, Brick, Brick, Brick
+if[%floor% = 2] AddShaftWall 1, bob, WallBlue, 2, 14, 7, 6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 3] TextureOverride Brick, WallGold, Brick, Brick, Brick, Brick
+if[%floor% = 3] AddShaftWall 1, bob, WallGold, 2, -14, 7, -6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 3] TextureOverride Brick, WallGold, Brick, Brick, Brick, Brick
+if[%floor% = 3] AddShaftWall 1, bob, WallGold, 2, 14, 7, 6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 4] TextureOverride Brick, WallGreen, Brick, Brick, Brick, Brick
+if[%floor% = 4] AddShaftWall 1, bob, WallGreen, 2, -14, 7, -6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 4] TextureOverride Brick, WallGreen, Brick, Brick, Brick, Brick
+if[%floor% = 4] AddShaftWall 1, bob, WallGreen, 2, 14, 7, 6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 5] TextureOverride Brick, WallPink, Brick, Brick, Brick, Brick
+if[%floor% = 5] AddShaftWall 1, bob, WallPink, 2, -14, 7, -6, 7, 2, 2, 10, 10, 0, 0
+if[%floor% = 5] TextureOverride Brick, WallPink, Brick, Brick, Brick, Brick
+if[%floor% = 5] AddShaftWall 1, bob, WallPink, 2, 14, 7, 6, 7, 2, 2, 10, 10, 0, 0
+
+#Shaft wall ends
+if[%floor% = 0] TextureOverride Brick, BrownMarble, Brick, Brick, Brick, Brick
+if[%floor% = 0] AddShaftWall 1, bob, BrownMarble, 2, -14, 7, -18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 0] TextureOverride Brick, BrownMarble, Brick, Brick, Brick, Brick
+if[%floor% = 0] AddShaftWall 1, bob, BrownMarble, 2, 14, 7, 18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 1] TextureOverride Brick, WallRed, Brick, Brick, Brick, Brick
+if[%floor% = 1] AddShaftWall 1, bob, WallRed, 2, -14, 7, -18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 1] TextureOverride Brick, WallRed, Brick, Brick, Brick, Brick
+if[%floor% = 1] AddShaftWall 1, bob, WallRed, 2, 14, 7, 18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 1] AddShaftWall 1, bob, Black, 0.25, -14, 7.25, -18, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 1] AddShaftWall 1, bob, Black, 0.25, 14, 7.25, 18, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 1] AddShaftWall 1, bob, GreyTrim, 0.25, -14, 7.25, -18, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 1] AddShaftWall 1, bob, GreyTrim, 0.25, 14, 7.25, 18, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 2] TextureOverride Brick, WallBlue, Brick, Brick, Brick, Brick
+if[%floor% = 2] AddShaftWall 1, bob, WallBlue, 2, -14, 7, -18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 2] TextureOverride Brick, WallBlue, Brick, Brick, Brick, Brick
+if[%floor% = 2] AddShaftWall 1, bob, WallBlue, 2, 14, 7, 18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 2] AddShaftWall 1, bob, Black, 0.25, -14, 7.25, -18, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 2] AddShaftWall 1, bob, Black, 0.25, 14, 7.25, 18, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 2] AddShaftWall 1, bob, GreyTrim, 0.25, -14, 7.25, -18, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 2] AddShaftWall 1, bob, GreyTrim, 0.25, 14, 7.25, 18, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 3] TextureOverride Brick, WallGold, Brick, Brick, Brick, Brick
+if[%floor% = 3] AddShaftWall 1, bob, WallGold, 2, -14, 7, -18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 3] TextureOverride Brick, WallGold, Brick, Brick, Brick, Brick
+if[%floor% = 3] AddShaftWall 1, bob, WallGold, 2, 14, 7, 18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 3] AddShaftWall 1, bob, Black, 0.25, -14, 7.25, -18, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 3] AddShaftWall 1, bob, Black, 0.25, 14, 7.25, 18, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 3] AddShaftWall 1, bob, GreyTrim, 0.25, -14, 7.25, -18, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 3] AddShaftWall 1, bob, GreyTrim, 0.25, 14, 7.25, 18, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 4] TextureOverride Brick, WallGreen, Brick, Brick, Brick, Brick
+if[%floor% = 4] AddShaftWall 1, bob, WallGreen, 2, -14, 7, -18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 4] TextureOverride Brick, WallGreen, Brick, Brick, Brick, Brick
+if[%floor% = 4] AddShaftWall 1, bob, WallGreen, 2, 14, 7, 18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 4] AddShaftWall 1, bob, Black, 0.25, -14, 7.25, -18, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 4] AddShaftWall 1, bob, Black, 0.25, 14, 7.25, 18, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 4] AddShaftWall 1, bob, GreyTrim, 0.25, -14, 7.25, -18, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 4] AddShaftWall 1, bob, GreyTrim, 0.25, 14, 7.25, 18, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 5] TextureOverride Brick, WallPink, Brick, Brick, Brick, Brick
+if[%floor% = 5] AddShaftWall 1, bob, WallPink, 2, -14, 7, -18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 5] TextureOverride Brick, WallPink, Brick, Brick, Brick, Brick
+if[%floor% = 5] AddShaftWall 1, bob, WallPink, 2, 14, 7, 18, 7, 12, 12, 0, 0, 0, 0
+if[%floor% = 5] AddShaftWall 1, bob, Black, 0.25, -14, 7.25, -18, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 5] AddShaftWall 1, bob, Black, 0.25, 14, 7.25, 18, 7.25, 1, 1, 0, 0, 0, 0
+if[%floor% = 5] AddShaftWall 1, bob, GreyTrim, 0.25, -14, 7.25, -18, 7.25, 1, 1, 4, 4, 0, 0
+if[%floor% = 5] AddShaftWall 1, bob, GreyTrim, 0.25, 14, 7.25, 18, 7.25, 1, 1, 4, 4, 0, 0
+
+#Lantern panels
+AddShaftWall 1, bob, Steel, 0.1, -11.625, 7.1, -8.375, 7.1, 1, 1, 10.5, 10.5, 0, 0
+AddShaftWall 1, bob, Steel, 0.1, 11.625, 7.1, 8.375, 7.1, 1, 1, 10.5, 10.5, 0, 0
+
+#Back shaft walls
+WallOrientation = left
+AddShaftWall 1, bob, Brick, 0.5, -18, 5, -18, -7, 14.5, 14.5, 0, 0, 0, 0
+WallOrientation = right
+AddShaftWall 1, bob, Brick, 0.5, 18, 5, 18, -7, 14.5, 14.5, 0, 0, 0, 0
+AddShaftWall 1, bob, Brick, 0.5, -18, -7, 18, -7, 14.5, 14.5, 0, 0, 0, 0
+
+<EndFloors>
+<Floor -1>
+
+#Lift pits
+AddShaftFloor 1, bob, Brick, 0.5, -18, 6.5, 18, -7, 0, 0, false, false, 0, 0
+WallOrientation = left
+AddShaftWall 1, bob, Brick, 0.5, -18, 5, -18, -7, 6.5, 6.5, 0, 0, 0, 0
+WallOrientation = right
+AddShaftWall 1, bob, Brick, 2, -18, 7, -13, 7, 6.5, 6.5, 0, 0, 0, 0
+AddShaftWall 1, bob, Brick, 2, -13, 7, -7, 7, 6.49, 6.49, 0, 0, 0, 0
+AddShaftWall 1, bob, Brick, 2, -7, 7, 7, 7, 6.5, 6.5, 0, 0, 0, 0
+AddShaftWall 1, bob, Brick, 2, 7, 7, 13, 7, 6.49, 6.49, 0, 0, 0, 0
+AddShaftWall 1, bob, Brick, 2, 13, 7, 18, 7, 6.5, 6.5, 0, 0, 0, 0
+AddShaftWall 1, bob, Brick, 0.5, 18, 5, 18, -7, 6.5, 6.5, 0, 0, 0, 0
+AddShaftWall 1, bob, Brick, 0.5, -18, -7, 18, -7, 6.5, 6.5, 0, 0, 0, 0
+
+<EndFloor>
+<Floors 0 to 5>
+
+#Interfloor walls at the front of the shaft
+AddShaftWall 1, bob, Brick, 2, -18, 7, -13, 7, 2.5, 2.5, 12, 12, 0, 0
+AddShaftWall 1, bob, Brick, 2, -13, 7, -7, 7, 2.49, 2.49, 12, 12, 0, 0
+AddShaftWall 1, bob, Brick, 2, -7, 7, 7, 7, 2.5, 2.5, 12, 12, 0, 0
+AddShaftWall 1, bob, Brick, 2, 7, 7, 13, 7, 2.49, 2.49, 12, 12, 0, 0
+AddShaftWall 1, bob, Brick, 2, 13, 7, 18, 7, 2.5, 2.5, 12, 12, 0, 0
+<EndFloors>
+<Floor 6>
+
+#Machine room floor
+AddShaftFloor 1, bob, Brick, 0.5, -18, 6.5, 18, -7, 0, 0, false, false, 0, 0
+
+#Machine room walls
+WallOrientation = left
+AddShaftWall 1, bob, Brick, 0.5, -18, 5, -18, -7, 14.5, 14.5, 0, 0, 0, 0
+WallOrientation = right
+AddShaftWall 1, bob, Brick, 0.5, 18, 5, 18, -7, 14.5, 14.5, 0, 0, 0, 0
+AddShaftWall 1, bob, Brick, 0.5, -18, -7, 18, -7, 14.5, 14.5, 0, 0, 0, 0
+AddShaftWall 1, bob, Brick, 2, -18, 7, 18, 7, 14.5, 14.5, 0, 0, 0, 0
+
+#Machine room roof
+AddShaftFloor 1, bob, Brick, 0.5, -18, 6.5, 18, -7, 14.5, 14.5, false, false, 0, 0
+<EndFloor>
+
+#Lifts 3 & 4 creation code
+<Elevator 3>
+Name = Lift 3
+Type = Local
+Speed = 10
+Acceleration = 0.5
+Deceleration = 0.5
+AssignedShaft = 1
+Doors = 1
+ServicedFloors = 0 - 5
+CreateElevator true, 10, -0.5, 5
+OpenSound 1 = LiftExcelsior/corrib-sounds/tmsopen-lift3.wav
+CloseSound 1 = LiftExcelsior/corrib-sounds/tmsclose.wav
+UpChimeSound 1 = LiftExcelsior/corrib-sounds/tmsupchime.wav
+DownChimeSound 1 = LiftExcelsior/corrib-sounds/tmsdownchime.wav
+MotorStartSound = LiftExcelsior/from-others/elevstart10.wav
+MotorRunSound = LiftExcelsior/from-others/elevmove10.wav
+MotorStopSound = LiftExcelsior/from-others/elevstop10.wav
+CarIdleSound = LiftExcelsior/corrib-sounds/tmsidle-lift3.wav
+AlarmSound = bell2.wav
+AlarmStopSound = bell2-stop.wav
+LevelingSpeed = 0.0300
+LevelingOffset = 0.0001
+ArrivalDelay = 1
+ChimeOnArrival = true
+LimitQueue = true
+NotifyEarly = 1
+AutoEnable = false
+<EndElevator>
+<Elevator 4>
+Name = Lift 4
+Type = Local
+Speed = 10
+Acceleration = 0.5
+Deceleration = 0.5
+AssignedShaft = 1
+Doors = 1
+ServicedFloors = 0 - 5
+CreateElevator true, -10, -0.5, 0
+OpenSound 1 = LiftExcelsior/corrib-sounds/tmsopen-lift2.wav
+CloseSound 1 = LiftExcelsior/corrib-sounds/tmsclose.wav
+UpChimeSound 1 = LiftExcelsior/corrib-sounds/tmsupchime.wav
+DownChimeSound 1 = LiftExcelsior/corrib-sounds/tmsdownchime.wav
+MotorStartSound = LiftExcelsior/from-others/elevstart10.wav
+MotorRunSound = LiftExcelsior/from-others/elevmove10.wav
+MotorStopSound = LiftExcelsior/from-others/elevstop10.wav
+CarIdleSound = LiftExcelsior/corrib-sounds/tmsidle-lift4.wav
+AlarmSound = bell2.wav
+AlarmStopSound = bell2-stop.wav
+LevelingSpeed = 0.0300
+LevelingOffset = 0.0001
+ArrivalDelay = 1
+ChimeOnArrival = true
+LimitQueue = true
+NotifyEarly = 1
+AutoEnable = false
+<EndElevator>
+<Elevators 3 to 4>
+
+#Floor
+TextureOverride CabTrim, GreyTrim, CabTrim, CabTrim, CabTrim, CabTrim
+AddFloor bob, GreyTrim, 0.5, -4, -4.5, 4.5, 4.5, 0, 0, false, false, 0, 0
+
+#Ceiling
+AddFloor bob, CabTrim, 0.5, -4, -4.5, 4.5, 4.5, 9.5, 9.5, false, false, 0, 0
+
+#Back wall
+TextureOverride CabTrim, CabWall, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, CabWall, 0.5, -4, -4, 4, -4, 9, 9, 0, 0, 0, 0
+
+#Side walls
+WallOrientation = left
+TextureOverride CabWall, CabTrim, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, CabWall, 0.5, 4, 4.5, 4, -4.5, 9, 9, 0, 0, 0, 0
+TextureOverride CabTrim, CabWall, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, CabWall, 0.5, -4, -4, -4, 4, 9, 9, 0, 0, 0, 0
+
+#Internal doors
+AddDoorComponent 1, bob, InternalDoorLeft, InternalDoorLeft, 0.2, left, 1.6, 0.6, 0, 4.5, -2.9, 4.5, 8.5, 0, 0, 0, 0, 0
+AddDoorComponent 1, bob, InternalDoorRight, InternalDoorRight, 0.2, right, 1.6, 0.6, 0, 4.5, 2.9, 4.5, 8.5, 0, 0, 0, 0, 0
+AddDoorComponent 1, bob, Black, Black, 0.2, left, 1.6, 0.6, -0.1, 4.7, -3, 4.7, 8.5, 0, 0, 0, 0, 0
+AddDoorComponent 1, bob, Black, Black, 0.2, right, 1.6, 0.6, 0.1, 4.7, 3, 4.7, 8.5, 0, 0, 0, 0, 0
+FinishDoors 1
+
+#Shaft doors
+AddShaftDoorsComponent 1, bob, ShaftDoorFlipped, ShaftDoorFlipped, 0.2, left, 1.6, 0.6, 0, 5.3, -2.9, 5.3, 9, 0, 0, 0, 0, 0
+AddShaftDoorsComponent 1, bob, ShaftDoor, ShaftDoor, 0.2, right, 1.6, 0.6, 0, 5.3, 2.9, 5.3, 9, 0, 0, 0, 0, 0
+AddShaftDoorsComponent 1, bob, Black, Black, 0.2, left, 1.6, 0.6, -0.1, 5.1, -3, 5.1, 9, 0, 0, 0, 0, 0
+AddShaftDoorsComponent 1, bob, Black, Black, 0.2, right, 1.6, 0.6, 0.1, 5.1, 3, 5.1, 9, 0, 0, 0, 0, 0
+FinishShaftDoors 1
+
+#Internal door entrance plate
+AddFloor bob, CabTrim, 0, -2.9, 4.5, 2.9, 4, 0.01, 0.01, false, false, 0, 0
+
+#Internal door jambs
+TextureOverride Steel, CabTrim, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, Steel, 0.5, 2.9, 4, 4, 4, 9, 9, 0, 0, 0, 0
+TextureOverride Steel, CabTrim, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, Steel, 0.5, -2.9, 4, -4.5, 4, 9, 9, 0, 0, 0, 0
+TextureOverride Steel, CabTrim, CabTrim, CabTrim, CabTrim, CabTrim
+AddWall bob, Steel, 1, -2.9, 4, 2.9, 4, 0.5, 0.5, 8.5, 8.5, 0, 0
+
+#COP - trim
+WallOrientation = right
+AddWall bob, CabTrim, 0.1, 4, 3.9, 4, 2.55, 0.1, 0.1, 3.875, 3.875, 0, 0
+AddWall bob, CabTrim, 0.5, 4, 3.9, 4, 2.55, 0.1, 0.1, 8.4, 8.4, 0, 0
+AddWall bob, CabTrim, 0.1, 4, 3.9, 4, 3.8, 4.275, 4.275, 3.975, 3.975, 0, 0
+AddWall bob, CabTrim, 0.1, 4, 2.65, 4, 2.55, 4.275, 4.275, 3.975, 3.975, 0, 0
+AddWall bob, CabTrim, 0.1, 3.9, 3.9, 3.5, 3.9, 1.025, 0, 7.225, 8.25, 0, 0
+AddWall bob, CabTrim, 0.1, 3.9, 2.65, 3.5, 2.65, 1.025, 0, 7.225, 8.25, 0, 0
+AddWall bob, CabTrim, 0.5, 4, 3.9, 4, 3.8, 0.15, 0.15, 8.25, 8.25, 0, 0
+AddWall bob, CabTrim, 0.5, 4, 2.65, 4, 2.55, 0.15, 0.15, 8.25, 8.25, 0, 0
+
+#surface
+AddWall bob, Steel, 0.05, 4, 3.8, 4, 2.65, 4.45, 4.45, 3.975, 3.975, 0, 0
+
+#indicator
+AddFloor bob, Black, 0, 3.95, 3.8, 3.9, 2.65, 7.225, 7.225, false, false, 0, 0
+AddFloor bob, Black, 0, 3.9, 3.8, 3.5, 2.65, 7.225, 8.25, true, false, 0, 0
+AddWall bob, Black, 0, 3.5, 3.8, 3.5, 2.65, 0.15, 0.15, 8.25, 8.25, 0, 0
+AddWall bob, IndicatorLogo, 0, 3.49, 3.35, 3.49, 3.1, 0.12, 0.12, 8.265, 8.265, 0, 0
+
+#speaker
+AddWall bob, PanelSpeaker, 0, 3.94, 3.5, 3.94, 2.95, 0.18, 0.18, 6.965, 6.965, 0, 0
+
+#floor button panel
+CreatePanel Clear, 4, 3, left, 3.94, 3.225, 0.15, 0.15, 0.5, 0.5, 5, 0, 0
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, ButtonG, ButtonLitG, 3, 1, 0, 1, 1
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, Button1, ButtonLit1, 3, 2, 1, 1, 1
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, Button2, ButtonLit2, 3, 3, 2, 1, 1
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, Button3, ButtonLit3, 1, 1, 3, 1, 1
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, Button4, ButtonLit4, 1, 2, 4, 1, 1
+AddButton 1, LiftExcelsior/corrib-sounds/tmspress.wav, Button5, ButtonLit5, 1, 3, 5, 1, 1
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 4, 1, 1, 1, 0, 0, 1, Off, SquareWhite
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 4, 2, 1, 1, 0, 0, 1, Off, SquareRed
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 4, 3, 1, 1, 0, 0, 1, Off, SquareBlue
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 2, 1, 1, 1, 0, 0, 1, Off, SquareGold
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 2, 2, 1, 1, 0, 0, 1, Off, SquareGreen
+AddControl 1, LiftExcelsior/corrib-sounds/tmspress.wav, 2, 3, 1, 1, 0, 0, 1, Off, SquarePink
+
+#control button panel
+CreatePanel Clear, 4, 1, left, 3.94, 3.55, 0.15, 0.15, 0.5, 0.5, 5.3, 0, 0
+AddControl 2, LiftExcelsior/corrib-sounds/tmspress.wav, 1, 1, 1, 1, 0, 0, 1, Open 1, ButtonOpen
+AddControl 2, LiftExcelsior/corrib-sounds/tmspress.wav, 1, 2, 1, 1, 0, 0, 1, Close 1, ButtonClose
+AddControl 2, LiftExcelsior/corrib-sounds/tmspress.wav, 1, 3, 1, 1, 0, 0, 1, Alarm, ButtonAlarm
+AddControl 2, LiftExcelsior/corrib-sounds/tmspress.wav, 1, 4, 1, 1, 0, 0, 1, Off, PanelLight
+
+#keyswitch panel
+CreatePanel Clear, 4, 1, left, 3.94, 3.45, 0.15, 0.15, 0.5, 0.5, 5.6, 0, 0
+AddControl 3, switch.wav, 1, 1, 1, 1, 0, 0, 1, Run, Stop, Keyswitch, KeyswitchLit
+AddControl 3, switch.wav, 1, 2, 1, 1, 0, 0, 1, IndOff, IndOn, Keyswitch, KeyswitchLit
+AddControl 3, switch.wav, 1, 3, 1, 1, 0, 0, 1, InsOff, InsOn, Keyswitch, KeyswitchLit
+
+#Door tracks
+AddFloor bob, Steel, 0.25, -6.5, 4.5, 6.5, 4.9, 0, 0, false, false, 0, 0
+AddFloor bob, Steel, 0.25, -6.5, 4.5, 6.5, 4.9, 9.5, 9.5, false, false, 0, 0
+AddWall bob, Steel, 0.25, -6.25, 4.5, -6.25, 4.9, 9.25, 9.25, 0, 0, 0, 0
+AddWall bob, Steel, 0.25, 6.5, 4.5, 6.5, 4.9, 9.25, 9.25, 0, 0, 0, 0
+
+#Chassis
+AddWall bob, GreyTrim, 1, -4, 0.5, 4.5, 0.5, 2, 2, 9.5, 9.5, 0, 0
+AddWall bob, GreyTrim, 1, -4, 0.5, 4.5, 0.5, 2, 2, -2.5, -2.5, 0, 0
+AddWall bob, GreyTrim, 1, -4, 0.5, -5, 0.5, 14, 14, -2.5, -2.5, 0, 0
+AddWall bob, GreyTrim, 1, 4.5, 0.5, 5.5, 0.5, 14, 14, -2.5, -2.5, 0, 0
+
+<EndElevators>
+<Elevators 3 to 4>
+
+#Ropes, counterweight and rails
+if[%elevator% = 4] MotorPosition = -9, 90, 0
+if[%elevator% = 3] MotorPosition = 9, 90, 0
+RopePosition = 0, 11.5, 0
+RopeTexture = Ropes
+if[%elevator% = 4] CreateCounterweight CounterweightFrame, Counterweight, 7, 0, 0.5, 6, 2, 0
+if[%elevator% = 3] CreateCounterweight CounterweightFrame, Counterweight, -7, 0, 0.5, 6, 2, 0
+AddRails Steel, Steel, 4.56, 0, true, 4, 0.25
+AddRails Steel, Steel, -4.06, 0, true, 4, 0.25
+
+<EndElevators>
+<Floors 0 to 5>
+
+#Lift 4 shaft decor - left door jamb
+WallOrientation = left
+AddShaftWall 1, bob, Steel, 1, -14, 7.5, -14, 5.5, 9, 9, 0, 0, 0, 0
+AddShaftWall 1, bob, Steel, 1.05, -13.95, 5.5, -13.95, 5, 9, 9, 0, 0, 0, 0
+
+#Lift 4 shaft decor - right door jamb
+WallOrientation = right
+AddShaftWall 1, bob, Steel, 1, -6, 7.5, -6, 5.5, 9, 9, 0, 0, 0, 0
+AddShaftWall 1, bob, Steel, 1.05, -6.05, 5.5, -6.05, 5, 9, 9, 0, 0, 0, 0
+
+#Lift 4 shaft decor - top door jamb
+AddShaftWall 1, bob, Steel, 2.5, -14, 7.5, -6, 7.5, 1, 1, 9, 9, 0, 0
+AddShaftWall 1, bob, Steel, 0.5, -12.9, 5.5, -7.1, 5.5, 0.1, 0.1, 8.9, 8.9, 0, 0
+
+#Lift 4 shaft decor - entrance plate
+AddShaftFloor 1, bob, CabTrim, 0, -13, 5.75, -7, 5, 0, 0, false, false, 0, 0
+if[%floor% = 0] AddShaftFloor 1, bob, Floor2, 0, -13, 7, -7, 5.75, 0, 0, false, false, 0, 0
+if[%floor% ! 0] AddShaftFloor 1, bob, FloorTrim, 0, -13, 7, -7, 5.75, 0, 0, false, false, 0, 0
+
+#Lift 3 shaft decor - left door jamb
+WallOrientation = right
+AddShaftWall 1, bob, Steel, 1, 14, 7.5, 14, 5.5, 9, 9, 0, 0, 0, 0
+AddShaftWall 1, bob, Steel, 1.05, 13.95, 5.5, 13.95, 5, 9, 9, 0, 0, 0, 0
+
+#Lift 3 shaft decor - right door jamb
+WallOrientation = left
+AddShaftWall 1, bob, Steel, 1, 6, 7.5, 6, 5.5, 9, 9, 0, 0, 0, 0
+AddShaftWall 1, bob, Steel, 1.05, 6.05, 5.5, 6.05, 5, 9, 9, 0, 0, 0, 0
+
+#Lift 3 shaft decor - top door jamb
+WallOrientation = right
+AddShaftWall 1, bob, Steel, 2.5, 14, 7.5, 6, 7.5, 1, 1, 9, 9, 0, 0
+AddShaftWall 1, bob, Steel, 0.5, 12.9, 5.5, 7.1, 5.5, 0.1, 0.1, 8.9, 8.9, 0, 0
+
+#Lift 3 shaft decor - entrance plate
+AddShaftFloor 1, bob, CabTrim, 0, 13, 5.75, 7, 5, 0, 0, false, false, 0, 0
+if[%floor% = 0] AddShaftFloor 1, bob, Floor2, 0, 13, 7, 7, 5.75, 0, 0, false, false, 0, 0
+if[%floor% ! 0] AddShaftFloor 1, bob, FloorTrim, 0, 13, 7, 7, 5.75, 0, 0, false, false, 0, 0
+
+#Shaft door tracks
+AddShaftFloor 1, bob, Steel, 0.25, 16.5, 5, 3.5, 4.6, 0, 0, false, false, 0, 0
+AddShaftFloor 1, bob, Steel, 0.25, 16.5, 5, 3.5, 4.6, 9.5, 9.5, false, false, 0, 0
+AddShaftWall 1, bob, Steel, 0.25, 16.25, 5, 16.25, 4.6, 9.5, 9.5, 0, 0, 0, 0
+AddShaftWall 1, bob, Steel, 0.25, 3.5, 5, 3.5, 4.6, 9.5, 9.5, 0, 0, 0, 0
+
+AddShaftFloor 1, bob, Steel, 0.25, -16.5, 5, -3.5, 4.6, 0, 0, false, false, 0, 0
+AddShaftFloor 1, bob, Steel, 0.25, -16.5, 5, -3.5, 4.6, 9.5, 9.5, false, false, 0, 0
+AddShaftWall 1, bob, Steel, 0.25, -16.25, 5, -16.25, 4.6, 9.5, 9.5, 0, 0, 0, 0
+AddShaftWall 1, bob, Steel, 0.25, -3.5, 5, -3.5, 4.6, 9.5, 9.5, 0, 0, 0, 0
+
+if[%floor% = 0] AddDirectionalIndicator 4, false, true, false, Clear, LanternUp, LanternUpLit, Clear, Clear, -9.45, -27.89, 10.5, back, 1.25, 1, false, 0, 0
+if[%floor% ! 0 & %floor% ! 5] AddDirectionalIndicator 4, false, false, false, Clear, LanternUp, LanternUpLit, LanternDown, LanternDownLit, -9.45, -27.89, 10.5, back, 2, 1, false, 0, 0
+if[%floor% = 5] AddDirectionalIndicator 4, false, true, false, Clear, LanternDown, LanternDownLit, LanternDown, LanternDownLit, -9.45, -27.89, 10.5, back, 1.25, 1, false, 0, 0
+if[%floor% = 0] AddDirectionalIndicator 3, false, true, false, Clear, LanternUp, LanternUpLit, Clear, Clear, 10.55, -27.89, 10.5, back, 1.25, 1, false, 0, 0
+if[%floor% ! 0 & %floor% ! 5] AddDirectionalIndicator 3, false, false, false, Clear, LanternUp, LanternUpLit, LanternDown, LanternDownLit, 10.55, -27.89, 10.5, back, 2, 1, false, 0, 0
+if[%floor% = 5] AddDirectionalIndicator 3, false, true, false, Clear, LanternDown, LanternDownLit, LanternDown, LanternDownLit, 10.55, -27.89, 10.5, back, 1.25, 1, false, 0, 0
+<EndFloors>
+<Floors 0 to 5>
+
+#Call buttons
+CallButtonElevators = 1, 2, 3, 4
+CreateCallButtons LiftExcelsior/corrib-sounds/tmscallpress.wav, Clear, CallButtonUp, CallButtonUpLit, CallButtonDown, CallButtonDownLit, 0, 7.89, 4.25, front, 0.5, 1, false, 0, 0
+
+CallButtonElevators = 1, 2, 3, 4
+CreateCallButtons LiftExcelsior/corrib-sounds/tmscallpress.wav, Clear, CallButtonUp, CallButtonUpLit, CallButtonDown, CallButtonDownLit, 0, -27.89, 4.25, back, 0.5, 1, false, 0, 0
+
+#Lift lobby - floor
+if[%floor% = 0] AddFloor bob, Floor2, 0, -18, 8, 18, -28, 0, 0, false, false, 0, 0, true
+if[%floor% ! 0] AddFloor bob, Floor, 0, -18, 8, 18, -28, 0, 0, false, false, 0, 0, true
+
+#ceiling
+AddFloor bob, Wall, 0, -18, 8, 18, -28, 12, 12, false, false, 0, 0, true
+
+#front and back walls
+if[%floor% ! 0] AddWall bob, Windows, 0.1, 18, 8, 18, -28, 12, 12, 0, 0, 0, 0, true
+AddWall bob, Wall, 0.1, 18, 8, 18, -28, 2.5, 2.5, 12, 12, 0, 0, true
+AddWall bob, Windows, 0.1, -18, 8, -18, -28, 12, 12, 0, 0, 0, 0, true
+AddWall bob, Wall, 0.1, -18, 8, -18, -28, 2.5, 2.5, 12, 12, 0, 0, true
+
+<EndFloors>
+
+#Fixes
+<floors 0 to 5>
+	CreateWallBox2 external, bob, CabTrim, -18, 8, 2, 2, %fullheight%, 0, 0, 0, false, true, true, false
+	CreateWallBox2 external, bob, CabTrim, -18, -28, 2, 2, %fullheight%, 0, 0, 0, false, true, true, false
+	CreateWallBox2 external, bob, CabTrim, 18, 8, 2, 2, %fullheight%, 0, 0, 0, false, true, true, false
+	CreateWallBox2 external, bob, CabTrim, 18, -28, 2, 2, %fullheight%, 0, 0, 0, false, true, true, false
+<endfloors>
+
