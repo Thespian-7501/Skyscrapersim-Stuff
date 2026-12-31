@@ -1,0 +1,854 @@
+#Echelon Mall Structure
+#(c) 2021, Skyscraper Simulator Showcase
+
+
+#--------------------------------------------------------------------------------------
+
+#Copyright Information
+	#Please do not redistrubute the building file without my prior permission.
+	#If you want to record a video of the building, please give me credit.
+
+	#Note: This is a real project based off of a true story.
+
+
+#Building Information 
+
+#Globals
+<Globals>
+    Name = Echelon Mall Structure
+    Designer = Skyscraper Simulator Showcase
+    Location = Voorhees, New Jersey
+    Description = A 1:1 Accurate recreation of the former Echelon Mall
+    Version = 1
+    HorizScale = 1
+    CameraFloor = 0
+    CameraPosition = 0, 0
+    CameraRotation = 0, 0, 0
+    Sky = night
+	Location = 25, -80
+    DateTime = 2451331 
+<EndGlobals>
+
+<Textures>
+Load data/S3/solidbeam.png, beam, 1, 1, force
+Load data/S3/truss.png, truss, 1, 1, force
+Load data/S3/trussplate.png, plate, 0.25, 0.25
+Load data/S3/solidbeam8.png, beam5, 1, 1, force
+Load data/S3/solidbeam6.png, beam6, 1, 1, force
+Load data/S3/truss6.png, truss4, 1, 1, force
+Load data/S3/truss6.png, truss4X, 1, 1, force
+Load data/S3/truss8.png, truss5, 1, 1, force
+Load data/S3/trussplate8.png, plate5, 0.25, 0.25
+Load data/S3/trussplate6.png, plate4, 0.25, 0.25
+Load data/S3/trussplate9.png, plate9, 0.25, 0.25
+Load data/S3/solidbeam9.png, beam9, 1, 1, force
+Load data/S3/truss9.png, truss9, 1, 1, force
+Load data/S3/solidbeam6.png, beam4H, 1, 1, force
+Load data/S3/solidbeam6.png, beam4V, 1, 1, force
+
+
+<EndTextures>
+
+#Floor Assignments
+ 
+<Floor -1>
+    ID = B
+    Name = Basement
+    Type = Lobby
+    Height = 12.5
+    InterfloorHeight = 2.5
+ #   Altitude = -12.4
+ 
+<EndFloor>
+
+<Floor 0>
+    ID = 1
+    Name = Lower Level
+    Type = Lobby
+    Height = 12.5
+    InterfloorHeight = 2.5
+    Altitude = -2.4
+    Group = 1
+	Group = 2
+	Group = 3
+	Group = 4
+<EndFloor>
+
+<Floor 1>
+    ID = 2
+    Name = Upper Level
+    Type = Lobby
+	Height = 12.5
+    InterfloorHeight = 2.5
+    Group = 0
+	Group = 2
+	Group = 3
+	Group = 4
+<EndFloor>
+
+<Floor 2>
+    ID = 3
+    Name = 3
+    Type = Lobby
+	Height = 12.5
+    InterfloorHeight = 2.5
+    Group = 0
+	Group = 1
+	Group = 3
+	Group = 4
+<EndFloor>
+
+<Floor 3>
+    ID = 4
+    Name = 4
+    Type = Lobby
+	Height = 12.5
+    InterfloorHeight = 2.5
+    Group = 0
+	Group = 1
+	Group = 2
+	Group = 4
+<EndFloor>
+
+<Floor 4>
+    ID = 5
+    Name = 5
+    Type = Lobby
+	Height = 12.5
+    InterfloorHeight = 2.5
+    Group = 0
+	Group = 1
+	Group = 2
+	Group = 3
+<EndFloor>
+
+<Floor 0>
+#Phase 1 Lower Level Truss System
+DrawWalls = true, true, true, true, true, true
+AddWall Truss1A, truss, 0, -320, 105, -200, 105, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss1B, truss, 0, -200, 105, -120, 105, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss2A, truss, 0, -320, 100, -200, 100, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss2B, truss, 0, -200, 100, -120, 100, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss3A, truss, 0, -320, 95, -200, 95, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss3B, truss, 0, -200, 95, -120, 95, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss4A, truss, 0, -320, 90, -200, 90, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss4B, truss, 0, -200, 90, -120, 90, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss5A, truss, 0, -630, 85, -500, 85, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss5B, truss, 0, -500, 85, -370, 85, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss5C, truss, 0, -320, 85, -120, 85, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss6A, truss, 0, -630, 80, -500, 80, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss6B, truss, 0, -500, 80, -370, 80, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss6C, truss, 0, -320, 80, -120, 80, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss7A, truss, 0, -630, 75, -500, 75, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss7B, truss, 0, -500, 75, -370, 75, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss7C, truss, 0, -320, 75, -120, 75, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss8A, truss, 0, -630, 70, -500, 70, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss8B, truss, 0, -500, 70, -370, 70, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss8C, truss, 0, -320, 70, -120, 70, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss9A, truss, 0, -630, 65, -370, 65, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss9B, truss, 0, -320, 65, -120, 65, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss10A, truss, 0, -630, 60, -370, 60, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss10B, truss, 0, -320, 60, -120, 60, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss11A, truss, 0, -630, 55, -370, 55, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss11B, truss, 0, -320, 55, -120, 55, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss12A, truss, 0, -630, 50, -370, 50, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss12B, truss, 0, -320, 50, -120, 50, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss12C, beam, 0, -120, 50, 0, 50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Truss12D, beam, 0, 0, 50, 90, 50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+
+AddWall Truss14A, truss, 0, -630, 45, 0, 45, 3.5, 3.5, 11.45, 11.45, 63, 1, false
+AddWall Truss14B, truss, 0, 0, 45, 90, 45, 3.5, 3.5, 11.45, 11.45, 9, 1, false
+AddWall Truss15A, truss, 0, -630, 40, -30, 40, 3.5, 3.5, 11.45, 11.45, 60, 1, false
+AddWall Truss15B, truss, 0, 30, 40, 90, 40, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss16A, truss, 0, -630, 35, -30, 35, 3.5, 3.5, 11.45, 11.45, 60, 1, false
+AddWall Truss16B, truss, 0, 30, 35, 90, 35, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss17A, truss, 0, -630, 30, -30, 30, 3.5, 3.5, 11.45, 11.45, 60, 1, false
+AddWall Truss17B, truss, 0, 30, 30, 90, 30, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss18A, truss, 0, -630, 25, -27.5, 25, 3.5, 3.5, 11.45, 11.45, 60.25, 1, false
+AddWall Truss18B, truss, 0, 27.5, 25, 90, 25, 3.5, 3.5, 11.45, 11.45, 6.25, 1, false
+AddWall Truss19A, truss, 0, -630, 20, -27.5, 20, 3.5, 3.5, 11.45, 11.45, 60.25, 1, false
+AddWall Truss19B, truss, 0, 27.5, 20, 90, 20, 3.5, 3.5, 11.45, 11.45, 6.25, 1, false
+AddWall Truss20A, truss, 0, -630, 15, -27.5, 15, 3.5, 3.5, 11.45, 11.45, 60.25, 1, false
+AddWall Truss20B, truss, 0, 27.5, 15, 90, 15, 3.5, 3.5, 11.45, 11.45, 6.25, 1, false
+AddWall Truss21A, truss, 0, -630, 10, -30, 10, 3.5, 3.5, 11.45, 11.45, 60, 1, false
+AddWall Truss21B, truss, 0, 30, 10, 90, 10, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss22A, truss, 0, -630, 5, -27.5, 5, 3.5, 3.5, 11.45, 11.45, 60.25, 1, false
+AddWall Truss22B, truss, 0, 27.5, 5, 90, 5, 3.5, 3.5, 11.45, 11.45, 6.25, 1, false
+AddWall Truss23A, truss, 0, -630, 0, -27.5, 0, 3.5, 3.5, 11.45, 11.45, 60.25, 1, false
+AddWall Truss23B, truss, 0, 27.5, 0, 90, 0, 3.5, 3.5, 11.45, 11.45, 6.25, 1, false
+AddWall Truss24A, truss, 0, -630, -5, -27.5, -5, 3.5, 3.5, 11.45, 11.45, 60.25, 1, false
+AddWall Truss24B, truss, 0, 27.5, -5, 90, -5, 3.5, 3.5, 11.45, 11.45, 6.25, 1, false
+AddWall Truss25A, truss, 0, -630, -10, -30, -10, 3.5, 3.5, 11.45, 11.45, 60, 1, false
+AddWall Truss25B, truss, 0, 30, -10, 90, -10, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss26A, truss, 0, -630, -15, -27.5, -15, 3.5, 3.5, 11.45, 11.45, 60.25, 1, false
+AddWall Truss26B, truss, 0, 27.5, -15, 90, -15, 3.5, 3.5, 11.45, 11.45, 6.25, 1, false
+AddWall Truss27A, truss, 0, -630, -20, -27.5, -20, 3.5, 3.5, 11.45, 11.45, 60.25, 1, false
+AddWall Truss27B, truss, 0, 27.5, -20, 90, -20, 3.5, 3.5, 11.45, 11.45, 6.25, 1, false
+AddWall Truss28A, truss, 0, -630, -25, -27.5, -25, 3.5, 3.5, 11.45, 11.45, 60.25, 1, false
+AddWall Truss28B, truss, 0, 27.5, -25, 90, -25, 3.5, 3.5, 11.45, 11.45, 6.25, 1, false
+AddWall Truss29A, truss, 0, -630, -30, -610.05, -30, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss29C, truss, 0, -540, -30, -130, -30, 3.5, 3.5, 11.45, 11.45, 41, 1, false
+AddWall Truss29D, truss, 0, -100, -30, -30, -30, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss29E, truss, 0, 30, -30, 90, -30, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss30A, truss, 0, -630, -35, -610.05, -35, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss30C, truss, 0, -540, -35, -130, -35, 3.5, 3.5, 11.45, 11.45, 41, 1, false
+AddWall Truss30D, truss, 0, -100, -35, -5, -35, 3.5, 3.5, 11.45, 11.45, 9.5, 1, false
+AddWall Truss30E, truss, 0, 5, -35, 90, -35, 3.5, 3.5, 11.45, 11.45, 8.5, 1, false
+AddWall Truss31A, truss, 0, -630, -40, -610.05, -40, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss31C, truss, 0, -540, -40, -130, -40, 3.5, 3.5, 11.45, 11.45, 41, 1, false
+AddWall Truss31D, truss, 0, -100, -40, -20, -40, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss31E, truss, 0, 20, -40, 90, -40, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss32A, truss, 0, -630, -45, -610.05, -45, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss32C, truss, 0, -540, -45, -130, -45, 3.5, 3.5, 11.45, 11.45, 41, 1, false
+AddWall Truss32D, truss, 0, -100, -45, -20, -45, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss32E, truss, 0, 20, -45, 90, -45, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss33A, truss, 0, -630, -50, -610.05, -50, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss33C, truss, 0, -540, -50, -500, -50, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss33D, truss, 0, -440, -50, -350, -50, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss33E, truss, 0, -260, -50, -160, -50, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss33F, beam, 0, -136, -50, -124, -50, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss33H, truss, 0, -100, -50, -20, -50, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss33I, truss, 0, 20, -50, 90, -50, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss34A, truss, 0, -630, -55, -610.05, -55, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss34D, truss, 0, -540, -55, -500, -55, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss34E, truss, 0, -440, -55, -350, -55, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss34F, truss, 0, -260, -55, -160, -55, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss34H, truss, 0, -130, -55, 90, -55, 3.5, 3.5, 11.45, 11.45, 22, 1, false
+AddWall Truss35A, truss, 0, -630, -60, -610.05, -60, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss35D, truss, 0, -540, -60, -500, -60, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss35E, truss, 0, -440, -60, -350, -60, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss35F, truss, 0, -260, -60, -160, -60, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss35H, truss, 0, -130, -60, 90, -60, 3.5, 3.5, 11.45, 11.45, 22, 1, false
+AddWall Truss36A, truss, 0, -630, -65, -610.05, -65, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss36D, truss, 0, -540, -65, -500, -65, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss36E, truss, 0, -440, -65, -350, -65, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss36F, truss, 0, -260, -65, -160, -65, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss36H, truss, 0, -130, -65, 90, -65, 3.5, 3.5, 11.45, 11.45, 22, 1, false
+AddWall Truss37A, truss, 0, -630, -70, -610.05, -70, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss37C, truss, 0, -540, -70, -500, -70, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss37D, truss, 0, -410, -70, -350, -70, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss37E, truss, 0, -200, -70, -160, -70, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss37F, truss, 0, -130, -70, 90, -70, 3.5, 3.5, 11.45, 11.45, 22, 1, false
+AddWall Truss38A, truss, 0, -630, -75, -610.05, -75, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss38C, truss, 0, -540, -75, -470, -75, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss38D, truss, 0, -410, -75, -350, -75, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss38E, truss, 0, -200, -75, 90, -75, 3.5, 3.5, 11.45, 11.45, 29, 1, false
+AddWall Truss39A, truss, 0, -630, -80, -610.05, -80, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss39C, truss, 0, -540, -80, -470, -80, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss39D, truss, 0, -410, -80, -350, -80, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss39E, truss, 0, -200, -80, -140, -80, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss39F, truss, 0, -120, -80, 90, -80, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss40A, truss, 0, -630, -85, -610.05, -85, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss40C, truss, 0, -540, -85, -470, -85, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss40D, truss, 0, -410, -85, -350, -85, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss40E, truss, 0, -200, -85, -140, -85, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss40F, truss, 0, -120, -85, 90, -85, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss41A, truss, 0, -630, -90, -610.05, -90, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss41B, truss, 0, -540, -90, -470, -90, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss41C, truss, 0, -410, -90, -350, -90, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss41D, truss, 0, -200, -90, -140, -90, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss41E, truss, 0, -120, -90, 90, -90, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss42A, truss, 0, -630, -95, -350, -95, 3.5, 3.5, 11.45, 11.45, 28, 1, false
+AddWall Truss42B, truss, 0, -200, -95, -140, -95, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss42C, truss, 0, -120, -95, 90, -95, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss43A, truss, 0, -630, -100, -360, -100, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss43B, truss, 0, -200, -100, -140, -100, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss43C, truss, 0, -120, -100, 90, -100, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss44A, truss, 0, -630, -105, -360, -105, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss44B, truss, 0, -300, -105, -270, -105, 3.5, 3.5, 11.45, 11.45, 3, 1, false
+AddWall Truss44C, truss, 0, -200, -105, -140, -105, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss44D, truss, 0, -120, -105, 90, -105, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss45A, truss, 0, -630, -110, -360, -110, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss45B, truss, 0, -300, -110, -275, -110, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss45C, truss, 0, -200, -110, -140, -110, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss45D, truss, 0, -120, -110, 90, -110, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss46A, truss, 0, -630, -115, -360, -115, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss46B, truss, 0, -300, -115, -280, -115, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss46C, truss, 0, -200, -115, -140, -115, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss46D, truss, 0, -120, -115, 90, -115, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss47A, truss, 0, -630, -120, -360, -120, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss47B, truss, 0, -300, -120, -280, -120, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss47C, truss, 0, -200, -120, -140, -120, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss47C, truss, 0, -120, -120, 90, -120, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss48A, truss, 0, -630, -125, -360, -125, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss48B, truss, 0, -300, -125, -280, -125, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss48C, truss, 0, -200, -125, -140, -125, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss48D, truss, 0, -120, -125, 90, -125, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss49A, truss, 0, -630, -130, -360, -130, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss49B, truss, 0, -300, -130, -280, -130, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss49C, truss, 0, -200, -130, -140, -130, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss49D, truss, 0, -120, -130, 90, -130, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss50A, truss, 0, -630, -135, -360, -135, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss50B, truss, 0, -305, -135, -280, -135, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss50C, truss, 0, -200, -135, -140, -135, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss50D, truss, 0, -100, -135, 90, -135, 3.5, 3.5, 11.45, 11.45, 19, 1, false
+AddWall Truss51A, truss, 0, -630, -140, -360, -140, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss51B, truss, 0, -305, -140, -280, -140, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss51C, truss, 0, -200, -140, -140, -140, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss51D, truss, 0, -100, -140, 90, -140, 3.5, 3.5, 11.45, 11.45, 19, 1, false
+AddWall Truss52A, truss, 0, -630, -145, -360, -145, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss52B, truss, 0, -305, -145, -280, -145, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss52C, truss, 0, -200, -145, -140, -145, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss52D, truss, 0, -100, -145, 90, -145, 3.5, 3.5, 11.45, 11.45, 19, 1, false
+AddWall Truss53A, truss, 0, -630, -150, -360, -150, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss53B, truss, 0, -305, -150, -280, -150, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss53C, truss, 0, -200, -150, -140, -150, 3.5, 3.5, 11.45, 11.45, 29, 1, false
+AddWall Truss53D, truss, 0, -120, -150, 90, -150, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss54A, truss, 0, -630, -155, -360, -155, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss54B, truss, 0, -305, -155, -280, -155, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss54C, truss, 0, -200, -155, -140, -155, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss54D, truss, 0, -120, -155, 90, -155, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss55A, truss, 0, -630, -160, -360, -160, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss55B, truss, 0, -305, -160, -280, -160, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss55C, truss, 0, -200, -160, -140, -160, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss55D, truss, 0, -120, -160, 90, -160, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss56A, truss, 0, -630, -165, -355, -165, 3.5, 3.5, 11.45, 11.45, 27.5, 1, false
+AddWall Truss56B, truss, 0, -305, -165, -280, -165, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss56C, truss, 0, -200, -165, -140, -165, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss56D, truss, 0, -120, -165, 90, -165, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss58A, truss, 0, -630, -170, -355, -170, 3.5, 3.5, 11.45, 11.45, 27.5, 1, false
+AddWall Truss58B, truss, 0, -305, -170, -280, -170, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss58C, truss, 0, -200, -170, -140, -170, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss58D, truss, 0, -120, -170, 90, -170, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss59A, truss, 0, -630, -175, -355, -175, 3.5, 3.5, 11.45, 11.45, 27.5, 1, false
+AddWall Truss59B, truss, 0, -305, -175, -280, -175, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss59C, truss, 0, -200, -175, -140, -175, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss59D, truss, 0, -120, -175, 90, -175, 3.5, 3.5, 11.45, 11.45, 21, 1, false
+AddWall Truss60A, truss, 0, -630, -180, -355, -180, 3.5, 3.5, 11.45, 11.45, 27.5, 1, false
+AddWall Truss60B, truss, 0, -305, -180, -280, -180, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss60C, truss, 0, -200, -180, 90, -180, 3.5, 3.5, 11.45, 11.45, 29, 1, false
+AddWall Truss61A, truss, 0, -630, -185, -355, -185, 3.5, 3.5, 11.45, 11.45, 27.5, 1, false
+AddWall Truss51B, truss, 0, -305, -185, -280, -185, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss61C, truss, 0, -200, -185, 90, -185, 3.5, 3.5, 11.45, 11.45, 29, 1, false
+AddWall Truss62A, truss, 0, -630, -190, -355, -190, 3.5, 3.5, 11.45, 11.45, 27.5, 1, false
+AddWall Truss62B, truss, 0, -305, -190, -280, -190, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss62C, truss, 0, -200, -190, 90, -190, 3.5, 3.5, 11.45, 11.45, 29, 1, false
+AddWall Truss63A, truss, 0, -630, -195, -355, -195, 3.5, 3.5, 11.45, 11.45, 27.5, 1, false
+AddWall Truss63B, truss, 0, -305, -195, -280, -195, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss63C, truss, 0, -200, -195, 90, -195, 3.5, 3.5, 11.45, 11.45, 29, 1, false
+AddWall Truss64A, truss, 0, -630, -200, -355, -200, 3.5, 3.5, 11.45, 11.45, 27.5, 1, false
+AddWall Truss64B, truss, 0, -305, -200, -280, -200, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss64C, truss, 0, -200, -200, 90, -200, 3.5, 3.5, 11.45, 11.45, 29, 1, false
+AddWall Truss65A, truss, 0, -630, -205, -355, -205, 3.5, 3.5, 11.45, 11.45, 27.5, 1, false
+AddWall Truss65B, truss, 0, -305, -205, -280, -205, 3.5, 3.5, 11.45, 11.45, 2.5, 1, false
+AddWall Truss65C, truss, 0, -200, -205, 90, -205, 3.5, 3.5, 11.45, 11.45, 29, 1, false
+
+AddWall Beam1A, beam, 0, -629.9, 90, -629.9, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam2A, beam, 0, -610, 90, -610, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam2B, beam, 0, -610, -90, -610, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam3A, beam, 0, -590, 90, -590, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam3B, beam, 0, -590, -90, -590, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam4A, beam, 0, -560, 90, -560, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam4B, beam, 0, -560, -90, -560, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam5A, beam, 0, -530, 70, -530, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam6A, beam, 0, -500, 70, -500, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam6B, beam, 0, -500, -70, -500, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam7A, beam, 0, -470, 90, -470, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam7B, beam, 0, -470, -90, -470, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam8A, beam, 0, -440, 90, -440, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam8B, beam, 0, -440, -90, -440, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam9A, beam, 0, -410, 90, -410, -70, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam9B, beam, 0, -410, -90, -410, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam10A, beam, 0, -380, 90, -380, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam11A, beam, 0, -350, 50, -350, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam12A, beam, 0, -320, 50, -320, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam14A, beam, 0, -290, 110, -290, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam15A, beam, 0, -260, 110, -260, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam16A, beam, 0, -230, 110, -230, -70, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam17A, beam, 0, -200, 110, -200, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam18A, beam, 0, -190, 110, -190, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam19A, beam, 0, -160, 110, -160, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam19B, beam, 0, -160, -70, -160, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam20A, beam, 0, -130, 110, -130, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam20B, beam, 0, -130, -44, -130, -56, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam20C, beam, 0, -130, -70, -130, -80, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam21A, beam, 0, -100, 50, -100, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam21B, beam, 0, -100, -50, -100, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam22A, beam, 0, -70, 50, -70, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam23A, beam, 0, -40, 50, -40, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam24A, beam, 0, -10, 50, -10, 40.1, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam24B, beam, 0, -10, -30.05, -10, -40, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam24C, beam, 0, -10, -50, -10, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam25A, beam, 0, 10, 50, 10, 40.1, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam25B, beam, 0, 10, -30.05, 10, -40, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam25C, beam, 0, 10, -50, 10, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+
+AddWall Beam26A, beam, 0, 40, 50, 40, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam26B, beam, 0, 40, -30, 40, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam27A, beam, 0, 70, 50, 70, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam27B, beam, 0, 70, -30, 70, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam28A, beam, 0, -20, -30, -20, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam29A, beam, 0, 20, -30, 20, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+
+
+
+#Phase 2 Lower Level Truss System
+DrawWalls = true, true, true, true, true, true
+AddWall Truss212A, beam, 0, 90, 50, 190, 50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Truss214A, truss, 0, 90, 45, 190, 45, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss215A, truss, 0, 90, 40, 190, 40, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss216A, truss, 0, 90, 35, 340, 35, 3.5, 3.5, 11.45, 11.45, 25, 1, false
+AddWall Truss217A, truss, 0, 90, 30, 340, 30, 3.5, 3.5, 11.45, 11.45, 25, 1, false
+AddWall Truss218A, truss, 0, 90, 25, 470, 25, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss219A, truss, 0, 90, 20, 470, 20, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss220A, truss, 0, 90, 15, 470, 15, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss221A, truss, 0, 90, 10, 470, 10, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss222A, truss, 0, 90, 5, 470, 5, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss223A, truss, 0, 90, 0, 470, 0, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss224A, truss, 0, 90, -5, 470, -5, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss225A, truss, 0, 90, -10, 470, -10, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss226A, truss, 0, 90, -15, 470, -15, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss227A, truss, 0, 90, -20, 470, -20, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss228A, truss, 0, 90, -25, 470, -25, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss229A, truss, 0, 90, -30, 470, -30, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss230A, truss, 0, 90, -35, 470, -35, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss231A, truss, 0, 90, -40, 120, -40, 3.5, 3.5, 11.45, 11.45, 3, 1, false
+AddWall Truss231B, truss, 0, 180, -40, 470, -40, 3.5, 3.5, 11.45, 11.45, 29, 1, false
+AddWall Truss232A, truss, 0, 90, -45, 120, -45, 3.5, 3.5, 11.45, 11.45, 3, 1, false
+AddWall Truss232B, truss, 0, 180, -45, 470, -45, 3.5, 3.5, 11.45, 11.45, 29, 1, fals
+AddWall Truss233A, truss, 0, 90, -50, 120, -50, 3.5, 3.5, 11.45, 11.45, 3, 1, falsee
+AddWall Truss233B, truss, 0, 180, -50, 450, -50, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss233C, truss, 0, 450, -50, 470, -50, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss234A, truss, 0, 90, -55, 120, -55, 3.5, 3.5, 11.45, 11.45, 3, 1, falsee
+AddWall Truss234B, truss, 0, 180, -55, 450, -55, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss234C, truss, 0, 450, -55, 470, -55, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss235A, truss, 0, 90, -60, 120, -60, 3.5, 3.5, 11.45, 11.45, 3, 1, false
+AddWall Truss235B, truss, 0, 180, -60, 210, -60, 3.5, 3.5, 11.45, 11.45, 3, 1, false
+AddWall Truss235C, truss, 0, 330, -60, 450, -60, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss235D, truss, 0, 450, -60, 470, -60, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss236A, truss, 0, 90, -65, 210, -65, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss236B, truss, 0, 330, -65, 450, -65, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss236C, truss, 0, 450, -65, 470, -65, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss237A, truss, 0, 90, -70, 210, -70, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss237B, truss, 0, 329.9, -70, 429.9, -70, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss237C, truss, 0, 450, -70, 470, -70, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss238A, truss, 0, 90, -75, 210, -75, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss238B, truss, 0, 330, -75, 424.5, -75, 3.5, 3.5, 11.45, 11.45, 9.5, 1, false
+AddWall Truss238C, truss, 0, 450.1, -75, 470, -75, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss239A, truss, 0, 90, -80, 210, -80, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss239B, truss, 0, 330, -80, 360, -80, 3.5, 3.5, 11.45, 11.45, 3, 1, false
+AddWall Truss239C, truss, 0, 450.1, -80, 470, -80, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss240A, truss, 0, 90, -85, 360, -85, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss240B, truss, 0, 450.1, -85, 470, -85, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss241A, truss, 0, 90, -90, 360, -90, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss241B, truss, 0, 450.1, -90, 470, -90, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss242A, truss, 0, 90, -95, 360, -95, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss242B, truss, 0, 450.1, -95, 470, -95, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss243A, truss, 0, 90, -100, 360, -100, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss243B, truss, 0, 450.1, -100, 470, -100, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss244A, truss, 0, 90, -105, 424.9, -105, 3.5, 3.5, 11.45, 11.45, 33.5, 1, false
+AddWall Truss244B, truss, 0, 450.1, -105, 470, -105, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss245A, truss, 0, 90, -110, 429.9, -110, 3.5, 3.5, 11.45, 11.45, 34, 1, false
+AddWall Truss245B, truss, 0, 450.1, -110, 470, -110, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss246A, truss, 0, 90, -115, 450, -115, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+AddWall Truss246B, truss, 0, 450, -115, 470, -115, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss247A, truss, 0, 90, -120, 330, -120, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss247B, truss, 0, 360, -120, 450, -120, 3.5, 3.5, 11.45, 11.45, 9, 1, false
+AddWall Truss247C, truss, 0, 450, -120, 470, -120, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss248A, truss, 0, 90, -125, 330, -125, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss248B, truss, 0, 360, -125, 450, -125, 3.5, 3.5, 11.45, 11.45, 9, 1, false
+AddWall Truss248C, truss, 0, 450, -125, 470, -125, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss249A, truss, 0, 90, -130, 330, -130, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss249B, truss, 0, 360, -130, 450, -130, 3.5, 3.5, 11.45, 11.45, 9, 1, false
+AddWall Truss249C, truss, 0, 450, -130, 470, -130, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss250A, truss, 0, 90, -135, 330, -135, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss250B, truss, 0, 360, -135, 470, -135, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss251A, truss, 0, 90, -140, 330, -140, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss251B, truss, 0, 360, -140, 470, -140, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss252A, truss, 0, 90, -145, 330, -145, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss252B, truss, 0, 360, -145, 470, -145, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss253A, truss, 0, 90, -150, 330, -150, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss253B, truss, 0, 360, -150, 470, -150, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss254A, truss, 0, 90, -155, 330, -155, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss254B, truss, 0, 360, -155, 470, -155, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss255A, truss, 0, 90, -160, 330, -160, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss255B, truss, 0, 360, -160, 470, -160, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss256A, truss, 0, 90, -165, 330, -165, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss256B, truss, 0, 360, -165, 470, -165, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss258A, truss, 0, 90, -170, 330, -170, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss258B, truss, 0, 360, -170, 470, -170, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss259A, truss, 0, 90, -175, 330, -175, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss259B, truss, 0, 360, -175, 470, -175, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss260A, truss, 0, 90, -180, 330, -180, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss260B, truss, 0, 360, -180, 470, -180, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss261A, truss, 0, 90, -185, 330, -185, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss261B, truss, 0, 360, -185, 470, -185, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss262A, truss, 0, 90, -190, 330, -190, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss262B, truss, 0, 360, -190, 470, -190, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss263A, truss, 0, 90, -195, 330, -195, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss263B, truss, 0, 360, -195, 470, -195, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss264A, truss, 0, 210, -200, 330, -200, 3.5, 3.5, 11.45, 11.45, 12, 1, false
+AddWall Truss264B, truss, 0, 360, -200, 470, -200, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss265A, truss, 0, 210, -205, 370, -205, 3.5, 3.5, 11.45, 11.45, 16, 1, false
+AddWall Truss265B, truss, 0, 370, -205, 470, -205, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+
+AddWall Beam201A, beam, 0, 90, 50, 90, -200, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam202A, beam, 0, 120, 50, 120, -40, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam202B, beam, 0, 120, -60, 120, -200, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam203A, beam, 0, 150, 50, 150, -39.9, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam203B, beam, 0, 150, -60.1, 150, -200, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam204A, beam, 0, 180, 50, 180, -40, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam204B, beam, 0, 180, -60, 180, -200, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam205A, beam, 0, 210, 40, 210, -60, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam205B, beam, 0, 210, -80, 210, -200, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam206A, beam, 0, 240, 40, 240, -59.9, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam206B, beam, 0, 240, -80.1, 240, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam207A, beam, 0, 270, 40, 270, -59.9, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam207B, beam, 0, 270, -80.1, 270, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam208A, beam, 0, 300, 40, 300, -59.9, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam208B, beam, 0, 300, -80.1, 300, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam209A, beam, 0, 330, 40, 330, -59.9, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam209B, beam, 0, 330, -80, 330, -120, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam210A, beam, 0, 360, 30, 360, -80, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam210B, beam, 0, 360, -100, 360, -120, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam211A, beam, 0, 390, 30, 390, -79.9, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam211B, beam, 0, 390, -100.1, 390, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam212A, beam, 0, 420, 30, 420, -80, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam212B, beam, 0, 420, -100, 420, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam214A, beam, 0, 450, 30, 450, -70, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam214B, beam, 0, 450, -110, 450, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+
+<EndFloor>
+
+<Floor 1>
+#Phase 1 Upper Level Truss System
+DrawWalls = true, true, true, true, true, true
+AddWall Truss1A, truss, 0, -320, 105, -240, 105, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss1B, truss, 0, -200, 105, -120, 105, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss2A, truss, 0, -320, 100, -240, 100, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss2B, truss, 0, -200, 100, -120, 100, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss3A, truss, 0, -320, 95, -240, 95, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss3B, truss, 0, -200, 95, -120, 95, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss4A, truss, 0, -320, 90, -240, 90, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss4B, truss, 0, -200, 90, -120, 90, 3.5, 3.5, 11.45, 11.45, 8, 1, false
+AddWall Truss5A, truss, 0, -630, 85, -530, 85, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss5B, truss, 0, -500, 85, -370, 85, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss5C, truss, 0, -320, 85, -120, 85, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss6A, truss, 0, -630, 80, -530, 80, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss6B, truss, 0, -500, 80, -370, 80, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss6C, truss, 0, -320, 80, -120, 80, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss7A, truss, 0, -630, 75, -530, 75, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss7B, truss, 0, -500, 75, -370, 75, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss7C, truss, 0, -320, 75, -120, 75, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss8A, truss, 0, -630, 70, -530, 70, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss8B, truss, 0, -500, 70, -370, 70, 3.5, 3.5, 11.45, 11.45, 13, 1, false
+AddWall Truss8C, truss, 0, -320, 70, -120, 70, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss9A, truss, 0, -630, 65, -370, 65, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss9B, truss, 0, -320, 65, -120, 65, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss10A, truss, 0, -630, 60, -370, 60, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss10B, truss, 0, -320, 60, -120, 60, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss11A, truss, 0, -630, 55, -370, 55, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss11B, truss, 0, -320, 55, -120, 55, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss12A, truss, 0, -630, 50, -370, 50, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss12B, truss, 0, -320, 50, -120, 50, 3.5, 3.5, 11.45, 11.45, 20, 1, false
+AddWall Truss12C, beam, 0, -120, 50, -90, 50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Truss12D, beam4H, 0, -90, 50, -30, 50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Truss12E, beam, 0, 30, 50, 90, 50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Truss14A, truss, 0, -630, 45, -90, 45, 3.5, 3.5, 11.45, 11.45, 54, 1, false
+AddWall Truss14B, truss4, 0, -90, 45, -30, 45, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss14C, truss, 0, 30, 45, 90, 45, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss15A, truss, 0, -630, 40, -90, 40, 3.5, 3.5, 11.45, 11.45, 54, 1, false
+AddWall Truss15B, truss4, 0, -90, 40, -30, 40, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss15C, truss, 0, 30, 40, 90, 40, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss16A, truss, 0, -630, 35, -90, 35, 3.5, 3.5, 11.45, 11.45, 54, 1, false
+AddWall Truss16B, truss4, 0, -90, 35, -30, 35, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss16C, truss, 0, 30, 35, 90, 35, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss17A, truss, 0, -630, 30, -90, 30, 3.5, 3.5, 11.45, 11.45, 54, 1, false
+AddWall Truss17B, truss4, 0, -90, 30, -30, 30, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss17C, truss, 0, 30, 30, 90, 30, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss18A, truss, 0, -630, 25, -90, 25, 3.5, 3.5, 11.45, 11.45, 54, 1, false
+AddWall Truss18B, truss4, 0, -90, 25, -30, 25, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss18C, truss, 0, 30, 25, 90, 25, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss19A, truss, 0, -630, 20, -90, 20, 3.5, 3.5, 11.45, 11.45, 54, 1, false
+AddWall Truss19B, truss4, 0, -90, 20, -30, 20, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss19C, truss, 0, 30, 20, 90, 20, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss20A, truss, 0, -630, 15, -90, 15, 3.5, 3.5, 11.45, 11.45, 54, 1, false
+AddWall Truss20B, truss4, 0, -90, 15, -30, 15, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss20C, truss, 0, 30, 15, 90, 15, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss21A, truss, 0, -630, 10, -90, 10, 3.5, 3.5, 11.45, 11.45, 54, 1, false
+AddWall Truss21B, truss4, 0, -90, 10, -30, 10, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss21C, truss, 0, 30, 10, 90, 10, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss22A, truss, 0, -630, 5, -70, 5, 3.5, 3.5, 11.45, 11.45, 56, 1, false
+AddWall Truss22B, truss4, 0, -70, 5, -30, 5, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss22C, truss, 0, 30, 5, 90, 5, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss23A, truss, 0, -630, 0, -70, 0, 3.5, 3.5, 11.45, 11.45, 56, 1, false
+AddWall Truss23B, truss4, 0, -70, 0, -30, 0, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss23C, truss, 0, 30, 0, 90, 0, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss24A, truss, 0, -630, -5, -70, -5, 3.5, 3.5, 11.45, 11.45, 56, 1, false
+AddWall Truss24B, truss4, 0, -70, -5, -30, -5, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss24C, truss, 0, 30, -5, 90, -5, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss25A, truss, 0, -630, -10, -70, -10, 3.5, 3.5, 11.45, 11.45, 56, 1, false
+AddWall Truss25B, truss4, 0, -70, -10, -30, -10, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss25C, truss, 0, 30, -10, 90, -10, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss26A, truss, 0, -630, -15, -70, -15, 3.5, 3.5, 11.45, 11.45, 56, 1, false
+AddWall Truss26B, truss4, 0, -70, -15, -30, -15, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss26C, truss, 0, 30, -15, 90, -15, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss27A, truss, 0, -630, -20, -70, -20, 3.5, 3.5, 11.45, 11.45, 56, 1, false
+AddWall Truss27B, truss4, 0, -70, -20, -30, -20, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss27C, truss, 0, 30, -20, 90, -20, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss28A, truss, 0, -630, -25, -70, -25, 3.5, 3.5, 11.45, 11.45, 56, 1, false
+AddWall Truss28B, truss4, 0, -70, -25, -30, -25, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss28C, truss, 0, 30, -25, 90, -25, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss29A, truss, 0, -630, -30, -610.05, -30, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss29B, beam, 0, -610, -30, -540, -30, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss29C, truss, 0, -540, -30, -130, -30, 3.5, 3.5, 11.45, 11.45, 41, 1, false
+AddWall Truss29D, truss, 0, -100, -30, -30, -30, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss29E, truss, 0, 30, -30, 90, -30, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss30A, truss, 0, -630, -35, -610.05, -35, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss30B, beam, 0, -610, -35, -540, -35, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss30C, truss, 0, -540, -35, -130, -35, 3.5, 3.5, 11.45, 11.45, 41, 1, false
+AddWall Truss30D, truss, 0, -100, -35, 90, -35, 3.5, 3.5, 11.45, 11.45, 19, 1, false
+AddWall Truss31A, truss, 0, -630, -40, -610.05, -40, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss31B, beam, 0, -610, -40, -540, -40, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss31C, truss, 0, -540, -40, -130, -40, 3.5, 3.5, 11.45, 11.45, 41, 1, false
+AddWall Truss31D, truss, 0, -100, -40, 90, -40, 3.5, 3.5, 11.45, 11.45, 19, 1, false
+AddWall Truss32A, truss, 0, -630, -45, -610.05, -45, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss32B, beam, 0, -610, -45, -540, -45, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss32C, truss, 0, -540, -45, -130, -45, 3.5, 3.5, 11.45, 11.45, 41, 1, false
+AddWall Truss32D, truss, 0, -100, -45, 90, -45, 3.5, 3.5, 11.45, 11.45, 19, 1, false
+AddWall Truss33A, truss, 0, -630, -50, -610.05, -50, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss33B, beam, 0, -610, -50, -540, -50, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss33C, truss, 0, -540, -50, -500, -50, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss33D, truss, 0, -440, -50, -160, -50, 3.5, 3.5, 11.45, 11.45, 28, 1, false
+AddWall Truss33E, truss, 0, -100, -50, 90, -50, 3.5, 3.5, 11.45, 11.45, 19, 1, false
+AddWall Truss34A, truss, 0, -630, -55, -610.05, -55, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss34B, truss, 0, -610, -55, -560, -55, 1, 1, 13.95, 13.95, 8, 0, false
+AddWall Truss34C, beam, 0, -560, -55, -540, -55, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss34D, truss, 0, -540, -55, -500, -55, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss34E, truss, 0, -440, -55, -160, -55, 3.5, 3.5, 11.45, 11.45, 28, 1, false
+AddWall Truss34F, truss, 0, -130, -55, 90, -55, 3.5, 3.5, 11.45, 11.45, 22, 1, false
+AddWall Truss35A, truss, 0, -630, -60, -610.05, -60, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss35B, truss, 0, -610, -60, -560, -60, 1, 1, 13.95, 13.95, 8, 0, false
+AddWall Truss35C, beam, 0, -560, -60, -540, -60, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss35D, truss, 0, -540, -60, -500, -60, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss35E, truss, 0, -440, -60, -160, -60, 3.5, 3.5, 11.45, 11.45, 28, 1, false
+AddWall Truss35F, truss, 0, -130, -60, 90, -60, 3.5, 3.5, 11.45, 11.45, 22, 1, false
+AddWall Truss36A, truss, 0, -630, -65, -610.05, -65, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss36B, truss, 0, -610, -65, -560, -65, 1, 1, 13.95, 13.95, 8, 0, false
+AddWall Truss36C, beam, 0, -560, -65, -540, -65, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss36D, truss, 0, -540, -65, -500, -65, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss36E, truss, 0, -440, -65, -160, -65, 3.5, 3.5, 11.45, 11.45, 28, 1, false
+AddWall Truss36F, truss, 0, -130, -65, 90, -65, 3.5, 3.5, 11.45, 11.45, 22, 1, false
+AddWall Truss37A, truss, 0, -630, -70, -610.05, -70, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss37B, beam, 0, -610, -70, -540, -70, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss37C, truss, 0, -540, -70, -500, -70, 3.5, 3.5, 11.45, 11.45, 4, 1, false
+AddWall Truss37D, truss, 0, -410, -70, -160, -70, 3.5, 3.5, 11.45, 11.45, 25, 1, false
+AddWall Truss37E, truss, 0, -130, -70, 90, -70, 3.5, 3.5, 11.45, 11.45, 22, 1, false
+AddWall Truss38A, truss, 0, -630, -75, -610.05, -75, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss38B, beam, 0, -610, -75, -540, -75, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss38C, truss, 0, -540, -75, -470, -75, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss38D, truss, 0, -410, -75, 90, -75, 3.5, 3.5, 11.45, 11.45, 50, 1, false
+AddWall Truss39A, truss, 0, -630, -80, -610.05, -80, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss39B, beam, 0, -610, -80, -540, -80, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss39C, truss, 0, -540, -80, -470, -80, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss39D, truss, 0, -410, -80, 90, -80, 3.5, 3.5, 11.45, 11.45, 50, 1, false
+AddWall Truss40A, truss, 0, -630, -85, -610.05, -85, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss40B, beam, 0, -610, -85, -540, -85, 1, 1, 13.95, 13.95, 0, 0, false
+AddWall Truss40C, truss, 0, -540, -85, -470, -85, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss40D, truss, 0, -410, -85, -360, -85, 3.5, 3.5, 11.45, 11.45, 5, 1, false
+AddWall Truss40E, truss, 0, -300, -85, 90, -85, 3.5, 3.5, 11.45, 11.45, 31, 1, false
+AddWall Truss41A, truss, 0, -630, -90, -610.05, -90, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss41B, truss, 0, -540, -90, -470, -90, 3.5, 3.5, 11.45, 11.45, 7, 1, false
+AddWall Truss41C, truss, 0, -410, -90, -360, -90, 3.5, 3.5, 11.45, 11.45, 5, 1, false
+AddWall Truss41D, truss, 0, -300, -90, 90, -90, 3.5, 3.5, 11.45, 11.45, 31, 1, false
+AddWall Truss42A, truss, 0, -630, -95, -360, -95, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss42B, truss, 0, -300, -95, 90, -95, 3.5, 3.5, 11.45, 11.45, 31, 1, false
+AddWall Truss43A, truss, 0, -630, -100, -360, -100, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss43B, truss, 0, -270, -100, 90, -100, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+AddWall Truss44A, truss, 0, -630, -105, -360, -105, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss44B, truss, 0, -270, -105, 90, -105, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+AddWall Truss45A, truss, 0, -630, -110, -360, -110, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss45B, truss, 0, -270, -110, 90, -110, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+AddWall Truss46A, truss, 0, -630, -115, -360, -115, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss46B, truss, 0, -270, -115, 90, -115, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+AddWall Truss47A, truss, 0, -630, -120, -360, -120, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss47B, truss, 0, -270, -120, 90, -120, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+AddWall Truss48A, truss, 0, -630, -125, -360, -125, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss48B, truss, 0, -280, -125, 90, -125, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss49A, truss, 0, -630, -130, -360, -130, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss49B, truss, 0, -280, -130, 90, -130, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss50A, truss, 0, -630, -135, -360, -135, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss50B, truss, 0, -280, -135, 90, -135, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss51A, truss, 0, -630, -140, -360, -140, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss51B, truss, 0, -280, -140, 90, -140, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss52A, truss, 0, -630, -145, -360, -145, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss52B, truss, 0, -280, -145, 90, -145, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss53A, truss, 0, -630, -150, -360, -150, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss53B, truss, 0, -280, -150, 90, -150, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss54A, truss, 0, -630, -155, -360, -155, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss54B, truss, 0, -280, -155, 90, -155, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss55A, truss, 0, -630, -160, -360, -160, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss55B, truss, 0, -280, -160, 90, -160, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss56A, truss, 0, -630, -165, -360, -165, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss56B, truss, 0, -280, -165, 90, -165, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss58A, truss, 0, -630, -170, -360, -170, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss58B, truss, 0, -280, -170, 90, -170, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss59A, truss, 0, -630, -175, -360, -175, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss59B, truss, 0, -280, -175, 90, -175, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss60A, truss, 0, -630, -180, -360, -180, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss60B, truss, 0, -270, -180, 90, -180, 3.5, 3.5, 11.45, 11.45, 37, 1, false
+AddWall Truss61A, truss, 0, -630, -185, -360, -185, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss61B, truss, 0, -270, -185, 90, -185, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+AddWall Truss62A, truss, 0, -630, -190, -360, -190, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss62B, truss, 0, -270, -190, 90, -190, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+AddWall Truss63A, truss, 0, -630, -195, -360, -195, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss63B, truss, 0, -270, -195, 90, -195, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+AddWall Truss64A, truss, 0, -630, -200, -360, -200, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss64B, truss, 0, -270, -200, 90, -200, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+AddWall Truss65A, truss, 0, -630, -205, -360, -205, 3.5, 3.5, 11.45, 11.45, 27, 1, false
+AddWall Truss65B, truss, 0, -270, -205, 90, -205, 3.5, 3.5, 11.45, 11.45, 36, 1, false
+
+AddWall Beam1A, beam, 0, -629.9, 90, -629.9, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam2A, beam, 0, -610, 90, -610, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam2B, beam, 0, -610, -90, -610, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam3A, beam, 0, -590, 90, -590, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam3B, beam, 0, -590, -90, -590, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam4A, beam, 0, -560, 90, -560, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam4B, beam, 0, -560, -90, -560, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam5A, beam, 0, -530, 70, -530, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam6A, beam, 0, -500, 70, -500, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam6B, beam, 0, -500, -70, -500, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam7A, beam, 0, -470, 90, -470, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam7B, beam, 0, -470, -90, -470, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam8A, beam, 0, -440, 90, -440, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam8B, beam, 0, -440, -90, -440, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam9A, beam, 0, -410, 90, -410, -70, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam9B, beam, 0, -410, -90, -410, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam10A, beam, 0, -380, 90, -380, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam11A, beam, 0, -350, 50, -350, -100, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam12A, beam, 0, -320, 50, -320, -100, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam14A, beam, 0, -290, 110, -290, -100, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam15A, beam, 0, -260, 110, -260, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam16A, beam, 0, -230, 90, -230, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam17A, beam, 0, -200, 90, -200, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam18A, beam, 0, -190, 110, -190, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam19A, beam, 0, -160, 110, -160, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam19B, beam, 0, -160, -70, -160, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam20A, beam, 0, -130, 110, -130, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam20B, beam, 0, -130, -70, -130, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam21A, beam, 0, -100, 50, -100, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam21B, beam, 0, -100, -50, -100, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam22A, beam6, 0, -70, 50, -70, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam23A, beam6, 0.2, -40, 50, -40, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam24A, beam, 0, -10, -30.05, -10, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam25A, beam, 0, 10, -30.05, 10, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam26A, beam, 0, 40, 50, 40, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam27A, beam, 0, 70, 50, 70, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+
+
+#Phase 2 Upper Level Truss System
+DrawWalls = true, true, true, true, true, true
+AddWall Truss212A, beam, 0, 90, 50, 190, 50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Truss214A, truss, 0, 90, 45, 190, 45, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss215A, truss, 0, 90, 40, 190, 40, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss216A, truss, 0, 90, 35, 340, 35, 3.5, 3.5, 11.45, 11.45, 25, 1, false
+AddWall Truss217A, truss, 0, 90, 30, 340, 30, 3.5, 3.5, 11.45, 11.45, 25, 1, false
+AddWall Truss218A, truss, 0, 90, 25, 470, 25, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss219A, truss, 0, 90, 20, 470, 20, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss220A, truss, 0, 90, 15, 470, 15, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss221A, truss, 0, 90, 10, 470, 10, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss222A, truss, 0, 90, 5, 470, 5, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss223A, truss, 0, 90, 0, 470, 0, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss224A, truss, 0, 90, -5, 470, -5, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss225A, truss, 0, 90, -10, 470, -10, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss226A, truss, 0, 90, -15, 470, -15, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss227A, truss, 0, 90, -20, 470, -20, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss228A, truss, 0, 90, -25, 470, -25, 3.5, 3.5, 11.45, 11.45, 38, 1, false
+AddWall Truss229A, truss, 0, 210, -30, 470, -30, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss230A, truss, 0, 210, -35, 470, -35, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss231A, truss, 0, 210, -40, 470, -40, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss232A, truss, 0, 210, -45, 470, -45, 3.5, 3.5, 11.45, 11.45, 26, 1, false
+AddWall Truss233A, truss, 0, 360, -50, 420, -50, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss233B, truss, 0, 450, -50, 470, -50, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss234A, truss, 0, 360, -55, 420, -55, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss234B, truss, 0, 450, -55, 470, -55, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss235A, truss, 0, 360, -60, 420, -60, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss235B, truss, 0, 450, -60, 470, -60, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss236A, truss, 0, 360, -65, 420, -65, 3.5, 3.5, 11.45, 11.45, 6, 1, false
+AddWall Truss236B, truss, 0, 450, -65, 470, -65, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss237A, truss, 0, 450, -70, 470, -70, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss238A, truss, 0, 90, -75, 180, -75, 3.5, 3.5, 11.45, 11.45, 9, 1, false
+AddWall Truss238B, truss, 0, 450, -75, 470, -75, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss239A, truss, 0, 90, -80, 180, -80, 3.5, 3.5, 11.45, 11.45, 9, 1, false
+AddWall Truss239B, truss, 0, 450, -80, 470, -80, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss240A, truss, 0, 90, -85, 180, -85, 3.5, 3.5, 11.45, 11.45, 9, 1, false
+AddWall Truss240B, truss, 0, 450, -85, 470, -85, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss241A, truss, 0, 90, -90, 180, -90, 3.5, 3.5, 11.45, 11.45, 9, 1, false
+AddWall Truss241B, truss, 0, 450, -90, 470, -90, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss242A, truss, 0, 90, -95, 330, -95, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss242B, truss, 0, 450, -95, 470, -95, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss243A, truss, 0, 90, -100, 330, -100, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss243B, truss, 0, 450, -100, 470, -100, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss244A, truss, 0, 90, -105, 330, -105, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss244B, truss, 0, 450, -105, 470, -105, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss245A, truss, 0, 90, -110, 330, -110, 3.5, 3.5, 11.45, 11.45, 24, 1, false
+AddWall Truss245B, truss, 0, 450, -110, 470, -110, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss245A, truss, 0, 90, -115, 420, -115, 3.5, 3.5, 11.45, 11.45, 33, 1, false
+AddWall Truss245B, truss, 0, 450, -115, 470, -115, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss246A, truss, 0, 90, -120, 320, -120, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss246B, truss, 0, 370, -120, 420, -120, 3.5, 3.5, 11.45, 11.45, 5, 1, false
+AddWall Truss246C, truss, 0, 450, -120, 470, -120, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss247A, truss, 0, 90, -125, 320, -125, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss247B, truss, 0, 370, -125, 420, -125, 3.5, 3.5, 11.45, 11.45, 5, 1, false
+AddWall Truss247C, truss, 0, 450, -125, 470, -125, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss248A, truss, 0, 90, -130, 320, -130, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss248B, truss, 0, 370, -130, 420, -130, 3.5, 3.5, 11.45, 11.45, 5, 1, false
+AddWall Truss248C, truss, 0, 450, -130, 470, -130, 3.5, 3.5, 11.45, 11.45, 2, 1, false
+AddWall Truss249A, truss, 0, 90, -135, 320, -135, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss249B, truss, 0, 370, -135, 470, -135, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss250A, truss, 0, 90, -140, 320, -140, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss250B, truss, 0, 370, -140, 470, -140, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss251A, truss, 0, 90, -145, 320, -145, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss251B, truss, 0, 370, -145, 470, -145, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss252A, truss, 0, 90, -150, 320, -150, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss252B, truss, 0, 370, -150, 470, -150, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss253A, truss, 0, 90, -155, 320, -155, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss253B, truss, 0, 370, -155, 470, -155, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss254A, truss, 0, 90, -160, 320, -160, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss254B, truss, 0, 370, -160, 470, -160, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss255A, truss, 0, 90, -165, 320, -165, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss255B, truss, 0, 370, -165, 470, -165, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss256A, truss, 0, 90, -170, 320, -170, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss256B, truss, 0, 370, -170, 470, -170, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss258A, truss, 0, 90, -175, 320, -175, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss258B, truss, 0, 370, -175, 470, -175, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss259A, truss, 0, 90, -180, 320, -180, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss259B, truss, 0, 370, -180, 470, -180, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss260A, truss, 0, 90, -185, 320, -185, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss260B, truss, 0, 370, -185, 470, -185, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss261A, truss, 0, 90, -190, 320, -190, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss261B, truss, 0, 370, -190, 470, -190, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss262A, truss, 0, 90, -195, 320, -195, 3.5, 3.5, 11.45, 11.45, 23, 1, false
+AddWall Truss262B, truss, 0, 370, -195, 470, -195, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss263A, truss, 0, 210, -200, 320, -200, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss263B, truss, 0, 370, -200, 470, -200, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+AddWall Truss264A, truss, 0, 210, -205, 320, -205, 3.5, 3.5, 11.45, 11.45, 11, 1, false
+AddWall Truss264B, truss, 0, 370, -205, 470, -205, 3.5, 3.5, 11.45, 11.45, 10, 1, false
+
+AddWall Beam201A, beam, 0, 90, 50, 90, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam201B, beam, 0, 90, -70, 90, -200, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam202A, beam, 0, 120, 50, 120, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam202B, beam, 0, 120, -70, 120, -200, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam203A, beam, 0, 150, 50, 150, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam203B, beam, 0, 150, -70, 150, -200, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam204A, beam, 0, 180, 50, 180, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam204B, beam, 0, 180, -90, 180, -200, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam205A, beam, 0, 210, 40, 210, -30, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam205B, beam, 0, 210, -90, 210, -200, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam206A, beam, 0, 240, 40, 240, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam206B, beam, 0, 240, -90, 240, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam207A, beam, 0, 270, 40, 270, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam207B, beam, 0, 270, -90, 270, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam208A, beam, 0, 300, 40, 300, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam208B, beam, 0, 300, -90, 300, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam209A, beam, 0, 330, 40, 330, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam209B, beam, 0, 330, -110, 330, -120, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam210A, beam, 0, 360, 30, 360, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam210B, beam, 0, 360, -110, 360, -120, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam211A, beam, 0, 390, 30, 390, -70, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam211B, beam, 0, 390, -110, 390, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam212A, beam, 0, 420, 30, 420, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam212B, beam, 0, 420, -130, 420, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam214A, beam, 0, 450, 30, 450, -50, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+AddWall Beam214B, beam, 0, 450, -130, 450, -210, 3.5, 3.5, 11.45, 11.45, 0, 0, false
+<EndFloor>

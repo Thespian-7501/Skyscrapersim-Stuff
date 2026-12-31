@@ -1,0 +1,56 @@
+#Power Switch
+AddAction L4PowerOn, Elevator 4, ChangeTexture, L4ExtInd-Off, L4ExtInd-On
+AddAction L4PowerOn, Floor 0, ChangeTexture, L4MTLEDOff, L4MTLEDOn
+AddAction L4PowerOn, Floors -2 to 17, ChangeTexture, L4ExtInd-Off, L4ExtInd-On
+AddAction L4PowerOn, Floor 35, ChangeTexture, L4MTLEDOff, L4MTLEDOn
+AddAction L4PowerOn, Elevator 4, Run
+AddAction L4PowerOff, Elevator 4, ChangeTexture, L4ExtInd-On, L4ExtInd-Off
+AddAction L4PowerOff, Floor 0, ChangeTexture, L4MTLEDOn, L4MTLEDOff
+AddAction L4PowerOff, Floors -2 to 17, ChangeTexture, L4ExtInd-On, L4ExtInd-Off
+AddAction L4PowerOff, Floor 35, ChangeTexture, L4MTLEDOn, L4MTLEDOff
+AddAction L4PowerOff, Elevator 4, Stop
+
+#Inspection Service
+AddSound L4Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 25, (floor(0).Altitude) + 10, 14, false
+AddSound L4Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 25, (floor(4).Altitude) + 10, 14, false
+AddSound L4Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 25, (floor(8).Altitude) + 10, 14, false
+AddSound L4Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 25, (floor(12).Altitude) + 10, 14, false
+AddSound L4Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 25, (floor(16).Altitude) + 10, 14, false
+
+AddAction L4InspOn, Elevator 4, ChangeTexture, L4IntInd-On, L4Ind-Insp
+AddAction L4InspOn, Floor 0, ChangeTexture, L4DInd-InspOff, L4DInd-InspOn
+AddAction L4InspOn, Floors -2 to 17, ChangeTexture, L4IntInd-On, L4Ind-Insp
+AddAction L4InspOn, Floor 35, ChangeTexture, L4DInd-InspOff, L4DInd-InspOn
+AddAction L4InspOn, Elevator 4, InsOn
+AddAction L4InspOn, Global, PlaySound, L4Insp, false
+AddAction L4InspOff, Elevator 4, ChangeTexture, L4Ind-Insp, L4IntInd-On
+AddAction L4InspOff, Floor 0, ChangeTexture, L4DInd-InspOn, L4DInd-InspOff
+AddAction L4InspOff, Floors -2 to 17, ChangeTexture, L4Ind-Insp, L4IntInd-On
+AddAction L4InspOff, Floor 35, ChangeTexture, L4DInd-InspOn, L4DInd-InspOff
+AddAction L4InspOff, Elevator 4, InsOff
+AddAction L4InspOff, Global, StopSound, L4Insp
+
+#Independant Service
+AddAction L4IndeOn, Elevator 4, ChangeTexture, L4IntInd-On, L4Ind-Insp
+AddAction L4IndeOn, Floor 0, ChangeTexture, L4DInd-InspOff, L4DInd-InspOn
+AddAction L4IndeOn, Floors -2 to 17, ChangeTexture, L4IntInd-On, L4Ind-Insp
+AddAction L4IndeOn, Floor 35, ChangeTexture, L4DInd-InspOff, L4DInd-InspOn
+AddAction L4IndeOn, Elevator 4, IndOn
+AddAction L4IndeOff, Elevator 4, ChangeTexture, L4Ind-Insp, L4IntInd-On
+AddAction L4IndeOff, Floor 0, ChangeTexture, L4DInd-InspOn, L4DInd-InspOff
+AddAction L4IndeOff, Floors -2 to 17, ChangeTexture, L4Ind-Insp, L4IntInd-On
+AddAction L4IndeOff, Floor 35, ChangeTexture, L4DInd-InspOn, L4DInd-InspOff
+AddAction L4IndeOff, Elevator 4, IndOff
+
+#Fan switches
+AddAction L4FanOn, Elevator 4, FanOn
+AddAction L4FanOff, Elevator 4, FanOff
+
+#Intercom
+AddAction L4InteOn, Floor 0, ChangeTexture, L4DInd-AlarmOff, L4DInd-AlarmOn
+AddAction L4InteOn, Floor 35, ChangeTexture, L4DInd-AlarmOff, L4DInd-AlarmOn
+AddAction L4InteResp, Elevator 4, PlaySound: L4Intercom, false
+#AddAction L4InteResp, Elevator 4, ChangeTexture, M-IntercomIndL4Off, M-IntercomIndL4On
+AddAction L4InteOff, Floor 0, ChangeTexture, L4DInd-AlarmOn, L4DInd-AlarmOff
+AddAction L4InteOff, Floor 35, ChangeTexture, L4DInd-AlarmOn, L4DInd-AlarmOff
+#AddAction L4InteOff, Elevator 4, ChangeTexture, M-IntercomIndL4On, M-IntercomIndL4Off

@@ -1,0 +1,511 @@
+#Ground Floor
+AddSound FireAlarmOnServLobby, bell2.wav, 50, Floor(0).Altitude + Floor(0).Interfloorheight + 10, 0, false
+AddSound FireAlarmOnNearFireControlRoom, bell2.wav, -65, Floor(0).Altitude + Floor(0).Interfloorheight + 10, -60.5, false
+AddSound FireAlarmOnFloor, bell2.wav, -40, Floor(0).Altitude + Floor(0).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnFloor, bell2.wav, 40, Floor(0).Altitude + Floor(0).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnLobby, bell2.wav, -25, Floor(0).Altitude + Floor(0).Interfloorheight + 10, -20, false
+AddSound FireAlarmOffServLobby, bell2-stop.wav, 50, Floor(0).Altitude + Floor(0).Interfloorheight + 10, 0, false
+AddSound FireAlarmOffNearFireControlRoom, bell2-stop.wav, -70, Floor(0).Altitude + Floor(0).Interfloorheight + 10, -82.5, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, -40, Floor(0).Altitude + Floor(0).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, 40, Floor(0).Altitude + Floor(0).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffLobby, bell2-stop.wav, -25, Floor(0).Altitude + Floor(0).Interfloorheight + 10, -20, false
+
+#Carpark 2
+AddSound FireAlarmOnServLobby, bell2.wav, 50, Floor(4).Altitude + Floor(4).Interfloorheight + 10, 0, false
+AddSound FireAlarmOnFloor, bell2.wav, -40, Floor(4).Altitude + Floor(4).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnFloor, bell2.wav, 40, Floor(4).Altitude + Floor(4).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnLobby, bell2.wav, -25, Floor(4).Altitude + Floor(4).Interfloorheight + 10, -20, false
+AddSound FireAlarmOffServLobby, bell2-stop.wav, 50, Floor(4).Altitude + Floor(4).Interfloorheight + 10, 0, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, -40, Floor(4).Altitude + Floor(4).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, 40, Floor(4).Altitude + Floor(4).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffLobby, bell2-stop.wav, -25, Floor(4).Altitude + Floor(4).Interfloorheight + 10, -20, false
+
+#Exhibition 2
+AddSound FireAlarmOnServLobby, bell2.wav, 50, Floor(8).Altitude + Floor(8).Interfloorheight + 10, 0, false
+AddSound FireAlarmOnFloor, bell2.wav, -40, Floor(8).Altitude + Floor(8).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnFloor, bell2.wav, 40, Floor(8).Altitude + Floor(8).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnLobby, bell2.wav, -25, Floor(8).Altitude + Floor(8).Interfloorheight + 10, -20, false
+AddSound FireAlarmOffServLobby, bell2-stop.wav, 50, Floor(8).Altitude + Floor(8).Interfloorheight + 10, 0, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, -40, Floor(8).Altitude + Floor(8).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, 40, Floor(8).Altitude + Floor(8).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffLobby, bell2-stop.wav, -25, Floor(8).Altitude + Floor(8).Interfloorheight + 10, -20, false
+
+#2/F
+AddSound FireAlarmOnServLobby, bell2.wav, 50, Floor(12).Altitude + Floor(12).Interfloorheight + 10, 0, false
+AddSound FireAlarmOnFloor, bell2.wav, -40, Floor(12).Altitude + Floor(12).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnFloor, bell2.wav, 40, Floor(12).Altitude + Floor(12).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnLobby, bell2.wav, -25, Floor(12).Altitude + Floor(12).Interfloorheight + 10, -20, false
+AddSound FireAlarmOffServLobby, bell2-stop.wav, 50, Floor(12).Altitude + Floor(12).Interfloorheight + 10, 0, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, -40, Floor(12).Altitude + Floor(12).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, 40, Floor(12).Altitude + Floor(12).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffLobby, bell2-stop.wav, -25, Floor(12).Altitude + Floor(12).Interfloorheight + 10, -20, false
+
+#6/F
+AddSound FireAlarmOnServLobby, bell2.wav, 50, Floor(16).Altitude + Floor(16).Interfloorheight + 10, 0, false
+AddSound FireAlarmOnFloor, bell2.wav, -40, Floor(16).Altitude + Floor(16).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnFloor, bell2.wav, 40, Floor(16).Altitude + Floor(16).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnLobby, bell2.wav, -25, Floor(16).Altitude + Floor(16).Interfloorheight + 10, -20, false
+AddSound FireAlarmOffServLobby, bell2-stop.wav, 50, Floor(16).Altitude + Floor(16).Interfloorheight + 10, 0, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, -40, Floor(16).Altitude + Floor(16).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, 40, Floor(16).Altitude + Floor(16).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffLobby, bell2-stop.wav, -25, Floor(16).Altitude + Floor(16).Interfloorheight + 10, -20, false
+
+#10/F
+AddSound FireAlarmOnServLobby, bell2.wav, 50, Floor(20).Altitude + Floor(20).Interfloorheight + 10, 0, false
+AddSound FireAlarmOnFloor, bell2.wav, -40, Floor(20).Altitude + Floor(20).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnFloor, bell2.wav, 40, Floor(20).Altitude + Floor(20).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnLobby, bell2.wav, -25, Floor(20).Altitude + Floor(20).Interfloorheight + 10, -20, false
+AddSound FireAlarmOffServLobby, bell2-stop.wav, 50, Floor(20).Altitude + Floor(20).Interfloorheight + 10, 0, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, -40, Floor(20).Altitude + Floor(20).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, 40, Floor(20).Altitude + Floor(20).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffLobby, bell2-stop.wav, -25, Floor(20).Altitude + Floor(20).Interfloorheight + 10, -20, false
+
+#14/F
+AddSound FireAlarmOnServLobby, bell2.wav, 50, Floor(24).Altitude + Floor(24).Interfloorheight + 10, 0, false
+AddSound FireAlarmOnFloor, bell2.wav, -40, Floor(24).Altitude + Floor(24).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnFloor, bell2.wav, 40, Floor(24).Altitude + Floor(24).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnLobby, bell2.wav, -25, Floor(24).Altitude + Floor(24).Interfloorheight + 10, -20, false
+AddSound FireAlarmOffServLobby, bell2-stop.wav, 50, Floor(24).Altitude + Floor(24).Interfloorheight + 10, 0, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, -40, Floor(24).Altitude + Floor(24).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, 40, Floor(24).Altitude + Floor(24).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffLobby, bell2-stop.wav, -25, Floor(24).Altitude + Floor(24).Interfloorheight + 10, -20, false
+
+#18/F
+AddSound FireAlarmOnServLobby, bell2.wav, 50, Floor(28).Altitude + Floor(28).Interfloorheight + 10, 0, false
+AddSound FireAlarmOnFloor, bell2.wav, -40, Floor(28).Altitude + Floor(28).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnFloor, bell2.wav, 40, Floor(28).Altitude + Floor(28).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnLobby, bell2.wav, -25, Floor(28).Altitude + Floor(28).Interfloorheight + 10, -20, false
+AddSound FireAlarmOffServLobby, bell2-stop.wav, 50, Floor(28).Altitude + Floor(28).Interfloorheight + 10, 0, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, -40, Floor(28).Altitude + Floor(28).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, 40, Floor(28).Altitude + Floor(28).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffLobby, bell2-stop.wav, -25, Floor(28).Altitude + Floor(28).Interfloorheight + 10, -20, false
+
+#22/F
+AddSound FireAlarmOnServLobby, bell2.wav, 50, Floor(32).Altitude + Floor(32).Interfloorheight + 10, 0, false
+AddSound FireAlarmOnFloor, bell2.wav, -40, Floor(32).Altitude + Floor(32).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnFloor, bell2.wav, 40, Floor(32).Altitude + Floor(32).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnLobby, bell2.wav, -25, Floor(32).Altitude + Floor(32).Interfloorheight + 10, -20, false
+AddSound FireAlarmOffServLobby, bell2-stop.wav, 50, Floor(32).Altitude + Floor(32).Interfloorheight + 10, 0, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, -40, Floor(32).Altitude + Floor(32).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, 40, Floor(32).Altitude + Floor(32).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffLobby, bell2-stop.wav, -25, Floor(32).Altitude + Floor(32).Interfloorheight + 10, -20, false
+
+#RH/F
+AddSound FireAlarmOnServLobby, bell2.wav, 50, Floor(36).Altitude + Floor(36).Interfloorheight + 10, 0, false
+AddSound FireAlarmOnFloor, bell2.wav, -40, Floor(36).Altitude + Floor(36).Interfloorheight + 10, 20, false
+AddSound FireAlarmOnFloor, bell2.wav, 40, Floor(36).Altitude + Floor(36).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffServLobby, bell2-stop.wav, 50, Floor(36).Altitude + Floor(36).Interfloorheight + 10, 0, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, -40, Floor(36).Altitude + Floor(36).Interfloorheight + 10, 20, false
+AddSound FireAlarmOffFloor, bell2-stop.wav, 40, Floor(36).Altitude + Floor(36).Interfloorheight + 10, 20, false
+
+#Action script
+#Test
+AddAction FireAlarmOn_Test, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_Test, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_Test, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_Test, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_Test, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_Test, Floor 0, ChangeTexture, ButtonTestInd, ButtonTestIndLit
+
+#B/F
+AddAction FireAlarmOn_-2, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_-2, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_-2, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_-2, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_-2, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_-2, Floor 0, ChangeTexture, ButtonB, ButtonBLit
+
+#LG/F
+AddAction FireAlarmOn_-1, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_-1, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_-1, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_-1, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_-1, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1O
+AddAction FireAlarmOn_-1, Floor 0, ChangeTexture, ButtonLG, ButtonLGLit
+
+#G/F
+AddAction FireAlarmOn_0, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_0, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_0, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_0, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_0, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_0, Floor 0, ChangeTexture, ButtonG, ButtonGLit
+
+#UG/F
+AddAction FireAlarmOn_1, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_1, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_1, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_1, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_1, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_1, Floor 0, ChangeTexture, ButtonUG, ButtonUGLit
+
+#M/F
+AddAction FireAlarmOn_2, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_2, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_2, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_2, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_2, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_2, Floor 0, ChangeTexture, ButtonM, ButtonMLit
+
+#CP1/F
+AddAction FireAlarmOn_3, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_3, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_3, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_3, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_3, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_3, Floor 0, ChangeTexture, ButtonCP1, ButtonCP1Lit
+
+#CP2/F
+AddAction FireAlarmOn_4, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_4, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_4, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_4, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_4, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_4, Floor 0, ChangeTexture, ButtonCP2, ButtonCP2Lit
+
+#CP3/F
+AddAction FireAlarmOn_5, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_5, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_5, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_5, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_5, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_5, Floor 0, ChangeTexture, ButtonCP3, ButtonCP3Lit
+
+#CP4/F
+AddAction FireAlarmOn_6, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_6, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_6, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_6, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_6, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_6, Floor 0, ChangeTexture, ButtonCP4, ButtonCP4Lit
+
+#EX1/F
+AddAction FireAlarmOn_7, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_7, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_7, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_7, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_7, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_7, Floor 0, ChangeTexture, ButtonEX1, ButtonEX1Lit
+
+#EX2/F
+AddAction FireAlarmOn_8, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_8, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_8, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_8, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_8, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_8, Floor 0, ChangeTexture, ButtonEX2, ButtonEX2Lit
+
+#EX3/F
+AddAction FireAlarmOn_9, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_9, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_9, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_9, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_9, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_9, Floor 0, ChangeTexture, ButtonEX3, ButtonEX3Lit
+
+#P/F
+AddAction FireAlarmOn_10, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_10, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_10, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_10, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_10, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_10, Floor 0, ChangeTexture, ButtonP, ButtonPLit
+
+#1/F
+AddAction FireAlarmOn_11, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_11, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_11, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_11, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_11, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_11, Floor 0, ChangeTexture, Button1, Button1Lit
+
+#2/F
+AddAction FireAlarmOn_12, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_12, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_12, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_12, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_12, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_12, Floor 0, ChangeTexture, Button2, Button2Lit
+
+#3/F
+AddAction FireAlarmOn_13, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_13, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_13, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_13, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_13, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_13, Floor 0, ChangeTexture, Button3, Button3Lit
+
+#4/F
+AddAction FireAlarmOn_14, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_14, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_14, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_14, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_14, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_14, Floor 0, ChangeTexture, Button4, Button4Lit
+
+#5/F
+AddAction FireAlarmOn_15, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_15, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_15, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_15, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_15, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_15, Floor 0, ChangeTexture, Button5, Button5Lit
+
+#6/F
+AddAction FireAlarmOn_16, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_16, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_16, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_16, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_16, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_16, Floor 0, ChangeTexture, Button6, Button6Lit
+
+#7/F
+AddAction FireAlarmOn_17, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_17, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_17, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_17, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_17, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_17, Floor 0, ChangeTexture, Button7, Button7Lit
+
+#8/F
+AddAction FireAlarmOn_18, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_18, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_18, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_18, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_18, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_18, Floor 0, ChangeTexture, Button8, Button8Lit
+
+#9/F
+AddAction FireAlarmOn_19, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_19, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_19, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_19, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_19, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_19, Floor 0, ChangeTexture, Button9, Button9Lit
+
+#10/F
+AddAction FireAlarmOn_20, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_20, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_20, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_20, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_20, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_20, Floor 0, ChangeTexture, Button10, Button10Lit
+
+#11/F
+AddAction FireAlarmOn_21, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_21, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_21, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_21, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_21, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_21, Floor 0, ChangeTexture, Button11, Button11Lit
+
+#12/F
+AddAction FireAlarmOn_22, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_22, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_22, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_22, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_22, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_22, Floor 0, ChangeTexture, Button12, Button12Lit
+
+#13/F
+AddAction FireAlarmOn_23, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_23, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_23, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_23, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_23, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_23, Floor 0, ChangeTexture, Button13, Button13Lit
+
+#14/F
+AddAction FireAlarmOn_24, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_24, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_24, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_24, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_24, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_24, Floor 0, ChangeTexture, Button14, Button14Lit
+
+#15/F
+AddAction FireAlarmOn_25, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_25, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_25, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_25, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_25, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_25, Floor 0, ChangeTexture, Button15, Button15Lit
+
+#16/F
+AddAction FireAlarmOn_26, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_26, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_26, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_26, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_26, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_26, Floor 0, ChangeTexture, Button16, Button16Lit
+
+#17/F
+AddAction FireAlarmOn_27, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_27, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_27, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_27, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_27, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_27, Floor 0, ChangeTexture, Button17, Button17Lit
+
+#18/F
+AddAction FireAlarmOn_28, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_28, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_28, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_28, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_28, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_28, Floor 0, ChangeTexture, Button18, Button18Lit
+
+#19/F
+AddAction FireAlarmOn_29, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_29, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_29, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_29, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_29, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_29, Floor 0, ChangeTexture, Button19, Button19Lit
+
+#20/F
+AddAction FireAlarmOn_30, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_30, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_30, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_30, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_30, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_30, Floor 0, ChangeTexture, Button20, Button20Lit
+
+#21/F
+AddAction FireAlarmOn_31, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_31, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_31, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_31, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_31, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_31, Floor 0, ChangeTexture, Button21, Button21Lit
+
+#22/F
+AddAction FireAlarmOn_32, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_32, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_32, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_32, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_32, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_32, Floor 0, ChangeTexture, Button22, Button22Lit
+
+#R/F
+AddAction FireAlarmOn_33, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_33, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_33, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_33, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_33, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_33, Floor 0, ChangeTexture, ButtonR, ButtonRLit
+
+#RP/F
+AddAction FireAlarmOn_34, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_34, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_34, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_34, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_34, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_34, Floor 0, ChangeTexture, ButtonRP, ButtonRPLit
+
+#RM/F
+AddAction FireAlarmOn_35, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_35, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_35, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_35, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_35, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_35, Floor 0, ChangeTexture, ButtonRM, ButtonRMLit
+
+#RH/F
+AddAction FireAlarmOn_36, Global, PlaySound, FireAlarmOnServLobby, true
+AddAction FireAlarmOn_36, Global, PlaySound, FireAlarmOnNearFireControlRoom, true
+AddAction FireAlarmOn_36, Global, PlaySound, FireAlarmOnFloor, true
+AddAction FireAlarmOn_36, Global, PlaySound, FireAlarmOnLobby, true
+AddAction FireAlarmOn_36, Floors -2 to 36, ChangeTexture, FireAlarm1, FireAlarm1On
+AddAction FireAlarmOn_36, Floor 0, ChangeTexture, ButtonRH, ButtonRHLit
+
+#Turn Off
+AddAction FireAlarmOff, Global, StopSound, FireAlarmOnServLobby
+AddAction FireAlarmOff, Global, StopSound, FireAlarmOnNearFireControlRoom
+AddAction FireAlarmOff, Global, StopSound, FireAlarmOnFloor
+AddAction FireAlarmOff, Global, StopSound, FireAlarmOnLobby
+AddAction FireAlarmOff, Global, PlaySound, FireAlarmOffServLobby, false
+AddAction FireAlarmOff, Global, PlaySound, FireAlarmOffNearFireControlRoom, false
+AddAction FireAlarmOff, Global, PlaySound, FireAlarmOffFloor, false
+AddAction FireAlarmOff, Global, PlaySound, FireAlarmOffLobby, false
+AddAction FireAlarmOff, Floors -2 to 36, ChangeTexture, FireAlarm1On, FireAlarm1
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonTestIndLit, ButtonTestInd
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonBLit, ButtonB
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonLGLit, ButtonLG
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonGLit, ButtonG
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonUGLit, ButtonUG
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonMLit, ButtonM
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonCP1Lit, ButtonCP1
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonCP2Lit, ButtonCP2
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonCP3Lit, ButtonCP3
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonCP4Lit, ButtonCP4
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonEX1Lit, ButtonEX1
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonEX2Lit, ButtonEX2
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonEX3Lit, ButtonEX3
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonPLit, ButtonP
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button1Lit, Button1
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button2Lit, Button2
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button3Lit, Button3
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button4Lit, Button4
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button5Lit, Button5
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button6Lit, Button6
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button7Lit, Button7
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button8Lit, Button8
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button9Lit, Button9
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button10Lit, Button10
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button11Lit, Button11
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button12Lit, Button12
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button13Lit, Button13
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button14Lit, Button14
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button15Lit, Button15
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button16Lit, Button16
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button17Lit, Button17
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button18Lit, Button18
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button19Lit, Button19
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button20Lit, Button20
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button21Lit, Button21
+AddAction FireAlarmOff, Floor 0, ChangeTexture, Button22Lit, Button22
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonRLit, ButtonR
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonRPLit, ButtonRP
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonRMLit, ButtonRM
+AddAction FireAlarmOff, Floor 0, ChangeTexture, ButtonRHLit, ButtonRH
+
+#Bypass
+AddAction FireAlarmBypass, Global, StopSound, FireAlarmOnServLobby
+AddAction FireAlarmBypass, Global, StopSound, FireAlarmOnNearFireControlRoom
+AddAction FireAlarmBypass, Global, StopSound, FireAlarmOnFloor
+AddAction FireAlarmBypass, Global, StopSound, FireAlarmOnLobby
+AddAction FireAlarmBypass, Global, PlaySound, FireAlarmOffServLobby, false
+AddAction FireAlarmBypass, Global, PlaySound, FireAlarmOffNearFireControlRoom, false
+AddAction FireAlarmBypass, Global, PlaySound, FireAlarmOffFloor, false
+AddAction FireAlarmBypass, Global, PlaySound, FireAlarmOffLobby, false
+
+<Floors -2 to 36>
+#Fire Alarm bells
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+if[%floor% ! 2 & %floor% ! 36] AddWall FireAlarmLobby, FireAlarmBell, 0, -25 - 0.25, -20 - 0.001, -25 + 0.25, -20 - 0.001, 0.5, 0.5, 9, 9, 0, 0, False
+if[%floor% = 0] AddWall FireAlarmNearFireControlRoom, FireAlarmBell, 0, -65 - 0.25, -60.5 - 0.001, -65 + 0.25, -60.5 - 0.001, 0.5, 0.5, 9, 9, 0, 0, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddWall FireAlarmFloor1, FireAlarmBell, 0, -40 - 0.25, 20 + 0.001, -40 + 0.25, 20 + 0.001, 0.5, 0.5, 10, 10, 0, 0, False
+AddWall FireAlarmFloor2, FireAlarmBell, 0, 40 - 0.25, 20 + 0.001, 40 + 0.25, 20 + 0.001, 0.5, 0.5, 10, 10, 0, 0, False
+AddWall FireAlarmServLobby, FireAlarmBell, 0, 50 + 0.001, 0 - 0.25, 50 + 0.001, 0 + 0.25, 0.5, 0.5, 10, 10, 0, 0, False
+
+#Fire Alarm flashers
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+if[%floor% ! 2 & %floor% ! 36] AddWall FireAlarmLobby, FireAlarm1, 0, -25 - 0.25, -20 - 0.001, -25 + 0.25, -20 - 0.001, 0.5, 0.5, 8.3, 8.3, 0, 0, False
+if[%floor% = 0] AddWall FireAlarmNearFireControlRoom, FireAlarm1, 0, -65 - 0.25, -60.5 - 0.001, -65 + 0.25, -60.5 - 0.001, 0.5, 0.5, 8.3, 8.3, 0, 0, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddWall FireAlarmFloor1, FireAlarm1, 0, -40 - 0.25, 20 + 0.001, -40 + 0.25, 20 + 0.001, 0.5, 0.5, 9.3, 9.3, 0, 0, False
+AddWall FireAlarmFloor2, FireAlarm1, 0, 40 - 0.25, 20 + 0.001, 40 + 0.25, 20 + 0.001, 0.5, 0.5, 9.3, 9.3, 0, 0, False
+AddWall FireAlarmServLobby, FireAlarm1, 0, 50 + 0.001, 0 - 0.25, 50 + 0.001, 0 + 0.25, 0.5, 0.5, 9.3, 9.3, 0, 0, False
+
+#Fire Call Stations
+if[%floor% ! 2 & %floor% ! 36] AddActionControl FireAlarmLobby, switch.wav, front, -25, -20 - 0.001, 0.4, 0.4, 4, FireAlarmOn_%floor%, FireAlarmOff, FireAlarmButton, FireAlarmButton
+AddActionControl FireAlarmServLobby, switch.wav, right, 50 + 0.001, 0, 0.4, 0.4, 4, FireAlarmOn_%floor%, FireAlarmOn_%floor%, FireAlarmButton, FireAlarmButton
+AddActionControl FireAlarmFloor1, switch.wav, back, -40, 20 + 0.001, 0.4, 0.4, 4, FireAlarmOn_%floor%, FireAlarmOn_%floor%, FireAlarmButton, FireAlarmButton
+AddActionControl FireAlarmFloor2, switch.wav, back, 40, 20 + 0.001, 0.4, 0.4, 4, FireAlarmOn_%floor%, FireAlarmOn_%floor%, FireAlarmButton, FireAlarmButton
+<EndFloors>

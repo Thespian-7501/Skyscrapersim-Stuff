@@ -1,0 +1,48 @@
+#Power Switch
+AddAction L5PowerOn, Elevator 5, ChangeTexture, L5ExtInd-Off, L5ExtInd-On
+AddAction L5PowerOn, Floor 0, ChangeTexture, L5MTLEDOff, L5MTLEDOn
+AddAction L5PowerOn, Floors 0 to 22, ChangeTexture, L5ExtInd-Off, L5ExtInd-On
+AddAction L5PowerOn, Floor 35, ChangeTexture, L5MTLEDOff, L5MTLEDOn
+AddAction L5PowerOn, Elevator 5, Run
+AddAction L5PowerOff, Elevator 5, ChangeTexture, L5ExtInd-On, L5ExtInd-Off
+AddAction L5PowerOff, Floor 0, ChangeTexture, L5MTLEDOn, L5MTLEDOff
+AddAction L5PowerOff, Floors 0 to 22, ChangeTexture, L5ExtInd-On, L5ExtInd-Off
+AddAction L5PowerOff, Floor 35, ChangeTexture, L5MTLEDOn, L5MTLEDOff
+AddAction L5PowerOff, Elevator 5, Stop
+
+#Inspection Service
+AddAction L5InspOn, Elevator 5, ChangeTexture, L5IntInd-On, L5Ind-Insp
+AddAction L5InspOn, Floor 0, ChangeTexture, L5DInd-InspOff, L5DInd-InspOn
+AddAction L5InspOn, Floors 0 to 22, ChangeTexture, L5IntInd-On, L5Ind-Insp
+AddAction L5InspOn, Floor 35, ChangeTexture, L5DInd-InspOff, L5DInd-InspOn
+AddAction L5InspOn, Elevator 5, InsOn
+AddAction L5InspOff, Elevator 5, ChangeTexture, L5Ind-Insp, L5IntInd-On
+AddAction L5InspOff, Floor 0, ChangeTexture, L5DInd-InspOn, L5DInd-InspOff
+AddAction L5InspOff, Floors 0 to 22, ChangeTexture, L5Ind-Insp, L5IntInd-On
+AddAction L5InspOff, Floor 35, ChangeTexture, L5DInd-InspOn, L5DInd-InspOff
+AddAction L5InspOff, Elevator 5, InsOff
+
+#Independant Service
+AddAction L5IndeOn, Elevator 5, ChangeTexture, L5IntInd-On, L5Ind-Insp
+AddAction L5IndeOn, Floor 0, ChangeTexture, L5DInd-InspOff, L5DInd-InspOn
+AddAction L5IndeOn, Floors 0 to 22, ChangeTexture, L5IntInd-On, L5Ind-Insp
+AddAction L5IndeOn, Floor 35, ChangeTexture, L5DInd-InspOff, L5DInd-InspOn
+AddAction L5IndeOn, Elevator 5, IndOn
+AddAction L5IndeOff, Elevator 5, ChangeTexture, L5Ind-Insp, L5IntInd-On
+AddAction L5IndeOff, Floor 0, ChangeTexture, L5DInd-InspOn, L5DInd-InspOff
+AddAction L5IndeOff, Floors 0 to 22, ChangeTexture, L5Ind-Insp, L5IntInd-On
+AddAction L5IndeOff, Floor 35, ChangeTexture, L5DInd-InspOn, L5DInd-InspOff
+AddAction L5IndeOff, Elevator 5, IndOff
+
+#Fan switches
+AddAction L5FanOn, Elevator 5, FanOn
+AddAction L5FanOff, Elevator 5, FanOff
+
+#Intercom
+AddAction L5InteOn, Floor 0, ChangeTexture, L5DInd-AlarmOff, L5DInd-AlarmOn
+AddAction L5InteOn, Floor 35, ChangeTexture, L5DInd-AlarmOff, L5DInd-AlarmOn
+AddAction L5InteResp, Elevator 5, PlaySound: L5Intercom, false
+#AddAction L5InteResp, Elevator 5, ChangeTexture, M-IntercomIndL5Off, M-IntercomIndL5On
+AddAction L5InteOff, Floor 0, ChangeTexture, L5DInd-AlarmOn, L5DInd-AlarmOff
+AddAction L5InteOff, Floor 35, ChangeTexture, L5DInd-AlarmOn, L5DInd-AlarmOff
+#AddAction L5InteOff, Elevator 5, ChangeTexture, M-IntercomIndL5On, M-IntercomIndL5Off

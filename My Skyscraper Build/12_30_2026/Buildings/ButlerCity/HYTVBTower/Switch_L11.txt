@@ -1,0 +1,48 @@
+#Power Switch
+AddAction L11PowerOn, Elevator 11, ChangeTexture, L11ExtInd-Off, L11ExtInd-On
+AddAction L11PowerOn, Floor 0, ChangeTexture, L11MTLEDOff, L11MTLEDOn
+AddAction L11PowerOn, Floors 0 to 27, ChangeTexture, L11ExtInd-Off, L11ExtInd-On
+AddAction L11PowerOn, Floor 35, ChangeTexture, L11MTLEDOff, L11MTLEDOn
+AddAction L11PowerOn, Elevator 11, Run
+AddAction L11PowerOff, Elevator 11, ChangeTexture, L11ExtInd-On, L11ExtInd-Off
+AddAction L11PowerOff, Floor 0, ChangeTexture, L11MTLEDOn, L11MTLEDOff
+AddAction L11PowerOff, Floors 0 to 27, ChangeTexture, L11ExtInd-On, L11ExtInd-Off
+AddAction L11PowerOff, Floor 35, ChangeTexture, L11MTLEDOn, L11MTLEDOff
+AddAction L11PowerOff, Elevator 11, Stop
+
+#Inspection Service
+AddAction L11InspOn, Elevator 11, ChangeTexture, L11IntInd-On, L11Ind-Insp
+AddAction L11InspOn, Floor 0, ChangeTexture, L11DInd-InspOff, L11DInd-InspOn
+AddAction L11InspOn, Floors 0 to 27, ChangeTexture, L11IntInd-On, L11Ind-Insp
+AddAction L11InspOn, Floor 35, ChangeTexture, L11DInd-InspOff, L11DInd-InspOn
+AddAction L11InspOn, Elevator 11, InsOn
+AddAction L11InspOff, Elevator 11, ChangeTexture, L11Ind-Insp, L11IntInd-On
+AddAction L11InspOff, Floor 0, ChangeTexture, L11DInd-InspOn, L11DInd-InspOff
+AddAction L11InspOff, Floors 0 to 27, ChangeTexture, L11Ind-Insp, L11IntInd-On
+AddAction L11InspOff, Floor 35, ChangeTexture, L11DInd-InspOn, L11DInd-InspOff
+AddAction L11InspOff, Elevator 11, InsOff
+
+#Independant Service
+AddAction L11IndeOn, Elevator 11, ChangeTexture, L11IntInd-On, L11Ind-Insp
+AddAction L11IndeOn, Floor 0, ChangeTexture, L11DInd-InspOff, L11DInd-InspOn
+AddAction L11IndeOn, Floors 0 to 27, ChangeTexture, L11IntInd-On, L11Ind-Insp
+AddAction L11IndeOn, Floor 35, ChangeTexture, L11DInd-InspOff, L11DInd-InspOn
+AddAction L11IndeOn, Elevator 11, IndOn
+AddAction L11IndeOff, Elevator 11, ChangeTexture, L11Ind-Insp, L11IntInd-On
+AddAction L11IndeOff, Floor 0, ChangeTexture, L11DInd-InspOn, L11DInd-InspOff
+AddAction L11IndeOff, Floors 0 to 27, ChangeTexture, L11Ind-Insp, L11IntInd-On
+AddAction L11IndeOff, Floor 35, ChangeTexture, L11DInd-InspOn, L11DInd-InspOff
+AddAction L11IndeOff, Elevator 11, IndOff
+
+#Fan switches
+AddAction L11FanOn, Elevator 11, FanOn
+AddAction L11FanOff, Elevator 11, FanOff
+
+#Intercom
+AddAction L11InteOn, Floor 0, ChangeTexture, L11DInd-AlarmOff, L11DInd-AlarmOn
+AddAction L11InteOn, Floor 35, ChangeTexture, L11DInd-AlarmOff, L11DInd-AlarmOn
+AddAction L11InteResp, Elevator 11, PlaySound: L11Intercom, false
+#AddAction L11InteResp, Elevator 11, ChangeTexture, M-IntercomIndL11Off, M-IntercomIndL11On
+AddAction L11InteOff, Floor 0, ChangeTexture, L11DInd-AlarmOn, L11DInd-AlarmOff
+AddAction L11InteOff, Floor 35, ChangeTexture, L11DInd-AlarmOn, L11DInd-AlarmOff
+#AddAction L11InteOff, Elevator 11, ChangeTexture, M-IntercomIndL11On, M-IntercomIndL11Off

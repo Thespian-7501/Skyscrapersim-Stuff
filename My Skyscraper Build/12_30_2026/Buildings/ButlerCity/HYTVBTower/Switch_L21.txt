@@ -1,0 +1,38 @@
+#Power Switch
+AddAction L21PowerOn, Elevator 21, ChangeTexture, L21D-indOff, L21D-indOn
+AddAction L21PowerOn, Floors 0 to 10, ChangeTexture, L21MTLEDOff, L21MTLEDOn
+AddAction L21PowerOn, Elevator 21, Run
+AddAction L21PowerOff, Elevator 21, ChangeTexture, L21D-indOn, L21D-indOff
+AddAction L21PowerOff, Floors 0 to 10, ChangeTexture, L21MTLEDOn, L21MTLEDOff
+AddAction L21PowerOff, Elevator 21, Stop
+
+#Inspection Service
+AddSound L21Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 73.5, (floor(0).Altitude) + 10, 4.5, false
+AddSound L21Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 73.5, (floor(4).Altitude) + 10, 4.5, false
+AddSound L21Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 73.5, (floor(8).Altitude) + 10, 4.5, false
+
+AddAction L21InspOn, Floors 0 to 10, ChangeTexture, L21DInd-InspOff, L21DInd-InspOn
+AddAction L21InspOn, Elevator 21, InsOn
+AddAction L21InspOn, Global, PlaySound, L21Insp, false
+AddAction L21InspOff, Floors 0 to 10, ChangeTexture, L21DInd-InspOn, L21DInd-InspOff
+AddAction L21InspOff, Elevator 21, InsOff
+AddAction L21InspOff, Global, StopSound, L21Insp
+
+#Independant Service
+AddAction L21IndeOn, Floors 0 to 10, ChangeTexture, L21DInd-InspOff, L21DInd-InspOn
+AddAction L21IndeOn, Elevator 21, IndOn
+AddAction L21IndeOff, Floors 0 to 10, ChangeTexture, L21DInd-InspOn, L21DInd-InspOff
+AddAction L21IndeOff, Elevator 21, IndOff
+
+#Fan switches
+AddAction L21FanOn, Elevator 21, FanOn
+AddAction L21FanOff, Elevator 21, FanOff
+
+#Intercom
+AddAction L21InteOn, Floor 0, ChangeTexture, L21DInd-AlarmOff, L21DInd-AlarmOn
+AddAction L21InteOn, Floor 10, ChangeTexture, L21DInd-AlarmOff, L21DInd-AlarmOn
+AddAction L21InteResp, Elevator 21, PlaySound: L21Intercom, false
+#AddAction L21InteResp, Elevator 21, ChangeTexture, M-IntercomIndL21Off, M-IntercomIndL21On
+AddAction L21InteOff, Floor 0, ChangeTexture, L21DInd-AlarmOn, L21DInd-AlarmOff
+AddAction L21InteOff, Floor 10, ChangeTexture, L21DInd-AlarmOn, L21DInd-AlarmOff
+#AddAction L21InteOff, Elevator 21, ChangeTexture, M-IntercomIndL21On, M-IntercomIndL21Off

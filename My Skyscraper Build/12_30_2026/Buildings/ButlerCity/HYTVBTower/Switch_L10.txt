@@ -1,0 +1,48 @@
+#Power Switch
+AddAction L10PowerOn, Elevator 10, ChangeTexture, L10ExtInd-Off, L10ExtInd-On
+AddAction L10PowerOn, Floor 0, ChangeTexture, L10MTLEDOff, L10MTLEDOn
+AddAction L10PowerOn, Floors 0 to 27, ChangeTexture, L10ExtInd-Off, L10ExtInd-On
+AddAction L10PowerOn, Floor 35, ChangeTexture, L10MTLEDOff, L10MTLEDOn
+AddAction L10PowerOn, Elevator 10, Run
+AddAction L10PowerOff, Elevator 10, ChangeTexture, L10ExtInd-On, L10ExtInd-Off
+AddAction L10PowerOff, Floor 0, ChangeTexture, L10MTLEDOn, L10MTLEDOff
+AddAction L10PowerOff, Floors 0 to 27, ChangeTexture, L10ExtInd-On, L10ExtInd-Off
+AddAction L10PowerOff, Floor 35, ChangeTexture, L10MTLEDOn, L10MTLEDOff
+AddAction L10PowerOff, Elevator 10, Stop
+
+#Inspection Service
+AddAction L10InspOn, Elevator 10, ChangeTexture, L10IntInd-On, L10Ind-Insp
+AddAction L10InspOn, Floor 0, ChangeTexture, L10DInd-InspOff, L10DInd-InspOn
+AddAction L10InspOn, Floors 0 to 27, ChangeTexture, L10IntInd-On, L10Ind-Insp
+AddAction L10InspOn, Floor 35, ChangeTexture, L10DInd-InspOff, L10DInd-InspOn
+AddAction L10InspOn, Elevator 10, InsOn
+AddAction L10InspOff, Elevator 10, ChangeTexture, L10Ind-Insp, L10IntInd-On
+AddAction L10InspOff, Floor 0, ChangeTexture, L10DInd-InspOn, L10DInd-InspOff
+AddAction L10InspOff, Floors 0 to 27, ChangeTexture, L10Ind-Insp, L10IntInd-On
+AddAction L10InspOff, Floor 35, ChangeTexture, L10DInd-InspOn, L10DInd-InspOff
+AddAction L10InspOff, Elevator 10, InsOff
+
+#Independant Service
+AddAction L10IndeOn, Elevator 10, ChangeTexture, L10IntInd-On, L10Ind-Insp
+AddAction L10IndeOn, Floor 0, ChangeTexture, L10DInd-InspOff, L10DInd-InspOn
+AddAction L10IndeOn, Floors 0 to 27, ChangeTexture, L10IntInd-On, L10Ind-Insp
+AddAction L10IndeOn, Floor 35, ChangeTexture, L10DInd-InspOff, L10DInd-InspOn
+AddAction L10IndeOn, Elevator 10, IndOn
+AddAction L10IndeOff, Elevator 10, ChangeTexture, L10Ind-Insp, L10IntInd-On
+AddAction L10IndeOff, Floor 0, ChangeTexture, L10DInd-InspOn, L10DInd-InspOff
+AddAction L10IndeOff, Floors 0 to 27, ChangeTexture, L10Ind-Insp, L10IntInd-On
+AddAction L10IndeOff, Floor 35, ChangeTexture, L10DInd-InspOn, L10DInd-InspOff
+AddAction L10IndeOff, Elevator 10, IndOff
+
+#Fan switches
+AddAction L10FanOn, Elevator 10, FanOn
+AddAction L10FanOff, Elevator 10, FanOff
+
+#Intercom
+AddAction L10InteOn, Floor 0, ChangeTexture, L10DInd-AlarmOff, L10DInd-AlarmOn
+AddAction L10InteOn, Floor 35, ChangeTexture, L10DInd-AlarmOff, L10DInd-AlarmOn
+AddAction L10InteResp, Elevator 10, PlaySound: L10Intercom, false
+#AddAction L10InteResp, Elevator 10, ChangeTexture, M-IntercomIndL10Off, M-IntercomIndL10On
+AddAction L10InteOff, Floor 0, ChangeTexture, L10DInd-AlarmOn, L10DInd-AlarmOff
+AddAction L10InteOff, Floor 35, ChangeTexture, L10DInd-AlarmOn, L10DInd-AlarmOff
+#AddAction L10InteOff, Elevator 10, ChangeTexture, M-IntercomIndL10On, M-IntercomIndL10Off

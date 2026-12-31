@@ -1,0 +1,54 @@
+#Power Switch
+AddAction L14PowerOn, Elevator 14, ChangeTexture, L14ExtInd-Off, L14ExtInd-On
+AddAction L14PowerOn, Floor 0, ChangeTexture, L14MTLEDOff, L14MTLEDOn
+AddAction L14PowerOn, Floors 0 to 33, ChangeTexture, L14ExtInd-Off, L14ExtInd-On
+AddAction L14PowerOn, Floor 32, ChangeTexture, L14MTLEDOff, L14MTLEDOn
+AddAction L14PowerOn, Floor 35, ChangeTexture, L14MTLEDOff, L14MTLEDOn
+AddAction L14PowerOn, Elevator 14, Run
+AddAction L14PowerOff, Elevator 14, ChangeTexture, L14ExtInd-On, L14ExtInd-Off
+AddAction L14PowerOff, Floor 0, ChangeTexture, L14MTLEDOn, L14MTLEDOff
+AddAction L14PowerOff, Floors 0 to 33, ChangeTexture, L14ExtInd-On, L14ExtInd-Off
+AddAction L14PowerOff, Floor 32, ChangeTexture, L14MTLEDOn, L14MTLEDOff
+AddAction L14PowerOff, Floor 35, ChangeTexture, L14MTLEDOn, L14MTLEDOff
+AddAction L14PowerOff, Elevator 14, Stop
+
+#Inspection Service
+AddAction L14InspOn, Elevator 14, ChangeTexture, L14IntInd-On, L14Ind-Insp
+AddAction L14InspOn, Floor 0, ChangeTexture, L14DInd-InspOff, L14DInd-InspOn
+AddAction L14InspOn, Floors 0 to 33, ChangeTexture, L14IntInd-On, L14Ind-Insp
+AddAction L14InspOn, Floor 32, ChangeTexture, L14DInd-InspOff, L14DInd-InspOn
+AddAction L14InspOn, Floor 35, ChangeTexture, L14DInd-InspOff, L14DInd-InspOn
+AddAction L14InspOn, Elevator 14, InsOn
+AddAction L14InspOff, Elevator 14, ChangeTexture, L14Ind-Insp, L14IntInd-On
+AddAction L14InspOff, Floor 0, ChangeTexture, L14DInd-InspOn, L14DInd-InspOff
+AddAction L14InspOff, Floors 0 to 33, ChangeTexture, L14Ind-Insp, L14IntInd-On
+AddAction L14InspOff, Floor 32, ChangeTexture, L14DInd-InspOn, L14DInd-InspOff
+AddAction L14InspOff, Floor 35, ChangeTexture, L14DInd-InspOn, L14DInd-InspOff
+AddAction L14InspOff, Elevator 14, InsOff
+
+#Independant Service
+AddAction L14IndeOn, Elevator 14, ChangeTexture, L14IntInd-On, L14Ind-Insp
+AddAction L14IndeOn, Floor 0, ChangeTexture, L14DInd-InspOff, L14DInd-InspOn
+AddAction L14IndeOn, Floors 0 to 33, ChangeTexture, L14IntInd-On, L14Ind-Insp
+AddAction L14IndeOn, Floor 32, ChangeTexture, L14DInd-InspOff, L14DInd-InspOn
+AddAction L14IndeOn, Floor 35, ChangeTexture, L14DInd-InspOff, L14DInd-InspOn
+AddAction L14IndeOn, Elevator 14, IndOn
+AddAction L14IndeOff, Elevator 14, ChangeTexture, L14Ind-Insp, L14IntInd-On
+AddAction L14IndeOff, Floor 0, ChangeTexture, L14DInd-InspOn, L14DInd-InspOff
+AddAction L14IndeOff, Floors 0 to 33, ChangeTexture, L14Ind-Insp, L14IntInd-On
+AddAction L14IndeOff, Floor 32, ChangeTexture, L14DInd-InspOn, L14DInd-InspOff
+AddAction L14IndeOff, Floor 35, ChangeTexture, L14DInd-InspOn, L14DInd-InspOff
+AddAction L14IndeOff, Elevator 14, IndOff
+
+#Fan switches
+AddAction L14FanOn, Elevator 14, FanOn
+AddAction L14FanOff, Elevator 14, FanOff
+
+#Intercom
+AddAction L14InteOn, Floor 0, ChangeTexture, L14DInd-AlarmOff, L14DInd-AlarmOn
+AddAction L14InteOn, Floor 35, ChangeTexture, L14DInd-AlarmOff, L14DInd-AlarmOn
+AddAction L14InteResp, Elevator 14, PlaySound: L14Intercom, false
+#AddAction L14InteResp, Elevator 14, ChangeTexture, M-IntercomIndL14Off, M-IntercomIndL14On
+AddAction L14InteOff, Floor 0, ChangeTexture, L14DInd-AlarmOn, L14DInd-AlarmOff
+AddAction L14InteOff, Floor 35, ChangeTexture, L14DInd-AlarmOn, L14DInd-AlarmOff
+#AddAction L14InteOff, Elevator 14, ChangeTexture, M-IntercomIndL14On, M-IntercomIndL14Off

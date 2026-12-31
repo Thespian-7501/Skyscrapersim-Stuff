@@ -1,0 +1,48 @@
+#Power Switch
+AddAction L7PowerOn, Elevator 7, ChangeTexture, L7ExtInd-Off, L7ExtInd-On
+AddAction L7PowerOn, Floor 0, ChangeTexture, L7MTLEDOff, L7MTLEDOn
+AddAction L7PowerOn, Floors 0 to 22, ChangeTexture, L7ExtInd-Off, L7ExtInd-On
+AddAction L7PowerOn, Floor 35, ChangeTexture, L7MTLEDOff, L7MTLEDOn
+AddAction L7PowerOn, Elevator 7, Run
+AddAction L7PowerOff, Elevator 7, ChangeTexture, L7ExtInd-On, L7ExtInd-Off
+AddAction L7PowerOff, Floor 0, ChangeTexture, L7MTLEDOn, L7MTLEDOff
+AddAction L7PowerOff, Floors 0 to 22, ChangeTexture, L7ExtInd-On, L7ExtInd-Off
+AddAction L7PowerOff, Floor 35, ChangeTexture, L7MTLEDOn, L7MTLEDOff
+AddAction L7PowerOff, Elevator 7, Stop
+
+#Inspection Service
+AddAction L7InspOn, Elevator 7, ChangeTexture, L7IntInd-On, L7Ind-Insp
+AddAction L7InspOn, Floor 0, ChangeTexture, L7DInd-InspOff, L7DInd-InspOn
+AddAction L7InspOn, Floors 0 to 22, ChangeTexture, L7IntInd-On, L7Ind-Insp
+AddAction L7InspOn, Floor 35, ChangeTexture, L7DInd-InspOff, L7DInd-InspOn
+AddAction L7InspOn, Elevator 7, InsOn
+AddAction L7InspOff, Elevator 7, ChangeTexture, L7Ind-Insp, L7IntInd-On
+AddAction L7InspOff, Floor 0, ChangeTexture, L7DInd-InspOn, L7DInd-InspOff
+AddAction L7InspOff, Floors 0 to 22, ChangeTexture, L7Ind-Insp, L7IntInd-On
+AddAction L7InspOff, Floor 35, ChangeTexture, L7DInd-InspOn, L7DInd-InspOff
+AddAction L7InspOff, Elevator 7, InsOff
+
+#Independant Service
+AddAction L7IndeOn, Elevator 7, ChangeTexture, L7IntInd-On, L7Ind-Insp
+AddAction L7IndeOn, Floor 0, ChangeTexture, L7DInd-InspOff, L7DInd-InspOn
+AddAction L7IndeOn, Floors 0 to 22, ChangeTexture, L7IntInd-On, L7Ind-Insp
+AddAction L7IndeOn, Floor 35, ChangeTexture, L7DInd-InspOff, L7DInd-InspOn
+AddAction L7IndeOn, Elevator 7, IndOn
+AddAction L7IndeOff, Elevator 7, ChangeTexture, L7Ind-Insp, L7IntInd-On
+AddAction L7IndeOff, Floor 0, ChangeTexture, L7DInd-InspOn, L7DInd-InspOff
+AddAction L7IndeOff, Floors 0 to 22, ChangeTexture, L7Ind-Insp, L7IntInd-On
+AddAction L7IndeOff, Floor 35, ChangeTexture, L7DInd-InspOn, L7DInd-InspOff
+AddAction L7IndeOff, Elevator 7, IndOff
+
+#Fan switches
+AddAction L7FanOn, Elevator 7, FanOn
+AddAction L7FanOff, Elevator 7, FanOff
+
+#Intercom
+AddAction L7InteOn, Floor 0, ChangeTexture, L7DInd-AlarmOff, L7DInd-AlarmOn
+AddAction L7InteOn, Floor 35, ChangeTexture, L7DInd-AlarmOff, L7DInd-AlarmOn
+AddAction L7InteResp, Elevator 7, PlaySound: L7Intercom, false
+#AddAction L7InteResp, Elevator 7, ChangeTexture, M-IntercomIndL7Off, M-IntercomIndL7On
+AddAction L7InteOff, Floor 0, ChangeTexture, L7DInd-AlarmOn, L7DInd-AlarmOff
+AddAction L7InteOff, Floor 35, ChangeTexture, L7DInd-AlarmOn, L7DInd-AlarmOff
+#AddAction L7InteOff, Elevator 7, ChangeTexture, M-IntercomIndL7On, M-IntercomIndL7Off

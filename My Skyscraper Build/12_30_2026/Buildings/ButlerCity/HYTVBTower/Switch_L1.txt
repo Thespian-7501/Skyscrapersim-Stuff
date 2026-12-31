@@ -1,0 +1,48 @@
+#Power Switch
+AddAction L1PowerOn, Elevator 1, ChangeTexture, L1ExtInd-Off, L1ExtInd-On
+AddAction L1PowerOn, Floor 0, ChangeTexture, L1MTLEDOff, L1MTLEDOn
+AddAction L1PowerOn, Floors 0 to 17, ChangeTexture, L1ExtInd-Off, L1ExtInd-On
+AddAction L1PowerOn, Floor 35, ChangeTexture, L1MTLEDOff, L1MTLEDOn
+AddAction L1PowerOn, Elevator 1, Run
+AddAction L1PowerOff, Elevator 1, ChangeTexture, L1ExtInd-On, L1ExtInd-Off
+AddAction L1PowerOff, Floor 0, ChangeTexture, L1MTLEDOn, L1MTLEDOff
+AddAction L1PowerOff, Floors 0 to 17, ChangeTexture, L1ExtInd-On, L1ExtInd-Off
+AddAction L1PowerOff, Floor 35, ChangeTexture, L1MTLEDOn, L1MTLEDOff
+AddAction L1PowerOff, Elevator 1, Stop
+
+#Inspection Service
+AddAction L1InspOn, Elevator 1, ChangeTexture, L1IntInd-On, L1Ind-Insp
+AddAction L1InspOn, Floor 0, ChangeTexture, L1DInd-InspOff, L1DInd-InspOn
+AddAction L1InspOn, Floors 0 to 17, ChangeTexture, L1IntInd-On, L1Ind-Insp
+AddAction L1InspOn, Floor 35, ChangeTexture, L1DInd-InspOff, L1DInd-InspOn
+AddAction L1InspOn, Elevator 1, InsOn
+AddAction L1InspOff, Elevator 1, ChangeTexture, L1Ind-Insp, L1IntInd-On
+AddAction L1InspOff, Floor 0, ChangeTexture, L1DInd-InspOn, L1DInd-InspOff
+AddAction L1InspOff, Floors 0 to 17, ChangeTexture, L1Ind-Insp, L1IntInd-On
+AddAction L1InspOff, Floor 35, ChangeTexture, L1DInd-InspOn, L1DInd-InspOff
+AddAction L1InspOff, Elevator 1, InsOff
+
+#Independant Service
+AddAction L1IndeOn, Elevator 1, ChangeTexture, L1IntInd-On, L1Ind-Insp
+AddAction L1IndeOn, Floor 0, ChangeTexture, L1DInd-InspOff, L1DInd-InspOn
+AddAction L1IndeOn, Floors 0 to 17, ChangeTexture, L1IntInd-On, L1Ind-Insp
+AddAction L1IndeOn, Floor 35, ChangeTexture, L1DInd-InspOff, L1DInd-InspOn
+AddAction L1IndeOn, Elevator 1, IndOn
+AddAction L1IndeOff, Elevator 1, ChangeTexture, L1Ind-Insp, L1IntInd-On
+AddAction L1IndeOff, Floor 0, ChangeTexture, L1DInd-InspOn, L1DInd-InspOff
+AddAction L1IndeOff, Floors 0 to 17, ChangeTexture, L1Ind-Insp, L1IntInd-On
+AddAction L1IndeOff, Floor 35, ChangeTexture, L1DInd-InspOn, L1DInd-InspOff
+AddAction L1IndeOff, Elevator 1, IndOff
+
+#Fan switches
+AddAction L1FanOn, Elevator 1, FanOn
+AddAction L1FanOff, Elevator 1, FanOff
+
+#Intercom
+AddAction L1InteOn, Floor 0, ChangeTexture, L1DInd-AlarmOff, L1DInd-AlarmOn
+AddAction L1InteOn, Floor 35, ChangeTexture, L1DInd-AlarmOff, L1DInd-AlarmOn
+AddAction L1InteResp, Elevator 1, PlaySound: L1Intercom, false
+#AddAction L1InteResp, Elevator 1, ChangeTexture, M-IntercomIndL1Off, M-IntercomIndL1On
+AddAction L1InteOff, Floor 0, ChangeTexture, L1DInd-AlarmOn, L1DInd-AlarmOff
+AddAction L1InteOff, Floor 35, ChangeTexture, L1DInd-AlarmOn, L1DInd-AlarmOff
+#AddAction L1InteOff, Elevator 1, ChangeTexture, M-IntercomIndL1On, M-IntercomIndL1Off

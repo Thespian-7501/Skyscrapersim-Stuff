@@ -1,0 +1,48 @@
+#Power Switch
+AddAction L9PowerOn, Elevator 9, ChangeTexture, L9ExtInd-Off, L9ExtInd-On
+AddAction L9PowerOn, Floor 0, ChangeTexture, L9MTLEDOff, L9MTLEDOn
+AddAction L9PowerOn, Floors 0 to 27, ChangeTexture, L9ExtInd-Off, L9ExtInd-On
+AddAction L9PowerOn, Floor 35, ChangeTexture, L9MTLEDOff, L9MTLEDOn
+AddAction L9PowerOn, Elevator 9, Run
+AddAction L9PowerOff, Elevator 9, ChangeTexture, L9ExtInd-On, L9ExtInd-Off
+AddAction L9PowerOff, Floor 0, ChangeTexture, L9MTLEDOn, L9MTLEDOff
+AddAction L9PowerOff, Floors 0 to 27, ChangeTexture, L9ExtInd-On, L9ExtInd-Off
+AddAction L9PowerOff, Floor 35, ChangeTexture, L9MTLEDOn, L9MTLEDOff
+AddAction L9PowerOff, Elevator 9, Stop
+
+#Inspection Service
+AddAction L9InspOn, Elevator 9, ChangeTexture, L9IntInd-On, L9Ind-Insp
+AddAction L9InspOn, Floor 0, ChangeTexture, L9DInd-InspOff, L9DInd-InspOn
+AddAction L9InspOn, Floors 0 to 27, ChangeTexture, L9IntInd-On, L9Ind-Insp
+AddAction L9InspOn, Floor 35, ChangeTexture, L9DInd-InspOff, L9DInd-InspOn
+AddAction L9InspOn, Elevator 9, InsOn
+AddAction L9InspOff, Elevator 9, ChangeTexture, L9Ind-Insp, L9IntInd-On
+AddAction L9InspOff, Floor 0, ChangeTexture, L9DInd-InspOn, L9DInd-InspOff
+AddAction L9InspOff, Floors 0 to 27, ChangeTexture, L9Ind-Insp, L9IntInd-On
+AddAction L9InspOff, Floor 35, ChangeTexture, L9DInd-InspOn, L9DInd-InspOff
+AddAction L9InspOff, Elevator 9, InsOff
+
+#Independant Service
+AddAction L9IndeOn, Elevator 9, ChangeTexture, L9IntInd-On, L9Ind-Insp
+AddAction L9IndeOn, Floor 0, ChangeTexture, L9DInd-InspOff, L9DInd-InspOn
+AddAction L9IndeOn, Floors 0 to 27, ChangeTexture, L9IntInd-On, L9Ind-Insp
+AddAction L9IndeOn, Floor 35, ChangeTexture, L9DInd-InspOff, L9DInd-InspOn
+AddAction L9IndeOn, Elevator 9, IndOn
+AddAction L9IndeOff, Elevator 9, ChangeTexture, L9Ind-Insp, L9IntInd-On
+AddAction L9IndeOff, Floor 0, ChangeTexture, L9DInd-InspOn, L9DInd-InspOff
+AddAction L9IndeOff, Floors 0 to 27, ChangeTexture, L9Ind-Insp, L9IntInd-On
+AddAction L9IndeOff, Floor 35, ChangeTexture, L9DInd-InspOn, L9DInd-InspOff
+AddAction L9IndeOff, Elevator 9, IndOff
+
+#Fan switches
+AddAction L9FanOn, Elevator 9, FanOn
+AddAction L9FanOff, Elevator 9, FanOff
+
+#Intercom
+AddAction L9InteOn, Floor 0, ChangeTexture, L9DInd-AlarmOff, L9DInd-AlarmOn
+AddAction L9InteOn, Floor 35, ChangeTexture, L9DInd-AlarmOff, L9DInd-AlarmOn
+AddAction L9InteResp, Elevator 9, PlaySound: L9Intercom, false
+#AddAction L9InteResp, Elevator 9, ChangeTexture, M-IntercomIndL9Off, M-IntercomIndL9On
+AddAction L9InteOff, Floor 0, ChangeTexture, L9DInd-AlarmOn, L9DInd-AlarmOff
+AddAction L9InteOff, Floor 35, ChangeTexture, L9DInd-AlarmOn, L9DInd-AlarmOff
+#AddAction L9InteOff, Elevator 9, ChangeTexture, M-IntercomIndL9On, M-IntercomIndL9Off

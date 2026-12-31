@@ -1,0 +1,54 @@
+#Power Switch
+AddAction L13PowerOn, Elevator 13, ChangeTexture, L13ExtInd-Off, L13ExtInd-On
+AddAction L13PowerOn, Floor 0, ChangeTexture, L13MTLEDOff, L13MTLEDOn
+AddAction L13PowerOn, Floors 0 to 33, ChangeTexture, L13ExtInd-Off, L13ExtInd-On
+AddAction L13PowerOn, Floor 32, ChangeTexture, L13MTLEDOff, L13MTLEDOn
+AddAction L13PowerOn, Floor 35, ChangeTexture, L13MTLEDOff, L13MTLEDOn
+AddAction L13PowerOn, Elevator 13, Run
+AddAction L13PowerOff, Elevator 13, ChangeTexture, L13ExtInd-On, L13ExtInd-Off
+AddAction L13PowerOff, Floor 0, ChangeTexture, L13MTLEDOn, L13MTLEDOff
+AddAction L13PowerOff, Floors 0 to 33, ChangeTexture, L13ExtInd-On, L13ExtInd-Off
+AddAction L13PowerOff, Floor 32, ChangeTexture, L13MTLEDOn, L13MTLEDOff
+AddAction L13PowerOff, Floor 35, ChangeTexture, L13MTLEDOn, L13MTLEDOff
+AddAction L13PowerOff, Elevator 13, Stop
+
+#Inspection Service
+AddAction L13InspOn, Elevator 13, ChangeTexture, L13IntInd-On, L13Ind-Insp
+AddAction L13InspOn, Floor 0, ChangeTexture, L13DInd-InspOff, L13DInd-InspOn
+AddAction L13InspOn, Floors 0 to 33, ChangeTexture, L13IntInd-On, L13Ind-Insp
+AddAction L13InspOn, Floor 32, ChangeTexture, L13DInd-InspOff, L13DInd-InspOn
+AddAction L13InspOn, Floor 35, ChangeTexture, L13DInd-InspOff, L13DInd-InspOn
+AddAction L13InspOn, Elevator 13, InsOn
+AddAction L13InspOff, Elevator 13, ChangeTexture, L13Ind-Insp, L13IntInd-On
+AddAction L13InspOff, Floor 0, ChangeTexture, L13DInd-InspOn, L13DInd-InspOff
+AddAction L13InspOff, Floors 0 to 33, ChangeTexture, L13Ind-Insp, L13IntInd-On
+AddAction L13InspOff, Floor 32, ChangeTexture, L13DInd-InspOn, L13DInd-InspOff
+AddAction L13InspOff, Floor 35, ChangeTexture, L13DInd-InspOn, L13DInd-InspOff
+AddAction L13InspOff, Elevator 13, InsOff
+
+#Independant Service
+AddAction L13IndeOn, Elevator 13, ChangeTexture, L13IntInd-On, L13Ind-Insp
+AddAction L13IndeOn, Floor 0, ChangeTexture, L13DInd-InspOff, L13DInd-InspOn
+AddAction L13IndeOn, Floors 0 to 33, ChangeTexture, L13IntInd-On, L13Ind-Insp
+AddAction L13IndeOn, Floor 32, ChangeTexture, L13DInd-InspOff, L13DInd-InspOn
+AddAction L13IndeOn, Floor 35, ChangeTexture, L13DInd-InspOff, L13DInd-InspOn
+AddAction L13IndeOn, Elevator 13, IndOn
+AddAction L13IndeOff, Elevator 13, ChangeTexture, L13Ind-Insp, L13IntInd-On
+AddAction L13IndeOff, Floor 0, ChangeTexture, L13DInd-InspOn, L13DInd-InspOff
+AddAction L13IndeOff, Floors 0 to 33, ChangeTexture, L13Ind-Insp, L13IntInd-On
+AddAction L13IndeOff, Floor 32, ChangeTexture, L13DInd-InspOn, L13DInd-InspOff
+AddAction L13IndeOff, Floor 35, ChangeTexture, L13DInd-InspOn, L13DInd-InspOff
+AddAction L13IndeOff, Elevator 13, IndOff
+
+#Fan switches
+AddAction L13FanOn, Elevator 13, FanOn
+AddAction L13FanOff, Elevator 13, FanOff
+
+#Intercom
+AddAction L13InteOn, Floor 0, ChangeTexture, L13DInd-AlarmOff, L13DInd-AlarmOn
+AddAction L13InteOn, Floor 35, ChangeTexture, L13DInd-AlarmOff, L13DInd-AlarmOn
+AddAction L13InteResp, Elevator 13, PlaySound: L13Intercom, false
+#AddAction L13InteResp, Elevator 13, ChangeTexture, M-IntercomIndL13Off, M-IntercomIndL13On
+AddAction L13InteOff, Floor 0, ChangeTexture, L13DInd-AlarmOn, L13DInd-AlarmOff
+AddAction L13InteOff, Floor 35, ChangeTexture, L13DInd-AlarmOn, L13DInd-AlarmOff
+#AddAction L13InteOff, Elevator 13, ChangeTexture, M-IntercomIndL13On, M-IntercomIndL13Off

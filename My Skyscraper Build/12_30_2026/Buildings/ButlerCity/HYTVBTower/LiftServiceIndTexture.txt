@@ -1,0 +1,63 @@
+#Main Floor Indicator
+Load data/M-Series/LiftsWall/B_ButtonPanel.gif, Ind-On, 1, 1, false
+AddTextRange 1, 16, Ind-On, L%number%IntInd-On, nimbus_sans.ttf, 47, , -1, -1, -1, -1, center, center, 0, 0, 0
+AddTextRange 1, 16, Ind-On, L%number%ExtInd-On, nimbus_sans.ttf, 47, , -1, -1, -1, -1, center, center, 0, 0, 0
+Load data/black.jpg, Ind-Off, 1, 1, false
+AddTextRange 1, 16, Ind-Off, L%number%ExtInd-Off, nimbus_sans.ttf, 47, , -1, -1, -1, -1, center, center, 0, 0, 0
+LoadRange 1, 16, data/ButlerCity/HYTVBtower/HideLeg/Ind-OutOfService.jpg, L%number%Ind-Insp, 1, 1, false
+#AddTextRange 1, 16, Ind-Insp, L%number%Ind-Insp, nimbus_sans.ttf, 47, , -1, -1, -1, -1, center, center, 0, 0, 0
+ScrollAnim L1Ind-Insp, -0.3, 0
+ScrollAnim L2Ind-Insp, -0.3, 0
+ScrollAnim L3Ind-Insp, -0.3, 0
+ScrollAnim L4Ind-Insp, -0.3, 0
+ScrollAnim L5Ind-Insp, -0.3, 0
+ScrollAnim L6Ind-Insp, -0.3, 0
+ScrollAnim L7Ind-Insp, -0.3, 0
+ScrollAnim L8Ind-Insp, -0.3, 0
+ScrollAnim L9Ind-Insp, -0.3, 0
+ScrollAnim L10Ind-Insp, -0.3, 0
+ScrollAnim L11Ind-Insp, -0.3, 0
+ScrollAnim L12Ind-Insp, -0.3, 0
+ScrollAnim L13Ind-Insp, -0.3, 0
+ScrollAnim L14Ind-Insp, -0.3, 0
+ScrollAnim L15Ind-Insp, -0.3, 0
+ScrollAnim L16Ind-Insp, -0.3, 0
+
+#Hidden Legend
+LoadRange 1, 23, data/black.jpg, L%number%DInd-InspOff, 1, 1, false
+LoadRange 1, 23, data/ButlerCity/HYTVBtower/HideLeg/OutOfService.jpg, L%number%DInd-InspOn, 1, 1, false
+LoadRange 1, 23, data/black.jpg, L%number%DInd-AlarmOff, 1, 1, false
+LoadAnimated data/ButlerCity/HYTVBtower/HideLeg/LiftAlarm.jpg, data/black.jpg, data/ButlerCity/HYTVBtower/HideLeg/LiftAlarm.jpg, data/black.jpg, DInd-AlarmOn, 1, 1, 1, false
+AddTextRange 1, 23, DInd-AlarmOn, L%number%DInd-AlarmOn, nimbus_sans.ttf, 47, , -1, -1, -1, -1, center, center, 0, 0, 0
+Load data/black.jpg, L18DInd-FireOff, 1, 1, false
+Load data/ButlerCity/HYTVBtower/HideLeg/OnFireControl.jpg, L18DInd-FireOn, 1, 1, false
+
+#Floor Indcators
+LoadRange 1, 23, data/MT/MTIndicator.jpg, L%number%MTLEDOff, 1, 1, false
+LoadRange 1, 23, data/MT/blank.gif, L%number%MTLEDOn, 1, 1, false
+LoadRange 17, 19, data/M-Series/Fixture/MSeries_BlankIndicator.gif, L%number%M-indOff, 1, 1, false
+LoadRange 17, 19, data/MT/blank.gif, L%number%M-indOn, 1, 1, false
+LoadRange 20, 23, data/D-Series/DSeries_D2IntInd.gif, L%number%D-indOff, 1, 1, false
+LoadRange 20, 23, data/MT/blank.gif, L%number%D-indOn, 1, 1, false
+
+#Intercom
+Load data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL4Off, 1, 1, False
+LoadAnimated data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL4On, 1, 1, 1, false
+Load data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL8Off, 1, 1, False
+LoadAnimated data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL8On, 1, 1, 1, false
+Load data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL12Off, 1, 1, False
+LoadAnimated data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL12On, 1, 1, 1, false
+Load data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL16Off, 1, 1, False
+LoadAnimated data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL16On, 1, 1, 1, false
+Load data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL18Off, 1, 1, False
+LoadAnimated data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL18On, 1, 1, 1, false
+Load data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL19Off, 1, 1, False
+LoadAnimated data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2Lit.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, data/M-Series/Fixture/MSeries_IntercomWithIndicator2.gif, M-IntercomIndL19On, 1, 1, 1, false
+Load data/D-Series/DSeries_Intercom.gif, M-IntercomIndL20Off, 1, 1, False
+LoadAnimated data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_Intercom.gif, M-IntercomIndL20On, 1, 1, 1, false
+Load data/D-Series/DSeries_Intercom.gif, M-IntercomIndL21Off, 1, 1, False
+LoadAnimated data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_Intercom.gif, M-IntercomIndL21On, 1, 1, 1, false
+Load data/D-Series/DSeries_Intercom.gif, M-IntercomIndL22Off, 1, 1, False
+LoadAnimated data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_Intercom.gif, M-IntercomIndL22On, 1, 1, 1, false
+Load data/D-Series/DSeries_Intercom.gif, DIntercomL23Off, 1, 1
+LoadAnimated data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_IntercomLit.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_Intercom.gif, data/D-Series/DSeries_Intercom.gif, M-IntercomIndL22On, 1, 1, 1, false

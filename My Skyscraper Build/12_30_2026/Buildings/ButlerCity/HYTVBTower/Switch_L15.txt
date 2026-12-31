@@ -1,0 +1,54 @@
+#Power Switch
+AddAction L15PowerOn, Elevator 15, ChangeTexture, L15ExtInd-Off, L15ExtInd-On
+AddAction L15PowerOn, Floor 0, ChangeTexture, L15MTLEDOff, L15MTLEDOn
+AddAction L15PowerOn, Floors 0 to 33, ChangeTexture, L15ExtInd-Off, L15ExtInd-On
+AddAction L15PowerOn, Floor 32, ChangeTexture, L15MTLEDOff, L15MTLEDOn
+AddAction L15PowerOn, Floor 35, ChangeTexture, L15MTLEDOff, L15MTLEDOn
+AddAction L15PowerOn, Elevator 15, Run
+AddAction L15PowerOff, Elevator 15, ChangeTexture, L15ExtInd-On, L15ExtInd-Off
+AddAction L15PowerOff, Floor 0, ChangeTexture, L15MTLEDOn, L15MTLEDOff
+AddAction L15PowerOff, Floors 0 to 33, ChangeTexture, L15ExtInd-On, L15ExtInd-Off
+AddAction L15PowerOff, Floor 32, ChangeTexture, L15MTLEDOn, L15MTLEDOff
+AddAction L15PowerOff, Floor 35, ChangeTexture, L15MTLEDOn, L15MTLEDOff
+AddAction L15PowerOff, Elevator 15, Stop
+
+#Inspection Service
+AddAction L15InspOn, Elevator 15, ChangeTexture, L15IntInd-On, L15Ind-Insp
+AddAction L15InspOn, Floor 0, ChangeTexture, L15DInd-InspOff, L15DInd-InspOn
+AddAction L15InspOn, Floors 0 to 33, ChangeTexture, L15IntInd-On, L15Ind-Insp
+AddAction L15InspOn, Floor 32, ChangeTexture, L15DInd-InspOff, L15DInd-InspOn
+AddAction L15InspOn, Floor 35, ChangeTexture, L15DInd-InspOff, L15DInd-InspOn
+AddAction L15InspOn, Elevator 15, InsOn
+AddAction L15InspOff, Elevator 15, ChangeTexture, L15Ind-Insp, L15IntInd-On
+AddAction L15InspOff, Floor 0, ChangeTexture, L15DInd-InspOn, L15DInd-InspOff
+AddAction L15InspOff, Floors 0 to 33, ChangeTexture, L15Ind-Insp, L15IntInd-On
+AddAction L15InspOff, Floor 32, ChangeTexture, L15DInd-InspOn, L15DInd-InspOff
+AddAction L15InspOff, Floor 35, ChangeTexture, L15DInd-InspOn, L15DInd-InspOff
+AddAction L15InspOff, Elevator 15, InsOff
+
+#Independant Service
+AddAction L15IndeOn, Elevator 15, ChangeTexture, L15IntInd-On, L15Ind-Insp
+AddAction L15IndeOn, Floor 0, ChangeTexture, L15DInd-InspOff, L15DInd-InspOn
+AddAction L15IndeOn, Floors 0 to 33, ChangeTexture, L15IntInd-On, L15Ind-Insp
+AddAction L15IndeOn, Floor 32, ChangeTexture, L15DInd-InspOff, L15DInd-InspOn
+AddAction L15IndeOn, Floor 35, ChangeTexture, L15DInd-InspOff, L15DInd-InspOn
+AddAction L15IndeOn, Elevator 15, IndOn
+AddAction L15IndeOff, Elevator 15, ChangeTexture, L15Ind-Insp, L15IntInd-On
+AddAction L15IndeOff, Floor 0, ChangeTexture, L15DInd-InspOn, L15DInd-InspOff
+AddAction L15IndeOff, Floors 0 to 33, ChangeTexture, L15Ind-Insp, L15IntInd-On
+AddAction L15IndeOff, Floor 32, ChangeTexture, L15DInd-InspOn, L15DInd-InspOff
+AddAction L15IndeOff, Floor 35, ChangeTexture, L15DInd-InspOn, L15DInd-InspOff
+AddAction L15IndeOff, Elevator 15, IndOff
+
+#Fan switches
+AddAction L15FanOn, Elevator 15, FanOn
+AddAction L15FanOff, Elevator 15, FanOff
+
+#Intercom
+AddAction L15InteOn, Floor 0, ChangeTexture, L15DInd-AlarmOff, L15DInd-AlarmOn
+AddAction L15InteOn, Floor 35, ChangeTexture, L15DInd-AlarmOff, L15DInd-AlarmOn
+AddAction L15InteResp, Elevator 15, PlaySound: L15Intercom, false
+#AddAction L15InteResp, Elevator 15, ChangeTexture, M-IntercomIndL15Off, M-IntercomIndL15On
+AddAction L15InteOff, Floor 0, ChangeTexture, L15DInd-AlarmOn, L15DInd-AlarmOff
+AddAction L15InteOff, Floor 35, ChangeTexture, L15DInd-AlarmOn, L15DInd-AlarmOff
+#AddAction L15InteOff, Elevator 15, ChangeTexture, M-IntercomIndL15On, M-IntercomIndL15Off

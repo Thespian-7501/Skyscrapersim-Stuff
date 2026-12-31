@@ -1,0 +1,38 @@
+#Power Switch
+AddAction L22PowerOn, Elevator 22, ChangeTexture, L22D-indOff, L22D-indOn
+AddAction L22PowerOn, Floors 0 to 10, ChangeTexture, L22MTLEDOff, L22MTLEDOn
+AddAction L22PowerOn, Elevator 22, Run
+AddAction L22PowerOff, Elevator 22, ChangeTexture, L22D-indOn, L22D-indOff
+AddAction L22PowerOff, Floors 0 to 10, ChangeTexture, L22MTLEDOn, L22MTLEDOff
+AddAction L22PowerOff, Elevator 22, Stop
+
+#Inspection Service
+AddSound L22Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 73.5, (floor(0).Altitude) + 10, 4.5, false
+AddSound L22Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 73.5, (floor(4).Altitude) + 10, 4.5, false
+AddSound L22Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 73.5, (floor(8).Altitude) + 10, 4.5, false
+
+AddAction L22InspOn, Floors 0 to 10, ChangeTexture, L22DInd-InspOff, L22DInd-InspOn
+AddAction L22InspOn, Elevator 22, InsOn
+AddAction L22InspOn, Global, PlaySound, L22Insp, false
+AddAction L22InspOff, Floors 0 to 10, ChangeTexture, L22DInd-InspOn, L22DInd-InspOff
+AddAction L22InspOff, Elevator 22, InsOff
+AddAction L22InspOff, Global, StopSound, L22Insp
+
+#Independant Service
+AddAction L22IndeOn, Floors 0 to 10, ChangeTexture, L22DInd-InspOff, L22DInd-InspOn
+AddAction L22IndeOn, Elevator 22, IndOn
+AddAction L22IndeOff, Floors 0 to 10, ChangeTexture, L22DInd-InspOn, L22DInd-InspOff
+AddAction L22IndeOff, Elevator 22, IndOff
+
+#Fan switches
+AddAction L22FanOn, Elevator 22, FanOn
+AddAction L22FanOff, Elevator 22, FanOff
+
+#Intercom
+AddAction L22InteOn, Floor 0, ChangeTexture, L22DInd-AlarmOff, L22DInd-AlarmOn
+AddAction L22InteOn, Floor 10, ChangeTexture, L22DInd-AlarmOff, L22DInd-AlarmOn
+AddAction L22InteResp, Elevator 22, PlaySound: L22Intercom, false
+#AddAction L22InteResp, Elevator 22, ChangeTexture, M-IntercomIndL22Off, M-IntercomIndL22On
+AddAction L22InteOff, Floor 0, ChangeTexture, L22DInd-AlarmOn, L22DInd-AlarmOff
+AddAction L22InteOff, Floor 10, ChangeTexture, L22DInd-AlarmOn, L22DInd-AlarmOff
+#AddAction L22InteOff, Elevator 22, ChangeTexture, M-IntercomIndL22On, M-IntercomIndL22Off

@@ -1,0 +1,701 @@
+#this file is part of "Cliveden - Dundalk International Airport" DO NOT DELETE OTHERWISE THE MAIN BLD WILL NOT WORK
+	<Floor 0>
+	#outerwalls
+		DrawWalls = true, true, true, true, true, true
+		AddFloor mainfloor, mainfloor, 0.1, -630, 193, 630, 228, -0.1, -0.1, 0, 0, false
+		SetAutoSize = true, true
+		AddWall mainwall, mainwallouter, 0.1, -630, 193, 630, 193, 4.24, 4.24, 8.002, 8.002, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -12, 193, 12, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 88, 193, 112, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 188, 193, 212, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 288, 193, 312, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 388, 193, 412, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 488, 193, 512, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 588, 193, 612, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 628, 193, 630, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -112, 193, -88, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -212, 193, -188, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -312, 193, -288, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -412, 193, -388, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -512, 193, -488, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -612, 193, -588, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -630, 193, -628, 193, 8, 8, 0, 0, 0, 0, false
+		
+		AddWall mainwall, mainwallouter, 0.1, 12, 193, 88, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 112, 193, 188, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 212, 193, 288, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 312, 193, 388, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 412, 193, 488, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 512, 193, 588, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 612, 193, 628, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -88, 193, -12, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -188, 193, -112, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -288, 193, -212, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -388, 193, -312, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -488, 193, -412, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -588, 193, -512, 193, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -628, 193, -612, 193, 2, 2, 0, 0, 0, 0, false
+		
+		#windows
+		SetAutoSize = false, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -628, 193.05, 628, 193.05, 8, 8, 12.24, 12.24, 130, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 12, 193.05, 88, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 112, 193.05, 188, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 212, 193.05, 288, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 312, 193.05, 388, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 412, 193.05, 488, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 512, 193.05, 588, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 612, 193.05, 628, 193.05, 6, 6, 2, 2, 2, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -88, 193.05, -12, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -188, 193.05, -112, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -288, 193.05, -212, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -388, 193.05, -312, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -488, 193.05, -412, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -588, 193.05, -512, 193.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -628, 193.05, -612, 193.05, 6, 6, 2, 2, 2, 0, false
+		
+		#innerwalls
+		DrawWalls = true, true, true, true, true, true 
+		SetAutoSize = true, true
+		AddWall mainwall, mainwall, 0.1, -630, 193.1, 630, 193.1, 4.24, 4.24, 8.002, 8.002, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -12, 193.1, 12, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 88, 193.1, 112, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 188, 193.1, 212, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 288, 193.1, 312, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 388, 193.1, 412, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 488, 193.1, 512, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 588, 193.1, 612, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 628, 193.1, 630, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -112, 193.1, -88, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -212, 193.1, -188, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -312, 193.1, -288, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -412, 193.1, -388, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -512, 193.1, -488, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -612, 193.1, -588, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -630, 193.1, -628, 193.1, 8, 8, 0, 0, 0, 0, false
+		
+		AddWall mainwall, mainwall, 0.1, 12, 193.1, 88, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 112, 193.1, 188, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 212, 193.1, 288, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 312, 193.1, 388, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 412, 193.1, 488, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 512, 193.1, 588, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 612, 193.1, 628, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -88, 193.1, -12, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -188, 193.1, -112, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -288, 193.1, -212, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -388, 193.1, -312, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -488, 193.1, -412, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -588, 193.1, -512, 193.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -628, 193.1, -612, 193.1, 2, 2, 0, 0, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -10, 208.05, 10, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -10, 193.05, -10, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 10, 193.05, 10, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -10, 193.1, 10, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -110, 208.05, -90, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -110, 193.05, -110, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -90, 193.05, -90, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -110, 193.1, -90, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 90, 208.05, 110, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 90, 193.05, 90, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 110, 193.05, 110, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 90, 193.1, 110, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -210, 208.05, -190, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -210, 193.05, -210, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -190, 193.05, -190, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -210, 193.1, -190, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 190, 208.05, 210, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 190, 193.05, 190, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 210, 193.05, 210, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 190, 193.1, 210, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -310, 208.05, -290, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -310, 193.05, -310, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -290, 193.05, -290, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -310, 193.1, -290, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 290, 208.05, 310, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 290, 193.05, 290, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 310, 193.05, 310, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 290, 193.1, 310, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -410, 208.05, -390, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -410, 193.05, -410, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -390, 193.05, -390, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -410, 193.1, -390, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 390, 208.05, 410, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 390, 193.05, 390, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 410, 193.05, 410, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 390, 193.1, 410, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -510, 208.05, -490, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -510, 193.05, -510, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -490, 193.05, -490, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -510, 193.1, -490, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 490, 208.05, 510, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 490, 193.05, 490, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 510, 193.05, 510, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 490, 193.1, 510, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -610, 208.05, -590, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -610, 193.05, -610, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -590, 193.05, -590, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -610, 193.1, -590, 208.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 590, 208.05, 610, 208.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 590, 193.05, 590, 208.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 610, 193.05, 610, 208.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 590, 193.1, 610, 208.1, 10, 10, 0, 0, false
+		
+		#entrance doors
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -5, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -3.25, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -6.75, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 5, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 3.25, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 6.75, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -5, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -3.25, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -6.75, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 5, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 3.25, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 6.75, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -105, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -103.25, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -106.75, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -95, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -96.75, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -93.25, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -105, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -103.25, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -106.75, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -95, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -96.75, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -93.25, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 95, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 96.75, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 93.25, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 105, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 103.25, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 106.75, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 95, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 96.75, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 93.25, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 105, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 103.25, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 106.75, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -205, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -203.25, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -206.75, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -195, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -196.75, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -193.25, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -205, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -203.25, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -206.75, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -195, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -196.75, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -193.25, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 195, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 196.75, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 193.25, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 205, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 203.25, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 206.75, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 195, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 196.75, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 193.25, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 205, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 203.25, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 206.75, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -305, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -303.25, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -306.75, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -295, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -296.75, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -293.25, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -305, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -303.25, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -306.75, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -295, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -296.75, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -293.25, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 295, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 296.75, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 293.25, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 305, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 303.25, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 306.75, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 295, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 296.75, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 293.25, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 305, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 303.25, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 306.75, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -405, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -403.25, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -406.75, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -395, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -396.75, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -393.25, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -405, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -403.25, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -406.75, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -395, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -396.75, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -393.25, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 395, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 396.75, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 393.25, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 405, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 403.25, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 406.75, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 395, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 396.75, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 393.25, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 405, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 403.25, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 406.75, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -505, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -503.25, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -506.75, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -495, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -496.75, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -493.25, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -505, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -503.25, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -506.75, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -495, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -496.75, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -493.25, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 495, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 496.75, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 493.25, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 505, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 503.25, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 506.75, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 495, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 496.75, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 493.25, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 505, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 503.25, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 506.75, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -605, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -603.25, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -606.75, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -595, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -596.75, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -593.25, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -605, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -603.25, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -606.75, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -595, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -596.75, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -593.25, 208.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 595, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 596.75, 193, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 593.25, 193, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 605, 193.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 603.25, 193.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 606.75, 193.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 595, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 596.75, 208, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 593.25, 208, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 605, 208.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 603.25, 208.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 606.75, 208.1, 3.5, 8, 0, 0, 0
+	<EndFloor>
+	<Floor 1>
+			DrawWalls = true, true, true, true, true, true
+		AddWall mainwall, mainwallouter, 0.1, -630, 193, 630, 193, 3.9, 3.9, 8, 8, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -630, 193, -628, 193, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 628, 193, 630, 193, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -630, 193.1, 630, 193.1, 3.9, 3.9, 8, 8, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -630, 193.1, -628, 193.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 628, 193.1, 630, 193.1, 10, 10, 0, 0, 0, 0, false
+	<EndFloor>
+	<Floor 2>
+	#outerwalls
+		DrawWalls = true, true, true, true, true, true
+		AddFloor mainfloor, mainfloor, 0.1, -630, 223, 630, 238, -0.1, -0.1, 0, 0, false
+		SetAutoSize = true, true
+		AddWall mainwall, mainwallouter, 0.1, -630, 223, 630, 223, 4.24, 4.24, 8.002, 8.002, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -12, 223, 12, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 88, 223, 112, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 188, 223, 212, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 288, 223, 312, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 388, 223, 412, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 488, 223, 512, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 588, 223, 612, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 628, 223, 630, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -112, 223, -88, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -212, 223, -188, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -312, 223, -288, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -412, 223, -388, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -512, 223, -488, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -612, 223, -588, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -630, 223, -628, 223, 8, 8, 0, 0, 0, 0, false
+		
+		AddWall mainwall, mainwallouter, 0.1, 12, 223, 88, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 112, 223, 188, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 212, 223, 288, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 312, 223, 388, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 412, 223, 488, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 512, 223, 588, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 612, 223, 628, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -88, 223, -12, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -188, 223, -112, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -288, 223, -212, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -388, 223, -312, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -488, 223, -412, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -588, 223, -512, 223, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -628, 223, -612, 223, 2, 2, 0, 0, 0, 0, false
+		
+		#windows
+		SetAutoSize = false, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -628, 223.05, 628, 223.05, 8, 8, 12.24, 12.24, 130, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 12, 223.05, 88, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 112, 223.05, 188, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 212, 223.05, 288, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 312, 223.05, 388, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 412, 223.05, 488, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 512, 223.05, 588, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, 612, 223.05, 628, 223.05, 6, 6, 2, 2, 2, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -88, 223.05, -12, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -188, 223.05, -112, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -288, 223.05, -212, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -388, 223.05, -312, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -488, 223.05, -412, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -588, 223.05, -512, 223.05, 6, 6, 2, 2, 8, 0, false
+		TextureOverride winout, winin, winout, winout, winout, winout
+		AddWall mainwall, winout, 0.2, -628, 223.05, -612, 223.05, 6, 6, 2, 2, 2, 0, false
+		
+		#innerwalls
+		DrawWalls = true, true, true, true, true, true 
+		SetAutoSize = true, true
+		AddWall mainwall, mainwall, 0.1, -630, 223.1, 630, 223.1, 4.24, 4.24, 8.002, 8.002, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -12, 223.1, 12, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 88, 223.1, 112, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 188, 223.1, 212, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 288, 223.1, 312, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 388, 223.1, 412, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 488, 223.1, 512, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 588, 223.1, 612, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 628, 223.1, 630, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -112, 223.1, -88, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -212, 223.1, -188, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -312, 223.1, -288, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -412, 223.1, -388, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -512, 223.1, -488, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -612, 223.1, -588, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -630, 223.1, -628, 223.1, 8, 8, 0, 0, 0, 0, false
+		
+		AddWall mainwall, mainwall, 0.1, 12, 223.1, 88, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 112, 223.1, 188, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 212, 223.1, 288, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 312, 223.1, 388, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 412, 223.1, 488, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 512, 223.1, 588, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 612, 223.1, 628, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -88, 223.1, -12, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -188, 223.1, -112, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -288, 223.1, -212, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -388, 223.1, -312, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -488, 223.1, -412, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -588, 223.1, -512, 223.1, 2, 2, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -628, 223.1, -612, 223.1, 2, 2, 0, 0, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -10, 238.05, 10, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -10, 223.05, -10, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 10, 223.05, 10, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -10, 223.1, 10, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -110, 238.05, -90, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -110, 223.05, -110, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -90, 223.05, -90, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -110, 223.1, -90, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 90, 238.05, 110, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 90, 223.05, 90, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 110, 223.05, 110, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 90, 223.1, 110, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -210, 238.05, -190, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -210, 223.05, -210, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -190, 223.05, -190, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -210, 223.1, -190, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 190, 238.05, 210, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 190, 223.05, 190, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 210, 223.05, 210, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 190, 223.1, 210, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -310, 238.05, -290, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -310, 223.05, -310, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -290, 223.05, -290, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -310, 223.1, -290, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 290, 238.05, 310, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 290, 223.05, 290, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 310, 223.05, 310, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 290, 223.1, 310, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -410, 238.05, -390, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -410, 223.05, -410, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -390, 223.05, -390, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -410, 223.1, -390, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 390, 238.05, 410, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 390, 223.05, 390, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 410, 223.05, 410, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 390, 223.1, 410, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -510, 238.05, -490, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -510, 223.05, -510, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -490, 223.05, -490, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -510, 223.1, -490, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 490, 238.05, 510, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 490, 223.05, 490, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 510, 223.05, 510, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 490, 223.1, 510, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, -610, 238.05, -590, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -610, 223.05, -610, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, -590, 223.05, -590, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, -610, 223.1, -590, 238.1, 10, 10, 0, 0, false
+
+		AddWall mainwall, mainwall, 0.2, 590, 238.05, 610, 238.05, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 590, 223.05, 590, 238.15, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.2, 610, 223.05, 610, 238.15, 10, 10, 0, 0, 0, 0, false
+		TextureOverride mainceiling, mainwall, mainwall, mainwall, mainwall, mainwall
+		AddFloor ceiling, mainceiling, 0.2, 590, 223.1, 610, 238.1, 10, 10, 0, 0, false
+		
+		#entrance doors
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -5, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -3.25, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -6.75, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 5, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 3.25, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 6.75, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -5, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -3.25, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -6.75, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 5, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 3.25, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 6.75, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -105, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -103.25, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -106.75, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -95, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -96.75, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -93.25, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -105, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -103.25, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -106.75, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -95, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -96.75, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -93.25, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 95, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 96.75, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 93.25, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 105, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 103.25, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 106.75, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 95, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 96.75, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 93.25, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 105, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 103.25, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 106.75, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -205, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -203.25, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -206.75, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -195, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -196.75, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -193.25, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -205, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -203.25, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -206.75, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -195, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -196.75, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -193.25, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 195, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 196.75, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 193.25, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 205, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 203.25, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 206.75, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 195, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 196.75, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 193.25, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 205, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 203.25, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 206.75, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -305, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -303.25, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -306.75, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -295, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -296.75, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -293.25, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -305, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -303.25, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -306.75, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -295, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -296.75, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -293.25, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 295, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 296.75, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 293.25, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 305, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 303.25, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 306.75, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 295, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 296.75, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 293.25, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 305, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 303.25, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 306.75, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -405, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -403.25, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -406.75, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -395, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -396.75, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -393.25, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -405, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -403.25, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -406.75, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -395, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -396.75, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -393.25, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 395, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 396.75, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 393.25, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 405, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 403.25, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 406.75, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 395, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 396.75, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 393.25, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 405, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 403.25, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 406.75, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -505, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -503.25, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -506.75, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -495, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -496.75, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -493.25, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -505, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -503.25, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -506.75, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -495, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -496.75, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -493.25, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 495, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 496.75, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 493.25, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 505, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 503.25, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 506.75, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 495, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 496.75, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 493.25, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 505, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 503.25, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 506.75, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -605, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -603.25, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -606.75, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -595, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, -596.75, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, -593.25, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -605, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -603.25, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -606.75, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, -595, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, -596.75, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, -593.25, 238.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 595, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 596.75, 223, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 593.25, 223, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 605, 223.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 603.25, 223.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 606.75, 223.1, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 595, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 5, 0, 596.75, 238, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 8, 0, 593.25, 238, 3.5, 8, 0, 0, 0
+		AddTrim(1, centerz, true, true, doorframe, 0.2, 605, 238.05, 7, 8, 0, 0.5)
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 7, 0, 603.25, 238.1, 3.5, 8, 0, 0, 0
+		AddDoor silence.wav, silence.wav, false, maindoor, 0.1, 6, 0, 606.75, 238.1, 3.5, 8, 0, 0, 0
+	<EndFloor>
+	<Floor 3>
+			DrawWalls = true, true, true, true, true, true
+		AddWall mainwall, mainwallouter, 0.1, -630, 223, 630, 223, 3.9, 3.9, 8, 8, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, -630, 223, -628, 223, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwallouter, 0.1, 628, 223, 630, 223, 10, 10, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -630, 223.1, 630, 223.1, 3.9, 3.9, 8, 8, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, -630, 223.1, -628, 223.1, 8, 8, 0, 0, 0, 0, false
+		AddWall mainwall, mainwall, 0.1, 628, 223.1, 630, 223.1, 10, 10, 0, 0, 0, 0, false
+	<EndFloor>

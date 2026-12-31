@@ -1,0 +1,331 @@
+<Textures>
+    #Default
+    Load data/brick1.jpg, Brick, 0.269, 0.25
+    Load data/windows11h.jpg, MainWindows, 0.05, 1
+    Load data/windows11h_inside.gif, MainWindowsInt, 0.05, 1
+    Load data/Carpet0013_S.jpg, Carpet1, 0.2, 0.2
+    Load data/text13.jpg, Stairs, 0.269, 0.25
+    Load data/cinderblocks.jpg, Concrete, 0.25, 0.25
+    #Load data/cinderblocks.jpg, StairsWall, 0.25, 1
+    Load data/stone.jpg, InterExt, 0.269, 0.25
+    Load data/downtown.jpg, Downtown, 1, 1
+    Load data/cutston.jpg, Ceiling1, 0.269, 0.25
+    Load data/metal1.jpg, ElevExt, 0.25, 0.25
+    Load data/marbl3.jpg, Wall1, 0.269, 0.25
+    Load data/metal080.jpg, ColumnTexMain, 0.5, 0.5
+
+    #Signs
+    Load data/ButlerCity/CapacitySign.png, LSign, 1, 1, false
+    AddText LSign, LSign_temp1, nimbus_sans_bold.ttf, 18, 1600, 40, 80, 120, 98, right, center, 0, 0, 0, false
+    AddText LSign_temp1, LSign_temp2, nimbus_sans_bold.ttf, 18, 21, 40, 105, 120, 120, right, center, 0, 0, 0, false
+    AddTextRange 1, 14, LSign_temp2, L%number%Sign, nimbus_sans_bold_condensed.ttf, 55, %number%, 80, 10, 165, 65, center, center, 0, 0, 0, false
+
+    #Intercom
+    Load data/ButlerCity/Intercom.png, Intercom, 1, 1, false
+    Load data/ButlerCity/Intercom2.png, Intercom2, 1, 1, false
+
+    #T1 & T2 Floor & Wall Texture
+    Load data/cem_tr.jpg, Shaft, 0.2, 0.2
+    Load data/cem_tr.jpg, Shops, 0.2, 0.2
+    Load data/Carpet0021c_S.jpg, OfficeFloor, 0.25, 0.25
+    Load data/st_wall2.jpg, OfficeWall, 0.25, 0.25
+    Load data/marble5c.jpg, OfficeToiletFloor, 0.25, 0.25
+    Load data/ButlerCity/FloorTile.jpg, OfficeToiletWall, 0.5, 0.5
+    Load data/ButlerCity/WallTile3.jpg, T1OfficeLobbyFloor, 0.5, 0.5
+    Load data/graniteTexture_0016c.jpg, T1OfficeLobbyWall, 0.25, 0.25
+    Load data/floor065b.jpg, T1LobbyFloor, 0.25, 0.25
+    Load data/marble4.jpg, T1LobbyWall, 0.25, 0.25
+    Load data/checker03.jpg, T1ServLobbyFloor, 0.25, 0.25
+    Load data/stucco3.jpg, T1ServLobbyWall, 0.25, 0.25
+    Load data/cem_tr_b.jpg, RefugeFloor, 0.25, 0.25
+    Load data/cinderblocks.jpg, RefugeWall, 0.25, 0.25
+    Load data/cem_tr_b.jpg, ServiceFloor, 0.25, 0.25
+    Load data/stucco22b.jpg, ServiceWall, 0.25, 0.25
+    Load data/vents1B.jpg, ServVent, 0.1, 1
+    Load data/bracing1.jpg, ServVentInt, 0.1, 1
+
+    #Guide Path
+    Load data/ButlerCity/HYTVBtower/GuidePathAlt.jpg, GuidePathJun, 1, 1
+    Load data/ButlerCity/HYTVBtower/GuidePathGo.jpg, GuidePathGoX, 1, 1
+    Load data/ButlerCity/HYTVBtower/GuidePathGor.jpg, GuidePathGoZ, 1, 1
+    Load data/ButlerCity/HYTVBtower/GuidePathStop.jpg, GuidePathStop, 1, 1
+
+    #T1 & T2 Staircase
+    Load data/cem_tr.jpg, StairsStep, 0.269, 0.25
+    Load data/cem_tr.jpg, StairsFloor, 0.25, 0.25
+    Load data/stucco3.jpg, StairsBottom, 0.25, 0.25
+    Load data/stucco4e.jpg, StairsWall, 0.25, 1
+    Load data/stucco4e.jpg, StairsWall2, 0.25, 0.25
+    Load data/ButlerCity/servicedoor2b.jpg, StairsDoorSingle, 1, 1
+    Load data/servicedoor2b.jpg, StairsDoor, 1, 1
+    Load data/miscdoor8.jpg, StairsDoorG, 1, 1
+
+    #Staircase Sign
+    Load data/floorsign.jpg, FloorSignFloor, 1, 1, false
+
+    #T1 & T2 Doors
+    Load data/miscdoor2.jpg, ServDoor, 1, 1
+    Load data/miscdoor9.jpg, ToiletDoor, 1, 1
+    Load data/miscdoor9b.jpg, OfficeDoor, 1, 1
+    Load data/miscdoor88.gif, LobbyDoor, 1, 1
+    Load data/ButlerCity/HYTVBtower/miscdoor89.gif, ShopDoor, 1, 1
+    Load data/servicedoor2b.jpg, StairsDoor, 1, 1
+    Load data/marble4.jpg, T1LobbyDoorFront, -1, 2, false
+    Load data/metal080.jpg, T1LobbyDoorRear, 2, 4, false
+    Load data/graniteTexture_0016c.jpg, T1OfficeLobbyDoorFront, -1, 2, false
+
+    #Otis barrier
+    Load data/ButlerCity/OtisFences.png, OtisFences, 1, 1, false
+
+    #T1 Lift Cabs
+    Load data/ceilinglight1b.jpg, T1LCeiling, 1, 1, false
+    Load data/ButlerCity/Custom_Cab/stainlesssteelbearing.gif, T1LCeilingBearing, 1, 1, false
+    Load data/ButlerCity/Custom_Cab/Test1.jpg, T1LBackWall, 1, 1, false
+    Load data/marble1b.jpg, T1LSideWall, 1, 1, false
+    Load data/checker21.jpg, T1LFloor, 0.5, 0.5
+    Load data/panel-back3.jpg, T1LPanelFull, 1, 1, false
+    Load data/panel-back3.jpg, T1LPanelTop, 1, 0.2, false
+    Load data/ButlerCity/stainlesssteeldoorl_otis.jpg, ElevDoorsExt, 1, 1
+    Load data/ButlerCity/stainlesssteeldoorr_otis.jpg, ElevDoorsExt2, 1, 1
+    Load data/aluminumdoor.jpg, ElevDoorsInt, 1, 1
+    Load data/aluminumdoor.jpg, ElevDoorsInt2, -1, 1
+    #Load data/otis4_weaveceiling_2x3.jpg, T1ServLCeiling, 1, 1, false
+    Load data/ButlerCity/elev_ceiling.jpg, T1ServLCeiling, 1, -1, false
+    Load data/otis67/Otis67_MetalCabine.jpg, T1ServLWall, 1, 1, false
+    Load data/metal072.jpg, T1ServLFloor, 0.25, 0.25
+    Load data/otis67/Otis67_Elevator_aluminium_Door.jpg, T1ServLPanelFull, 1, 1, false
+    Load data/otis67/Otis67_Elevator_aluminium_Door.jpg, T1ServLPanelTop, 1, 0.2, false
+    Load data/panel-back3.jpg, CallPanel, 1, 1, false
+    Load data/panel-back4.jpg, CallPanel2, 1, 1, false
+
+    #Lift Texture
+    Load data/ButlerCity/SigmaCircle_Unlit_Up.gif, ArrowUp, 1, 1
+    Load data/ButlerCity/SigmaCircle_Unlit_Down.gif, ArrowDown, 1, 1
+    Load data/ButlerCity/SigmaCircle_Lit_Up.gif, ArrowUp_Lit, 1, 1
+    Load data/ButlerCity/SigmaCircle_Lit_Down.gif, ArrowDown_Lit, 1, 1
+
+    Load data/ButlerCity/ButlerCentre/1BCInd.jpg, T1IndBack, 1, 1
+    Load data/ButlerCity/ButlerCentre/1BCIndUp.jpg, T1IndBackUp, 1, 1
+    Load data/ButlerCity/ButlerCentre/1BCIndDown.jpg, T1IndBackDown, 1, 1
+    Load data/ButlerCity/ButlerCentre/2BCInd.jpg, T2IndBack, 1, 1
+    Load data/ButlerCity/ButlerCentre/2BCIndUp.jpg, T2IndBackUp, 1, 1
+    Load data/ButlerCity/ButlerCentre/2BCIndDown.jpg, T2IndBackDown, 1, 1
+
+    Load data/ButlerCity/ButlerCentre/IndBack.gif, IndBack, 1, 1
+
+    AddTextRange 8, 38, IndBack, T1IndBack%number%, nimbus_sans_bold.ttf, 40, %number%, -1, -1, -1, -1, center, center, 255, 255, 255
+    AddText IndBack, T1IndBackP1, nimbus_sans_bold.ttf, 40, P, -1, -1, -1, -1, center, center, 255, 255, 255
+    AddText IndBack, T1IndBackP2, nimbus_sans_bold.ttf, 40, 7, -1, -1, -1, -1, center, center, 255, 255, 255
+
+    AddTextRange 8, 110, IndBack, T2IndBack%number%, nimbus_sans_bold.ttf, 40, %number%, -1, -1, -1, -1, center, center, 255, 255, 255
+    AddText IndBack, T2IndBackP1, nimbus_sans_bold.ttf, 40, 7, -1, -1, -1, -1, center, center, 255, 255, 255
+    AddText IndBack, T2IndBackP2, nimbus_sans_bold.ttf, 40, P, -1, -1, -1, -1, center, center, 255, 255, 255
+
+    Load data/black.jpg, Black, 1, 1
+    #Load data/black_lit.jpg, BlackLit, 1, 1
+    AddTextRange 1, 110, Black, Button%number%, nimbus_sans.ttf, 47, %number%, -1, -1, -1, -1, center, center, 255, 255, 255
+    AddTextRange 1, 2, Black, ButtonP%number%, nimbus_sans.ttf, 47, P%number%, -1, -1, -1, -1, center, center, 255, 255, 255
+    AddText Black, ButtonP, nimbus_sans.ttf, 47, P, -1, -1, -1, -1, center, center, 255, 255, 255
+    AddText Black, ButtonR, nimbus_sans.ttf, 47, R, -1, -1, -1, -1, center, center, 255, 255, 255
+
+    #Floor Signs
+    AddText Black, FST1_ButtonP1Temp, nimbus_sans.ttf, 54, P, -1, 30, -1, 80, center, center, 255, 255, 255
+    AddText FST1_ButtonP1Temp, FST1_ButtonP1, braille1.ttf, 10, ;P, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText Black, FST1_ButtonP2Temp, nimbus_sans.ttf, 54, 7, -1, 30, -1, 80, center, center, 255, 255, 255
+    AddText FST1_ButtonP2Temp, FST1_ButtonP2, braille1.ttf, 10, ;7, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText Black, FST1_ButtonGTemp, nimbus_sans.ttf, 54, G, -1, 30, -1, 80, center, center, 255, 255, 255
+    AddText FST1_ButtonGTemp, FST1_ButtonG, braille1.ttf, 10, ;G, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText Black, FST1_ButtonMTemp, nimbus_sans.ttf, 54, M, -1, 30, -1, 80, center, center, 255, 255, 255
+    AddText FST1_ButtonMTemp, FST1_ButtonM, braille1.ttf, 10, ;M, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText Black, FST1_ButtonLGTemp, nimbus_sans.ttf, 54, LG, -1, 30, -1, 80, center, center, 255, 255, 255
+    AddText FST1_ButtonLGTemp, FST1_ButtonLG, braille1.ttf, 10, ;LG, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText Black, FST1_ButtonMTRTemp, nimbus_sans.ttf, 54, MTR, -1, 30, -1, 80, center, center, 255, 255, 255
+    AddText FST1_ButtonMTRTemp, FST1_ButtonMTR, braille1.ttf, 10, ;MTR, -1, 90, -1, 120, center, center, 255, 255, 255
+
+    AddTextRange 0, 4, Black, FST1_ButtonCP%number%Temp, nimbus_sans.ttf, 47, CP%number%, -1, 30, -1, 80, center, center, 255, 255, 255
+    AddText FST1_ButtonCP1Temp, FST1_ButtonCP1, braille1.ttf, 10, ;CP$1, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_ButtonCP2Temp, FST1_ButtonCP2, braille1.ttf, 10, ;CP$2, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_ButtonCP3Temp, FST1_ButtonCP3, braille1.ttf, 10, ;CP$3, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_ButtonCP4Temp, FST1_ButtonCP4, braille1.ttf, 10, ;CP$4, -1, 90, -1, 120, center, center, 255, 255, 255
+
+    AddTextRange 1, 38, Black, FST1_Button%number%Temp, nimbus_sans.ttf, 47, %number%, -1, 30, -1, 80, center, center, 255, 255, 255
+    AddText FST1_Button1Temp, FST1_Button1, braille1.ttf, 10, $1, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button2Temp, FST1_Button2, braille1.ttf, 10, $2, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button3Temp, FST1_Button3, braille1.ttf, 10, $3, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button4Temp, FST1_Button4, braille1.ttf, 10, $4, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button5Temp, FST1_Button5, braille1.ttf, 10, $5, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button6Temp, FST1_Button6, braille1.ttf, 10, $6, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button7Temp, FST1_Button7, braille1.ttf, 10, $7, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button8Temp, FST1_Button8, braille1.ttf, 10, $8, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button9Temp, FST1_Button9, braille1.ttf, 10, $9, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button10Temp, FST1_Button10, braille1.ttf, 10, $10, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button11Temp, FST1_Button11, braille1.ttf, 10, $11, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button12Temp, FST1_Button12, braille1.ttf, 10, $12, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button13Temp, FST1_Button13, braille1.ttf, 10, $13, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button14Temp, FST1_Button14, braille1.ttf, 10, $14, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button15Temp, FST1_Button15, braille1.ttf, 10, $15, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button16Temp, FST1_Button16, braille1.ttf, 10, $16, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button17Temp, FST1_Button17, braille1.ttf, 10, $17, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button18Temp, FST1_Button18, braille1.ttf, 10, $18, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button19Temp, FST1_Button19, braille1.ttf, 10, $19, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button20Temp, FST1_Button20, braille1.ttf, 10, $20, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button21Temp, FST1_Button21, braille1.ttf, 10, $21, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button22Temp, FST1_Button22, braille1.ttf, 10, $22, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button23Temp, FST1_Button23, braille1.ttf, 10, $23, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button24Temp, FST1_Button24, braille1.ttf, 10, $24, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button25Temp, FST1_Button25, braille1.ttf, 10, $25, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button26Temp, FST1_Button26, braille1.ttf, 10, $26, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button27Temp, FST1_Button27, braille1.ttf, 10, $27, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button28Temp, FST1_Button28, braille1.ttf, 10, $28, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button29Temp, FST1_Button29, braille1.ttf, 10, $29, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button30Temp, FST1_Button30, braille1.ttf, 10, $30, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button31Temp, FST1_Button31, braille1.ttf, 10, $31, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button32Temp, FST1_Button32, braille1.ttf, 10, $32, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button33Temp, FST1_Button33, braille1.ttf, 10, $33, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button34Temp, FST1_Button34, braille1.ttf, 10, $34, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button35Temp, FST1_Button35, braille1.ttf, 10, $35, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button36Temp, FST1_Button36, braille1.ttf, 10, $36, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button37Temp, FST1_Button37, braille1.ttf, 10, $37, -1, 90, -1, 120, center, center, 255, 255, 255
+    AddText FST1_Button38Temp, FST1_Button38, braille1.ttf, 10, $38, -1, 90, -1, 120, center, center, 255, 255, 255
+
+    #Otis Lift Indicator
+    Load data/ButlerCity/OtisCustomInd.gif, OtisFloor, 1, 1
+    Load data/ButlerCity/OtisArrowUnlit.gif, OtisDir, 1, 1
+    Load data/ButlerCity/OtisArrowUp.gif, OtisDirUp, 1, 1
+    Load data/ButlerCity/OtisArrowDown.gif, OtisDirDown, 1, 1
+    Load data/ButlerCity/OtisCustomDirUp.gif, OtisDirUpFull, 1, 1
+    Load data/ButlerCity/OtisCustomDirDown.gif, OtisDirDownFull, 1, 1
+    AddText OtisFloor, OtisT1FloorMTR, otis_indicator.ttf, 70, MTR, 85, 75, 230, 185, center, center, 255, 0, 0
+    AddText OtisFloor, OtisT1FloorLG, otis_indicator.ttf, 70, LG, 85, 75, 230, 185, center, center, 255, 0, 0
+    AddText OtisFloor, OtisT1FloorG, otis_indicator.ttf, 70, G, 85, 75, 230, 185, center, center, 255, 0, 0
+    AddText OtisFloor, OtisT1FloorM, otis_indicator.ttf, 70, M, 85, 75, 230, 185, center, center, 255, 0, 0
+    AddTextRange 1, 40, OtisFloor, OtisT1Floor%number%, otis_indicator.ttf, 70, %number%, 85, 75, 230, 185, center, center, 255, 0, 0
+    AddText OtisFloor, OtisT1FloorP1, otis_indicator.ttf, 70, P, 85, 75, 230, 185, center, center, 255, 0, 0
+    AddText OtisFloor, OtisT1FloorP2, otis_indicator.ttf, 70, 7, 85, 75, 230, 185, center, center, 255, 0, 0
+    AddText OtisFloor, OtisT1Floor41, otis_indicator.ttf, 70, R, 85, 75, 230, 185, center, center, 255, 0, 0
+    AddText OtisFloor, OtisT1FloorEZ, otis_indicator.ttf, 70, EZ, 85, 75, 230, 185, center, center, 255, 0, 0
+
+    #Otis Lift Buttons
+    Load data/MT/blank.gif, FloorButtonPanel, 1, 1
+
+    Load data/callbutton2.gif, OtisButtonUp, 1, 1 #epco_rules
+    Load data/callbutton3.gif, OtisBrassButtonUp, 1, 1 #epco_rules
+    Load data/callbutton2_litgreen.gif, OtisButtonUp_Lit, 1, 1 #epco_rules
+    Load data/callbutton2.gif, OtisButtonDown, 1, 1 #epco_rules
+    Load data/callbutton3.gif, OtisBrassButtonDown, 1, 1 #epco_rules
+    Load data/callbutton2_litgreen.gif, OtisButtonDown_Lit, 1, 1 #epco_rules
+    Load data/callbutton2_litred.gif, OtisButtonUp_LitRed, 1, 1 #epco_rules
+    Load data/callbutton2_litred.gif, OtisButtonDown_LitRed, 1, 1 #epco_rules
+    Load data/callbutton3_litred.gif, OtisBrassButtonUp_LitRed, 1, 1 #epco_rules
+    Load data/callbutton3_litred.gif, OtisBrassButtonDown_LitRed, 1, 1 #epco_rules
+
+    Load data/Otis_Series_4_and_5/S4-S5_Unlit.gif, OtisButtonBlank, 1, 1 #escalatorgeek881
+    Load data/Otis_Series_4_and_5/S4-S5_LitGreen.gif, OtisButtonBlank_Lit, 1, 1 #escalatorgeek881
+    Load data/Otis_Series_4_and_5/S4-S5_LitRed.gif, OtisButtonBlank_LitRed, 1, 1 #escalatorgeek881
+    Load data/Otis_Series_4_and_5/S4-S5_Alarm.gif, OtisButtonAlarm, 1, 1 #escalatorgeek881
+    Load data/Otis_Series_4_and_5/S4-S5_Alarm.gif, OtisButtonAlarmLit, 1, 1 #escalatorgeek881
+    Load data/Otis_Series_4_and_5/S4-S5_Open.gif, OtisButtonOpen, 1, 1 #escalatorgeek881
+    Load data/Otis_Series_4_and_5/S4-S5_Close.gif, OtisButtonClose, 1, 1 #escalatorgeek881
+    Load data/Otis_Series_4_and_5/S4-S5_Call.gif, OtisButtonCall, 1, 1 #escalatorgeek881
+    Load data/Otis_Series_4_and_5/S4-S5_Unlit.gif, OtisBlankButton, 1, 1 #escalatorgeek881
+    Load data/Otis_Series_4_and_5/S4-S5_StopRun.gif, OtisKeyOn, 1, 1 #escalatorgeek881
+    Load data/Otis_Series_4_and_5/S4-S5_StopStop.gif, OtisKeyOff, 1, 1 #escalatorgeek881
+
+    AddTextRange 6, 106, OtisButtonBlank, OtisButton%number%, nimbus_sans_bold_condensed.ttf, 21, %number%, 2, 36, 71, 78, center, center, 255, 255, 255
+    AddText OtisButtonBlank, OtisButtonP, nimbus_sans_bold_condensed.ttf, 21, P, 2, 36, 71, 78, center, center, 255, 255, 255
+    AddTextRange 6, 40, OtisButtonBlank_Lit, OtisButtonLit%number%, nimbus_sans_bold_condensed.ttf, 21, %number%, 2, 36, 71, 78, center, center, 255, 255, 255
+    AddText OtisButtonBlank_Lit, OtisButtonLitP, nimbus_sans_bold_condensed.ttf, 21, P, 2, 36, 71, 78, center, center, 255, 255, 255
+    AddTextRange 6, 106, OtisButtonBlank_LitRed, OtisButtonLitRed%number%, nimbus_sans_bold_condensed.ttf, 21, %number%, 2, 36, 71, 78, center, center, 255, 255, 255
+    AddText OtisButtonBlank_LitRed, OtisButtonLitRedP, nimbus_sans_bold_condensed.ttf, 21, P, 2, 36, 71, 78, center, center, 255, 255, 255
+
+    #Dewhurst Buttons
+    Load data/Dewhurst/CircleArrow.gif, ButtonUp, 1, 1
+    Load data/Dewhurst/CircleArrowLit.gif, ButtonUpLit, 1, 1
+    Load data/Dewhurst/CircleArrow.gif, ButtonDown, 1, -1
+    Load data/Dewhurst/CircleArrowLit.gif, ButtonDownLit, 1, -1
+    Load data/Dewhurst/CircleBUp.gif, ButtonBUp, 1, 1
+    Load data/Dewhurst/CircleBUpLit.gif, ButtonBUpLit, 1, 1
+    Load data/Dewhurst/CircleBDown.gif, ButtonBDown, 1, 1
+    Load data/Dewhurst/CircleBDownLit.gif, ButtonBDownLit, 1, 1
+    Load data/Dewhurst/CircleBDoorClose.gif, ButtonBDoorClose, 1, 1
+    Load data/Dewhurst/CircleBDoorOpen.gif, ButtonBDoorOpen, 1, 1
+    Load data/Dewhurst/CircleBAlarm.gif, ButtonBAlarm, 1, 1
+    Load data/Dewhurst/SquareKeyswitches.gif, ButtonOn, 1, 1
+    Load data/Dewhurst/SquareKeyswitches1.gif, ButtonOff, 1, 1
+    Load data/Dewhurst/CircleDoorClose.gif, ButtonDoorClose, 1, 1
+    Load data/Dewhurst/CircleDoorOpen.gif, ButtonDoorOpen, 1, 1
+    Load data/Dewhurst/CircleAlarm1.gif, ButtonAlarm, 1, 1
+    Load data/Dewhurst/CircleFloor.gif, ButtonFloor, 1, 1
+    Load data/Dewhurst/CircleFloorLit.gif, ButtonFloorLit, 1, 1
+    AddTextRange 1, 106, ButtonFloor, ButtonFloor%number%, nimbus_sans.ttf, 50, %number%, -1, -1, -1, -1, center, center, 28, 16, 10
+    AddTextRange 1, 106, ButtonFloorLit, ButtonFloorLit%number%, nimbus_sans.ttf, 50, %number%, -1, -1, -1, -1, center, center, 254, 46, 103
+    AddTextRange 1, 2, ButtonFloor, ButtonFloorP%number%, nimbus_sans.ttf, 50, P%number%, -1, -1, -1, -1, center, center, 28, 16, 10
+    AddTextRange 1, 2, ButtonFloorLit, ButtonFloorLitP%number%, nimbus_sans.ttf, 50, P%number%, -1, -1, -1, -1, center, center, 254, 46, 103
+    AddTextRange 1, 5, ButtonFloor, ButtonFloorB%number%, nimbus_sans.ttf, 50, B%number%, -1, -1, -1, -1, center, center, 28, 16, 10
+    AddTextRange 1, 5, ButtonFloorLit, ButtonFloorLitB%number%, nimbus_sans.ttf, 50, B%number%, -1, -1, -1, -1, center, center, 254, 46, 103
+    AddTextRange 1, 4, ButtonFloor, ButtonFloorL%number%, nimbus_sans.ttf, 50, L%number%, -1, -1, -1, -1, center, center, 28, 16, 10
+    AddTextRange 1, 4, ButtonFloorLit, ButtonFloorLitL%number%, nimbus_sans.ttf, 50, L%number%, -1, -1, -1, -1, center, center, 254, 46, 103
+    AddText ButtonFloor, ButtonFloorG, nimbus_sans.ttf, 50, G, -1, -1, -1, -1, center, center, 28, 16, 10
+    AddText ButtonFloorLit, ButtonFloorLitG, nimbus_sans.ttf, 50, G, -1, -1, -1, -1, center, center, 254, 46, 103
+    AddText ButtonFloor, ButtonFloorLG, nimbus_sans.ttf, 50, LG, -1, -1, -1, -1, center, center, 28, 16, 10
+    AddText ButtonFloorLit, ButtonFloorLitLG, nimbus_sans.ttf, 50, LG, -1, -1, -1, -1, center, center, 254, 46, 103
+    AddText ButtonFloor, ButtonFloorMTR, nimbus_sans.ttf, 50, MTR, -1, -1, -1, -1, center, center, 28, 16, 10
+    AddText ButtonFloorLit, ButtonFloorLitMTR, nimbus_sans.ttf, 50, MTR, -1, -1, -1, -1, center, center, 254, 46, 103
+    AddText ButtonFloor, ButtonFloorP, nimbus_sans.ttf, 50, P, -1, -1, -1, -1, center, center, 28, 16, 10
+    AddText ButtonFloorLit, ButtonFloorLitP, nimbus_sans.ttf, 50, P, -1, -1, -1, -1, center, center, 254, 46, 103
+
+    #Braille Buttons
+    AddTextRange 0, 9, ButtonFloor, ButtonBFloor%number%_temp, nimbus_sans_bold_condensed.ttf, 50, %number%, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddTextRange 1, 2, ButtonFloor, ButtonBFloorP%number%_temp, nimbus_sans_bold_condensed.ttf, 50, P%number%, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloor, ButtonBFloorP_temp, nimbus_sans_bold_condensed.ttf, 50, P, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloor, ButtonBFloorG_temp, nimbus_sans_bold_condensed.ttf, 50, G, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloor, ButtonBFloorLG_temp, nimbus_sans_bold_condensed.ttf, 50, LG, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloor, ButtonBFloorMTR_temp, nimbus_sans_bold_condensed.ttf, 50, MTR, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloor, ButtonBFloorEN_temp, nimbus_sans_bold_condensed.ttf, 50, EN, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloor, ButtonBFloorCL_temp, nimbus_sans_bold_condensed.ttf, 50, CL, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonBFloor0_temp, ButtonBFloor0, braille.ttf, 30, $0, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloor1_temp, ButtonBFloor1, braille.ttf, 30, $1, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloor2_temp, ButtonBFloor2, braille.ttf, 30, $2, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloor3_temp, ButtonBFloor3, braille.ttf, 30, $3, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloor4_temp, ButtonBFloor4, braille.ttf, 30, $4, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloor5_temp, ButtonBFloor5, braille.ttf, 30, $5, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloor6_temp, ButtonBFloor6, braille.ttf, 30, $6, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloor7_temp, ButtonBFloor7, braille.ttf, 30, $7, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloor8_temp, ButtonBFloor8, braille.ttf, 30, $8, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloor9_temp, ButtonBFloor9, braille.ttf, 30, $9, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorP1_temp, ButtonBFloorP1, braille.ttf, 30, P$1, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorP2_temp, ButtonBFloorP2, braille.ttf, 30, P$2, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorP_temp, ButtonBFloorP, braille.ttf, 30, ;P, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorG_temp, ButtonBFloorG, braille.ttf, 30, ;G, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLG_temp, ButtonBFloorLG, braille.ttf, 30, ;LG, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorMTR_temp, ButtonBFloorMTR, braille.ttf, 30, MTR, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorEN_temp, ButtonBFloorEN, braille.ttf, 30, ;EN, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorCL_temp, ButtonBFloorCL, braille.ttf, 30, ;CL, 80, 140, 175, 180, center, center, 147, 137, 126
+
+    AddTextRange 0, 9, ButtonFloorLit, ButtonBFloorLit%number%_temp, nimbus_sans_bold_condensed.ttf, 50, %number%, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddTextRange 1, 2, ButtonFloorLit, ButtonBFloorLitP%number%_temp, nimbus_sans_bold_condensed.ttf, 50, P%number%, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloorLit, ButtonBFloorLitP_temp, nimbus_sans_bold_condensed.ttf, 50, P, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloorLit, ButtonBFloorLitG_temp, nimbus_sans_bold_condensed.ttf, 50, G, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloorLit, ButtonBFloorLitLG_temp, nimbus_sans_bold_condensed.ttf, 50, LG, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloorLit, ButtonBFloorLitMTR_temp, nimbus_sans_bold_condensed.ttf, 50, MTR, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloorLit, ButtonBFloorLitEN_temp, nimbus_sans_bold_condensed.ttf, 50, EN, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonFloorLit, ButtonBFloorLitCL_temp, nimbus_sans_bold_condensed.ttf, 50, CL, 80, 80, 170, 120, center, center, 28, 16, 10
+    AddText ButtonBFloorLit0_temp, ButtonBFloorLit0, braille.ttf, 30, $0, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLit1_temp, ButtonBFloorLit1, braille.ttf, 30, $1, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLit2_temp, ButtonBFloorLit2, braille.ttf, 30, $2, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLit3_temp, ButtonBFloorLit3, braille.ttf, 30, $3, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLit4_temp, ButtonBFloorLit4, braille.ttf, 30, $4, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLit5_temp, ButtonBFloorLit5, braille.ttf, 30, $5, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLit6_temp, ButtonBFloorLit6, braille.ttf, 30, $6, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLit7_temp, ButtonBFloorLit7, braille.ttf, 30, $7, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLit8_temp, ButtonBFloorLit8, braille.ttf, 30, $8, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLit9_temp, ButtonBFloorLit9, braille.ttf, 30, $9, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLitP1_temp, ButtonBFloorLitP1, braille.ttf, 30, P$1, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLitP2_temp, ButtonBFloorLitP2, braille.ttf, 30, P$2, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLitP_temp, ButtonBFloorLitP, braille.ttf, 30, ;P, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLitG_temp, ButtonBFloorLitG, braille.ttf, 30, ;G, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLitLG_temp, ButtonBFloorLitLG, braille.ttf, 30, ;LG, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLitMTR_temp, ButtonBFloorLitMTR, braille.ttf, 30, MTR, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLitEN_temp, ButtonBFloorLitEN, braille.ttf, 30, ;EN, 80, 140, 175, 180, center, center, 147, 137, 126
+    AddText ButtonBFloorLitCL_temp, ButtonBFloorLitCL, braille.ttf, 30, ;CL, 80, 140, 175, 180, center, center, 147, 137, 126
+<EndTextures>

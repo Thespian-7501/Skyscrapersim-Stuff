@@ -1,0 +1,39 @@
+
+
+#Fences when the lift is repairing
+#<Floor 0>
+    #Set 3 = 5#Shaft number
+    #Set 4 = 65#Shaft center X-axis
+    #Set 5 = 4.5#Fences center Z-axis
+
+    #WallOrientation = left
+    #DrawWalls = true, true, false, false, true, false
+    #TextureOverride FencesFront, FencesBack, ElevExt, ElevExt, ElevExt, ElevExt
+    #AddWall Shaft%3%LeftE, FencesFront, 0, -6.8 + %4%, -2 + %5%, -6.8 + %4%, 2 + %5%, 4.5, 4.5, 0, 0, 2, 1, False
+    #TextureOverride FencesFront, FencesBack, ElevExt, ElevExt, ElevExt, ElevExt
+    #AddWall Shaft%3%FrontE, FencesFront, 0, -6.8 + %4%, -2 + %5%, -4.8 + %4%, -2 + %5%, 4.5, 4.5, 0, 0, 0, 0, False
+    #WallOrientation = right
+    #DrawWalls = true, true, false, false, true, false
+    #TextureOverride FencesBack, FencesFront, ElevExt, ElevExt, ElevExt, ElevExt
+    #AddWall Shaft%3%BackE, FencesFront, 0, -6.8 + %4%, 2 + %5%, -4.8 + %4%, 2 + %5%, 4.5, 4.5, 0, 0, 0, 0, False
+#<EndFloor>
+
+#Boarding for door trim installation
+#<Floors -2 to 33>
+    #Set 3 = 5#Shaft number
+    #Set 4 = 65#Shaft center X-axis
+    #Set 5 = 4.5#Boarding center Z-axis
+
+    #WallOrientation = left
+    #DrawWalls = true, true, false, false, true, false
+    #AddWall Shaft%3%LeftE, Boarding, 0.2, -7.5 + %4%, -3.5 + %5%, -7.5 + %4%, 3.5 + %5%, 10, 10, 0, 0, 0, 0, False
+    #AddWall Shaft%3%FrontE, Boarding, 0.2, -7.5 + %4%, -3.5 + %5%, -5 + %4%, -3.5 + %5%, 10, 10, 0, 0, 0, 0, False
+    #WallOrientation = right
+    #DrawWalls = true, true, false, false, true, false
+    #AddWall Shaft%3%BackE, Boarding, 0.2, -7.5 + %4%, 3.5 + %5%, -5 + %4%, 3.5 + %5%, 10, 10, 0, 0, 0, 0, False
+
+    #Doors
+    #WallOrientation = left
+    #AddDoor , , False, ServDoor, 0.2, 1, 0, -7.5 + %4%, %5%, 3, 8, 0, 1, 1
+    #AddFillerWalls Boarding, 0.2, -7.5 + %4%, %5%, 3, 8, 0, false, 0, 0
+#<EndFloors>

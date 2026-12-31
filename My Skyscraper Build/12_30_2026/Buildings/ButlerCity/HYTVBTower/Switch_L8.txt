@@ -1,0 +1,57 @@
+#Power Switch
+AddAction L8PowerOn, Elevator 8, ChangeTexture, L8ExtInd-Off, L8ExtInd-On
+AddAction L8PowerOn, Floor 0, ChangeTexture, L8MTLEDOff, L8MTLEDOn
+AddAction L8PowerOn, Floors -2 to 22, ChangeTexture, L8ExtInd-Off, L8ExtInd-On
+AddAction L8PowerOn, Floor 35, ChangeTexture, L8MTLEDOff, L8MTLEDOn
+AddAction L8PowerOn, Elevator 8, Run
+AddAction L8PowerOff, Elevator 8, ChangeTexture, L8ExtInd-On, L8ExtInd-Off
+AddAction L8PowerOff, Floor 0, ChangeTexture, L8MTLEDOn, L8MTLEDOff
+AddAction L8PowerOff, Floors -2 to 22, ChangeTexture, L8ExtInd-On, L8ExtInd-Off
+AddAction L8PowerOff, Floor 35, ChangeTexture, L8MTLEDOn, L8MTLEDOff
+AddAction L8PowerOff, Elevator 8, Stop
+
+#Inspection Service
+AddSound L8Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 5, (floor(1).Altitude) + 10, 14, false
+AddSound L8Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 5, (floor(4).Altitude) + 10, 14, false
+AddSound L8Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 5, (floor(8).Altitude) + 10, 14, false
+AddSound L8Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 5, (floor(11).Altitude) + 10, 14, false
+AddSound L8Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 5, (floor(18).Altitude) + 10, 14, false
+AddSound L8Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 5, (floor(33).Altitude) + 10, 14, false
+
+AddAction L8InspOn, Elevator 8, ChangeTexture, L8IntInd-On, L8Ind-Insp
+AddAction L8InspOn, Floor 0, ChangeTexture, L8DInd-InspOff, L8DInd-InspOn
+AddAction L8InspOn, Floors -2 to 22, ChangeTexture, L8IntInd-On, L8Ind-Insp
+AddAction L8InspOn, Floor 35, ChangeTexture, L8DInd-InspOff, L8DInd-InspOn
+AddAction L8InspOn, Elevator 8, InsOn
+AddAction L8InspOn, Global, PlaySound, L8Insp, false
+AddAction L8InspOff, Elevator 8, ChangeTexture, L8Ind-Insp, L8IntInd-On
+AddAction L8InspOff, Floor 0, ChangeTexture, L8DInd-InspOn, L8DInd-InspOff
+AddAction L8InspOff, Floors -2 to 22, ChangeTexture, L8Ind-Insp, L8IntInd-On
+AddAction L8InspOff, Floor 35, ChangeTexture, L8DInd-InspOn, L8DInd-InspOff
+AddAction L8InspOff, Elevator 8, InsOff
+AddAction L8InspOff, Global, StopSound, L8Insp
+
+#Independant Service
+AddAction L8IndeOn, Elevator 8, ChangeTexture, L8IntInd-On, L8Ind-Insp
+AddAction L8IndeOn, Floor 0, ChangeTexture, L8DInd-InspOff, L8DInd-InspOn
+AddAction L8IndeOn, Floors -2 to 22, ChangeTexture, L8IntInd-On, L8Ind-Insp
+AddAction L8IndeOn, Floor 35, ChangeTexture, L8DInd-InspOff, L8DInd-InspOn
+AddAction L8IndeOn, Elevator 8, IndOn
+AddAction L8IndeOff, Elevator 8, ChangeTexture, L8Ind-Insp, L8IntInd-On
+AddAction L8IndeOff, Floor 0, ChangeTexture, L8DInd-InspOn, L8DInd-InspOff
+AddAction L8IndeOff, Floors -2 to 22, ChangeTexture, L8Ind-Insp, L8IntInd-On
+AddAction L8IndeOff, Floor 35, ChangeTexture, L8DInd-InspOn, L8DInd-InspOff
+AddAction L8IndeOff, Elevator 8, IndOff
+
+#Fan switches
+AddAction L8FanOn, Elevator 8, FanOn
+AddAction L8FanOff, Elevator 8, FanOff
+
+#Intercom
+AddAction L8InteOn, Floor 0, ChangeTexture, L8DInd-AlarmOff, L8DInd-AlarmOn
+AddAction L8InteOn, Floor 35, ChangeTexture, L8DInd-AlarmOff, L8DInd-AlarmOn
+AddAction L8InteResp, Elevator 8, PlaySound: L8Intercom, false
+#AddAction L8InteResp, Elevator 8, ChangeTexture, M-IntercomIndL8Off, M-IntercomIndL8On
+AddAction L8InteOff, Floor 0, ChangeTexture, L8DInd-AlarmOn, L8DInd-AlarmOff
+AddAction L8InteOff, Floor 35, ChangeTexture, L8DInd-AlarmOn, L8DInd-AlarmOff
+#AddAction L8InteOff, Elevator 8, ChangeTexture, M-IntercomIndL8On, M-IntercomIndL8Off

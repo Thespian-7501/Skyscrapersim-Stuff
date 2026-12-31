@@ -1,0 +1,55 @@
+#Power Switch
+AddAction L18PowerOn, Elevator 18, ChangeTexture, L18M-indOff, L18M-indOn
+AddAction L18PowerOn, Floors -2 to 35, ChangeTexture, L18MTLEDOff, L18MTLEDOn
+AddAction L18PowerOn, Elevator 18, Run
+AddAction L18PowerOff, Elevator 18, ChangeTexture, L18M-indOn, L18M-indOff
+AddAction L18PowerOff, Floors -2 to 35, ChangeTexture, L18MTLEDOn, L18MTLEDOff
+AddAction L18PowerOff, Elevator 18, Stop
+
+#Inspection Service
+#AddSound L18Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 65, (floor(0).Altitude) + 10, 4.5, false
+#AddSound L18Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 65, (floor(4).Altitude) + 10, 4.5, false
+#AddSound L18Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 65, (floor(8).Altitude) + 10, 4.5, false
+#AddSound L18Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 65, (floor(12).Altitude) + 10, 4.5, false
+#AddSound L18Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 65, (floor(16).Altitude) + 10, 4.5, false
+#AddSound L18Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 65, (floor(20).Altitude) + 10, 4.5, false
+#AddSound L18Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 65, (floor(24).Altitude) + 10, 4.5, false
+#AddSound L18Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 65, (floor(28).Altitude) + 10, 4.5, false
+#AddSound L18Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, 65, (floor(32).Altitude) + 10, 4.5, false
+
+AddAction L18InspOn, Floors -2 to 35, ChangeTexture, L18DInd-InspOff, L18DInd-InspOn
+AddAction L18InspOn, Elevator 18, InsOn
+#AddAction L18InspOn, Global, PlaySound, L18Insp, false
+AddAction L18InspOff, Floors -2 to 35, ChangeTexture, L18DInd-InspOn, L18DInd-InspOff
+AddAction L18InspOff, Elevator 18, InsOff
+#AddAction L18InspOff, Global, StopSound, L18Insp
+
+#Independant Service
+AddAction L18IndeOn, Floors -2 to 35, ChangeTexture, L18DInd-InspOff, L18DInd-InspOn
+AddAction L18IndeOn, Elevator 18, IndOn
+AddAction L18IndeOff, Floors -2 to 35, ChangeTexture, L18DInd-InspOn, L18DInd-InspOff
+AddAction L18IndeOff, Elevator 18, IndOff
+
+#Fan switches
+AddAction L18FanOn, Elevator 18, FanOn
+AddAction L18FanOff, Elevator 18, FanOff
+
+#Fireman's switch
+AddAction L18FireOn1, Elevator 18, fire1on
+AddAction L18FireOn1, Floor 0, ChangeTexture, L18DInd-FireOff, L18DInd-FireOn
+AddAction L18FireOn1, Floor 35, ChangeTexture, L18DInd-FireOff, L18DInd-FireOn
+AddAction L18FireOn2, Elevator 18, fire2on
+AddAction L18FireOff, Elevator 18, fire2off
+AddAction L18FireOff, Elevator 18, fire1off
+AddAction L18FireOff, Elevator 18, close
+AddAction L18FireOff, Floor 0, ChangeTexture, L18DInd-FireOn, L18DInd-FireOff
+AddAction L18FireOff, Floor 35, ChangeTexture, L18DInd-FireOn, L18DInd-FireOff
+
+#Intercom
+AddAction L18InteOn, Floor 0, ChangeTexture, L18DInd-AlarmOff, L18DInd-AlarmOn
+AddAction L18InteOn, Floor 35, ChangeTexture, L18DInd-AlarmOff, L18DInd-AlarmOn
+AddAction L18InteResp, Elevator 18, PlaySound: L18Intercom, false
+#AddAction L18InteResp, Elevator 18, ChangeTexture, M-IntercomIndL18Off, M-IntercomIndL18On
+AddAction L18InteOff, Floor 0, ChangeTexture, L18DInd-AlarmOn, L18DInd-AlarmOff
+AddAction L18InteOff, Floor 35, ChangeTexture, L18DInd-AlarmOn, L18DInd-AlarmOff
+#AddAction L18InteOff, Elevator 18, ChangeTexture, M-IntercomIndL18On, M-IntercomIndL18Off

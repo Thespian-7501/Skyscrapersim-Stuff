@@ -1,0 +1,32 @@
+#Power Switch
+AddAction L17PowerOn, Elevator 17, ChangeTexture, L17M-indOff, L17M-indOn
+AddAction L17PowerOn, Floors -2 to 35, ChangeTexture, L17MTLEDOff, L17MTLEDOn
+AddAction L17PowerOn, Elevator 17, Run
+AddAction L17PowerOff, Elevator 17, ChangeTexture, L17M-indOn, L17M-indOff
+AddAction L17PowerOff, Floors -2 to 35, ChangeTexture, L17MTLEDOn, L17MTLEDOff
+AddAction L17PowerOff, Elevator 17, Stop
+
+#Inspection Service
+AddAction L17InspOn, Floors -2 to 35, ChangeTexture, L17DInd-InspOff, L17DInd-InspOn
+AddAction L17InspOn, Elevator 17, InsOn
+AddAction L17InspOff, Floors -2 to 35, ChangeTexture, L17DInd-InspOn, L17DInd-InspOff
+AddAction L17InspOff, Elevator 17, InsOff
+
+#Independant Service
+AddAction L17IndeOn, Floors -2 to 35, ChangeTexture, L17DInd-InspOff, L17DInd-InspOn
+AddAction L17IndeOn, Elevator 17, IndOn
+AddAction L17IndeOff, Floors -2 to 35, ChangeTexture, L17DInd-InspOn, L17DInd-InspOff
+AddAction L17IndeOff, Elevator 17, IndOff
+
+#Fan switches
+AddAction L17FanOn, Elevator 17, FanOn
+AddAction L17FanOff, Elevator 17, FanOff
+
+#Intercom
+AddAction L17InteOn, Floor 0, ChangeTexture, L17DInd-AlarmOff, L17DInd-AlarmOn
+AddAction L17InteOn, Floor 35, ChangeTexture, L17DInd-AlarmOff, L17DInd-AlarmOn
+AddAction L17InteResp, Elevator 17, PlaySound: L17Intercom, false
+#AddAction L17InteResp, Elevator 17, ChangeTexture, M-IntercomIndL17Off, M-IntercomIndL17On
+AddAction L17InteOff, Floor 0, ChangeTexture, L17DInd-AlarmOn, L17DInd-AlarmOff
+AddAction L17InteOff, Floor 35, ChangeTexture, L17DInd-AlarmOn, L17DInd-AlarmOff
+#AddAction L17InteOff, Elevator 17, ChangeTexture, M-IntercomIndL17On, M-IntercomIndL17Off

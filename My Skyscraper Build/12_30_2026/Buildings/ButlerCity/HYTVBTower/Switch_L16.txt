@@ -1,0 +1,65 @@
+#Power Switch
+AddAction L16PowerOn, Elevator 16, ChangeTexture, L16ExtInd-Off, L16ExtInd-On
+AddAction L16PowerOn, Floor 0, ChangeTexture, L16MTLEDOff, L16MTLEDOn
+AddAction L16PowerOn, Floors -2 to 33, ChangeTexture, L16ExtInd-Off, L16ExtInd-On
+AddAction L16PowerOn, Floor 32, ChangeTexture, L16MTLEDOff, L16MTLEDOn
+AddAction L16PowerOn, Floor 35, ChangeTexture, L16MTLEDOff, L16MTLEDOn
+AddAction L16PowerOn, Elevator 16, Run
+AddAction L16PowerOff, Elevator 16, ChangeTexture, L16ExtInd-On, L16ExtInd-Off
+AddAction L16PowerOff, Floor 0, ChangeTexture, L16MTLEDOn, L16MTLEDOff
+AddAction L16PowerOff, Floors -2 to 33, ChangeTexture, L16ExtInd-On, L16ExtInd-Off
+AddAction L16PowerOff, Floor 32, ChangeTexture, L16MTLEDOn, L16MTLEDOff
+AddAction L16PowerOff, Floor 35, ChangeTexture, L16MTLEDOn, L16MTLEDOff
+AddAction L16PowerOff, Elevator 16, Stop
+
+#Inspection Service
+#AddSound L16Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, -25, (floor(0).Altitude) + 10, 14, false
+#AddSound L16Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, -25, (floor(4).Altitude) + 10, 14, false
+#AddSound L16Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, -25, (floor(8).Altitude) + 10, 14, false
+#AddSound L16Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, -25, (floor(11).Altitude) + 10, 14, false
+#AddSound L16Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, -25, (floor(28).Altitude) + 10, 14, false
+#AddSound L16Insp, HYTVBTowerFloorSound/HGlobelOutOfService.wav, -25, (floor(32).Altitude) + 10, 14, false
+
+AddAction L16InspOn, Elevator 16, ChangeTexture, L16IntInd-On, L16Ind-Insp
+AddAction L16InspOn, Floor 0, ChangeTexture, L16DInd-InspOff, L16DInd-InspOn
+AddAction L16InspOn, Floor 32, ChangeTexture, L16DInd-InspOff, L16DInd-InspOn
+AddAction L16InspOn, Floors -2 to 33, ChangeTexture, L16IntInd-On, L16Ind-Insp
+AddAction L16InspOn, Floor 32, ChangeTexture, L16DInd-InspOff, L16DInd-InspOn
+AddAction L16InspOn, Floor 35, ChangeTexture, L16DInd-InspOff, L16DInd-InspOn
+AddAction L16InspOn, Elevator 16, InsOn
+#AddAction L16InspOn, Global, PlaySound, L16Insp, false
+AddAction L16InspOff, Elevator 16, ChangeTexture, L16Ind-Insp, L16IntInd-On
+AddAction L16InspOff, Floor 0, ChangeTexture, L16DInd-InspOn, L16DInd-InspOff
+AddAction L16InspOff, Floor 32, ChangeTexture, L16DInd-InspOn, L16DInd-InspOff
+AddAction L16InspOff, Floors -2 to 33, ChangeTexture, L16Ind-Insp, L16IntInd-On
+AddAction L16InspOff, Floor 32, ChangeTexture, L16DInd-InspOn, L16DInd-InspOff
+AddAction L16InspOff, Floor 35, ChangeTexture, L16DInd-InspOn, L16DInd-InspOff
+AddAction L16InspOff, Elevator 16, InsOff
+#AddAction L16InspOff, Global, StopSound, L16Insp
+
+#Independant Service
+AddAction L16IndeOn, Elevator 16, ChangeTexture, L16IntInd-On, L16Ind-Insp
+AddAction L16IndeOn, Floor 0, ChangeTexture, L16DInd-InspOff, L16DInd-InspOn
+AddAction L16IndeOn, Floors -2 to 33, ChangeTexture, L16IntInd-On, L16Ind-Insp
+AddAction L16IndeOn, Floor 32, ChangeTexture, L16DInd-InspOff, L16DInd-InspOn
+AddAction L16IndeOn, Floor 35, ChangeTexture, L16DInd-InspOff, L16DInd-InspOn
+AddAction L16IndeOn, Elevator 16, IndOn
+AddAction L16IndeOff, Elevator 16, ChangeTexture, L16Ind-Insp, L16IntInd-On
+AddAction L16IndeOff, Floor 0, ChangeTexture, L16DInd-InspOn, L16DInd-InspOff
+AddAction L16IndeOff, Floors -2 to 33, ChangeTexture, L16Ind-Insp, L16IntInd-On
+AddAction L16IndeOff, Floor 32, ChangeTexture, L16DInd-InspOn, L16DInd-InspOff
+AddAction L16IndeOff, Floor 35, ChangeTexture, L16DInd-InspOn, L16DInd-InspOff
+AddAction L16IndeOff, Elevator 16, IndOff
+
+#Fan switches
+AddAction L16FanOn, Elevator 16, FanOn
+AddAction L16FanOff, Elevator 16, FanOff
+
+#Intercom
+AddAction L16InteOn, Floor 0, ChangeTexture, L16DInd-AlarmOff, L16DInd-AlarmOn
+AddAction L16InteOn, Floor 35, ChangeTexture, L16DInd-AlarmOff, L16DInd-AlarmOn
+AddAction L16InteResp, Elevator 16, PlaySound: L16Intercom, false
+#AddAction L16InteResp, Elevator 16, ChangeTexture, M-IntercomIndL16Off, M-IntercomIndL16On
+AddAction L16InteOff, Floor 0, ChangeTexture, L16DInd-AlarmOn, L16DInd-AlarmOff
+AddAction L16InteOff, Floor 35, ChangeTexture, L16DInd-AlarmOn, L16DInd-AlarmOff
+#AddAction L16InteOff, Elevator 16, ChangeTexture, M-IntercomIndL16On, M-IntercomIndL16Off
