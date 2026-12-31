@@ -1,0 +1,524 @@
+#Pyramid Plaza Landscape (Divided Code Base)
+#(c) 2025, Skyscraper Simulator Showcase
+
+#Copyright Information
+	#Please do not redistrubute the building file without my prior permission.
+	#If you want to record a video of the building, please give me credit.
+
+	#Note: This is all fictitious and imaginary.
+
+#Building Information
+<Globals>
+    Version = Milestone 1
+<EndGlobals>
+
+<Textures>
+#Concrete
+Load data/walkway.jpg, Walkway, 0.03125, 0.03125
+
+<EndTextures>
+
+<Floor -1>
+    ID = B
+    Name = B
+    Type = Basement
+    Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloor>
+
+<Floor -2>
+    ID = SB
+    Name = SB
+    Type = Basement
+    Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloor>
+
+<Floor -3>
+    ID = LSB
+    Name = LSB
+    Type = Basement
+    Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloor>
+
+<Floor 0>
+    ID = L
+    Name = Main Lobby Level
+    Type = Lobby
+    Height = 10.5
+    InterfloorHeight = 2.5
+    Altitude = 0
+	Group = 0 - 16
+<EndFloor>
+
+
+<Floor 0>
+DrawWalls = true, true, true, true, true, true
+AddFloor Sidewalk101, Walkway, 0, -60, -330, 60, -300, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk102, Walkway, 0, -330, -350, 330, -330, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk103, Walkway, 0, -60, 300, 60, 330, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk104, Walkway, 0, -330, 330, 330, 350, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk105, Walkway, 0, 300, -60, 330, 60, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk106, Walkway, 0, 330, -350, 350, 350, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk107, Walkway, 0, -330, -60, -300, 60, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk108, Walkway, 0, -350, -350, -330, 350, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk109, Walkway, 0, 350, -15, 360, 15, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk110, Walkway, 0, -360, -15, -350, 15, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+#Trees
+#SE
+Drawwalls = true, true, false, false, false, false
+AddWall palm1A, datepalm_Trunk, 0.5, 80 - 0.75, -315 - 0.75, 80 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm1B, datepalm_Trunk, 0.5, 80 - 0.75, -315 + 0.75, 80 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm1A, datepalm_Leaves, 0.5, 80 - 10, -315 - 10, 80 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm1B, datepalm_Leaves, 0.5, 80 - 10, -315 + 10, 80 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm1, CirclePlanter1, 0, 80 - 2.5, -315 - 2.5, 80 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm2A, datepalm_Trunk, 0.5, 120 - 0.75, -315 - 0.75, 120 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm2B, datepalm_Trunk, 0.5, 120 - 0.75, -315 + 0.75, 120 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm2A, datepalm_Leaves, 0.5, 120 - 10, -315 - 10, 120 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm2B, datepalm_Leaves, 0.5, 120 - 10, -315 + 10, 120 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm2, CirclePlanter1, 0, 120 - 2.5, -315 - 2.5, 120 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm3A, datepalm_Trunk, 0.5, 160 - 0.75, -315 - 0.75, 160 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm3B, datepalm_Trunk, 0.5, 160 - 0.75, -315 + 0.75, 160 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm3A, datepalm_Leaves, 0.5, 160 - 10, -315 - 10, 160 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm3B, datepalm_Leaves, 0.5, 160 - 10, -315 + 10, 160 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm3, CirclePlanter1, 0, 160 - 2.5, -315 - 2.5, 160 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm4A, datepalm_Trunk, 0.5, 200 - 0.75, -315 - 0.75, 200 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm4B, datepalm_Trunk, 0.5, 200 - 0.75, -315 + 0.75, 200 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm4A, datepalm_Leaves, 0.5, 200 - 10, -315 - 10, 200 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm4B, datepalm_Leaves, 0.5, 200 - 10, -315 + 10, 200 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm4, CirclePlanter1, 0, 200 - 2.5, -315 - 2.5, 200 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm5A, datepalm_Trunk, 0.5, 240 - 0.75, -315 - 0.75, 240 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm5B, datepalm_Trunk, 0.5, 240 - 0.75, -315 + 0.75, 240 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm5A, datepalm_Leaves, 0.5, 240 - 10, -315 - 10, 240 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm5B, datepalm_Leaves, 0.5, 240 - 10, -315 + 10, 240 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm5, CirclePlanter1, 0, 240 - 2.5, -315 - 2.5, 240 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm6A, datepalm_Trunk, 0.5, 280 - 0.75, -315 - 0.75, 280 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm6B, datepalm_Trunk, 0.5, 280 - 0.75, -315 + 0.75, 280 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm6A, datepalm_Leaves, 0.5, 280 - 10, -315 - 10, 280 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm6B, datepalm_Leaves, 0.5, 280 - 10, -315 + 10, 280 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm6, CirclePlanter1, 0, 280 - 2.5, -315 - 2.5, 280 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall PalmTree7A, coconutpalmtall, 0, 305 - 5, -305 - 5, 305 + 5 , -305 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree7B, coconutpalmtall, 0, 305 - 5, -305 + 5, 305 + 5 , -305 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree8A, coconutpalmtall, 0, 315 - 5, -315 - 5, 315 + 5 , -315 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree8B, coconutpalmtall, 0, 315 - 5, -315 + 5, 315 + 5 , -315 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree9A, coconutpalmtall, 0, 325 - 5, -325 - 5, 325 + 5 , -325 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree9B, coconutpalmtall, 0, 325 - 5, -325 + 5, 325 + 5 , -325 - 5, 32, 32, 2, 2, 1, 1, true
+
+AddWall palm7A, datepalm_Trunk, 0.5, 315 - 0.75, -80 - 0.75, 315 + 0.75, -80 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm7B, datepalm_Trunk, 0.5, 315 - 0.75, -80 + 0.75, 315 + 0.75, -80 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm7A, datepalm_Leaves, 0.5, 315 - 10, -80 - 10, 315 + 10 , -80 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm7B, datepalm_Leaves, 0.5, 315 - 10, -80 + 10, 315 + 10 , -80 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm7, CirclePlanter1, 0, 315 - 2.5, -80 - 2.5, 315 + 2.5 , -80 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm8A, datepalm_Trunk, 0.5, 315 - 0.75, -120 - 0.75, 315 + 0.75, -120 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm8B, datepalm_Trunk, 0.5, 315 - 0.75, -120 + 0.75, 315 + 0.75, -120 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm8A, datepalm_Leaves, 0.5, 315 - 10, -120 - 10, 315 + 10 , -120 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm8B, datepalm_Leaves, 0.5, 315 - 10, -120 + 10, 315 + 10 , -120 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm8, CirclePlanter1, 0, 315 - 2.5, -120 - 2.5, 315 + 2.5 , -120 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm9A, datepalm_Trunk, 0.5, 315 - 0.75, -160 - 0.75, 315 + 0.75, -160 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm9B, datepalm_Trunk, 0.5, 315 - 0.75, -160 + 0.75, 315 + 0.75, -160 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm9A, datepalm_Leaves, 0.5, 315 - 10, -160 - 10, 315 + 10 , -160 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm9B, datepalm_Leaves, 0.5, 315 - 10, -160 + 10, 315 + 10 , -160 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm9, CirclePlanter1, 0, 315 - 2.5, -160 - 2.5, 315 + 2.5 , -160 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm10A, datepalm_Trunk, 0.5, 315 - 0.75, -200 - 0.75, 315 + 0.75, -200 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm10B, datepalm_Trunk, 0.5, 315 - 0.75, -200 + 0.75, 315 + 0.75, -200 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm10A, datepalm_Leaves, 0.5, 315 - 10, -200 - 10, 315 + 10 , -200 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm10B, datepalm_Leaves, 0.5, 315 - 10, -200 + 10, 315 + 10 , -200 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm10, CirclePlanter1, 0, 315 - 2.5, -200 - 2.5, 315 + 2.5 , -200 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm11A, datepalm_Trunk, 0.5, 315 - 0.75, -240 - 0.75, 315 + 0.75, -240 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm11B, datepalm_Trunk, 0.5, 315 - 0.75, -240 + 0.75, 315 + 0.75, -240 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm11A, datepalm_Leaves, 0.5, 315 - 10, -240 - 10, 315 + 10 , -240 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm11B, datepalm_Leaves, 0.5, 315 - 10, -240 + 10, 315 + 10 , -240 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm11, CirclePlanter1, 0, 315 - 2.5, -240 - 2.5, 315 + 2.5 , -240 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm12A, datepalm_Trunk, 0.5, 315 - 0.75, -280 - 0.75, 315 + 0.75, -280 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm12B, datepalm_Trunk, 0.5, 315 - 0.75, -280 + 0.75, 315 + 0.75, -280 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm12A, datepalm_Leaves, 0.5, 315 - 10, -280 - 10, 315 + 10 , -280 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm12B, datepalm_Leaves, 0.5, 315 - 10, -280 + 10, 315 + 10 , -280 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm12, CirclePlanter1, 0, 315 - 2.5, -280 - 2.5, 315 + 2.5 , -280 + 2.5, 2.55, 2.55, 1, 1, True
+
+#NE
+AddWall palm1A, datepalm_Trunk, 0.5, 80 - 0.75, 315 - 0.75, 80 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm1B, datepalm_Trunk, 0.5, 80 - 0.75, 315 + 0.75, 80 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm1A, datepalm_Leaves, 0.5, 80 - 10, 315 - 10, 80 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm1B, datepalm_Leaves, 0.5, 80 - 10, 315 + 10, 80 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm1, CirclePlanter1, 0, 80 - 2.5, 315 - 2.5, 80 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm2A, datepalm_Trunk, 0.5, 120 - 0.75, 315 - 0.75, 120 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm2B, datepalm_Trunk, 0.5, 120 - 0.75, 315 + 0.75, 120 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm2A, datepalm_Leaves, 0.5, 120 - 10, 315 - 10, 120 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm2B, datepalm_Leaves, 0.5, 120 - 10, 315 + 10, 120 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm2, CirclePlanter1, 0, 120 - 2.5, 315 - 2.5, 120 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm3A, datepalm_Trunk, 0.5, 160 - 0.75, 315 - 0.75, 160 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm3B, datepalm_Trunk, 0.5, 160 - 0.75, 315 + 0.75, 160 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm3A, datepalm_Leaves, 0.5, 160 - 10, 315 - 10, 160 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm3B, datepalm_Leaves, 0.5, 160 - 10, 315 + 10, 160 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm3, CirclePlanter1, 0, 160 - 2.5, 315 - 2.5, 160 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm4A, datepalm_Trunk, 0.5, 200 - 0.75, 315 - 0.75, 200 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm4B, datepalm_Trunk, 0.5, 200 - 0.75, 315 + 0.75, 200 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm4A, datepalm_Leaves, 0.5, 200 - 10, 315 - 10, 200 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm4B, datepalm_Leaves, 0.5, 200 - 10, 315 + 10, 200 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm4, CirclePlanter1, 0, 200 - 2.5, 315 - 2.5, 200 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm5A, datepalm_Trunk, 0.5, 240 - 0.75, 315 - 0.75, 240 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm5B, datepalm_Trunk, 0.5, 240 - 0.75, 315 + 0.75, 240 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm5A, datepalm_Leaves, 0.5, 240 - 10, 315 - 10, 240 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm5B, datepalm_Leaves, 0.5, 240 - 10, 315 + 10, 240 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm5, CirclePlanter1, 0, 240 - 2.5, 315 - 2.5, 240 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm6A, datepalm_Trunk, 0.5, 280 - 0.75, 315 - 0.75, 280 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm6B, datepalm_Trunk, 0.5, 280 - 0.75, 315 + 0.75, 280 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm6A, datepalm_Leaves, 0.5, 280 - 10, 315 - 10, 280 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm6B, datepalm_Leaves, 0.5, 280 - 10, 315 + 10, 280 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm6, CirclePlanter1, 0, 280 - 2.5, 315 - 2.5, 280 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall PalmTree7A, coconutpalmtall, 0, 305 - 5, 305 - 5, 305 + 5 , 305 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree7B, coconutpalmtall, 0, 305 - 5, 305 + 5, 305 + 5 , 305 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree8A, coconutpalmtall, 0, 315 - 5, 315 - 5, 315 + 5 , 315 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree8B, coconutpalmtall, 0, 315 - 5, 315 + 5, 315 + 5 , 315 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree9A, coconutpalmtall, 0, 325 - 5, 325 - 5, 325 + 5 , 325 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree9B, coconutpalmtall, 0, 325 - 5, 325 + 5, 325 + 5 , 325 - 5, 32, 32, 2, 2, 1, 1, true
+
+AddWall palm7A, datepalm_Trunk, 0.5, 315 - 0.75, 80 - 0.75, 315 + 0.75, 80 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm7B, datepalm_Trunk, 0.5, 315 - 0.75, 80 + 0.75, 315 + 0.75, 80 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm7A, datepalm_Leaves, 0.5, 315 - 10, 80 - 10, 315 + 10 , 80 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm7B, datepalm_Leaves, 0.5, 315 - 10, 80 + 10, 315 + 10 , 80 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm7, CirclePlanter1, 0, 315 - 2.5, 80 - 2.5, 315 + 2.5 , 80 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm8A, datepalm_Trunk, 0.5, 315 - 0.75, 120 - 0.75, 315 + 0.75, 120 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm8B, datepalm_Trunk, 0.5, 315 - 0.75, 120 + 0.75, 315 + 0.75, 120 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm8A, datepalm_Leaves, 0.5, 315 - 10, 120 - 10, 315 + 10 , 120 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm8B, datepalm_Leaves, 0.5, 315 - 10, 120 + 10, 315 + 10 , 120 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm8, CirclePlanter1, 0, 315 - 2.5, 120 - 2.5, 315 + 2.5 , 120 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm9A, datepalm_Trunk, 0.5, 315 - 0.75, 160 - 0.75, 315 + 0.75, 160 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm9B, datepalm_Trunk, 0.5, 315 - 0.75, 160 + 0.75, 315 + 0.75, 160 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm9A, datepalm_Leaves, 0.5, 315 - 10, 160 - 10, 315 + 10 , 160 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm9B, datepalm_Leaves, 0.5, 315 - 10, 160 + 10, 315 + 10 , 160 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm9, CirclePlanter1, 0, 315 - 2.5, 160 - 2.5, 315 + 2.5 , 160 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm10A, datepalm_Trunk, 0.5, 315 - 0.75, 200 - 0.75, 315 + 0.75, 200 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm10B, datepalm_Trunk, 0.5, 315 - 0.75, 200 + 0.75, 315 + 0.75, 200 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm10A, datepalm_Leaves, 0.5, 315 - 10, 200 - 10, 315 + 10 , 200 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm10B, datepalm_Leaves, 0.5, 315 - 10, 200 + 10, 315 + 10 , 200 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm10, CirclePlanter1, 0, 315 - 2.5, 200 - 2.5, 315 + 2.5 , 200 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm11A, datepalm_Trunk, 0.5, 315 - 0.75, 240 - 0.75, 315 + 0.75, 240 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm11B, datepalm_Trunk, 0.5, 315 - 0.75, 240 + 0.75, 315 + 0.75, 240 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm11A, datepalm_Leaves, 0.5, 315 - 10, 240 - 10, 315 + 10 , 240 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm11B, datepalm_Leaves, 0.5, 315 - 10, 240 + 10, 315 + 10 , 240 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm11, CirclePlanter1, 0, 315 - 2.5, 240 - 2.5, 315 + 2.5 , 240 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm12A, datepalm_Trunk, 0.5, 315 - 0.75, 280 - 0.75, 315 + 0.75, 280 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm12B, datepalm_Trunk, 0.5, 315 - 0.75, 280 + 0.75, 315 + 0.75, 280 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm12A, datepalm_Leaves, 0.5, 315 - 10, 280 - 10, 315 + 10 , 280 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm12B, datepalm_Leaves, 0.5, 315 - 10, 280 + 10, 315 + 10 , 280 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm12, CirclePlanter1, 0, 315 - 2.5, 280 - 2.5, 315 + 2.5 , 280 + 2.5, 2.55, 2.55, 1, 1, True
+
+#SW
+Drawwalls = true, true, false, false, false, false
+AddWall palm1A, datepalm_Trunk, 0.5, -80 - 0.75, -315 - 0.75, -80 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm1B, datepalm_Trunk, 0.5, -80 - 0.75, -315 + 0.75, -80 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm1A, datepalm_Leaves, 0.5, -80 - 10, -315 - 10, -80 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm1B, datepalm_Leaves, 0.5, -80 - 10, -315 + 10, -80 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm1, CirclePlanter1, 0, -80 - 2.5, -315 - 2.5, -80 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm2A, datepalm_Trunk, 0.5, -120 - 0.75, -315 - 0.75, -120 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm2B, datepalm_Trunk, 0.5, -120 - 0.75, -315 + 0.75, -120 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm2A, datepalm_Leaves, 0.5, -120 - 10, -315 - 10, -120 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm2B, datepalm_Leaves, 0.5, -120 - 10, -315 + 10, -120 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm2, CirclePlanter1, 0, -120 - 2.5, -315 - 2.5, -120 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm3A, datepalm_Trunk, 0.5, -160 - 0.75, -315 - 0.75, -160 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm3B, datepalm_Trunk, 0.5, -160 - 0.75, -315 + 0.75, -160 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm3A, datepalm_Leaves, 0.5, -160 - 10, -315 - 10, -160 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm3B, datepalm_Leaves, 0.5, -160 - 10, -315 + 10, -160 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm3, CirclePlanter1, 0, -160 - 2.5, -315 - 2.5, -160 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm4A, datepalm_Trunk, 0.5, -200 - 0.75, -315 - 0.75, -200 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm4B, datepalm_Trunk, 0.5, -200 - 0.75, -315 + 0.75, -200 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm4A, datepalm_Leaves, 0.5, -200 - 10, -315 - 10, -200 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm4B, datepalm_Leaves, 0.5, -200 - 10, -315 + 10, -200 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm4, CirclePlanter1, 0, -200 - 2.5, -315 - 2.5, -200 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm5A, datepalm_Trunk, 0.5, -240 - 0.75, -315 - 0.75, -240 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm5B, datepalm_Trunk, 0.5, -240 - 0.75, -315 + 0.75, -240 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm5A, datepalm_Leaves, 0.5, -240 - 10, -315 - 10, -240 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm5B, datepalm_Leaves, 0.5, -240 - 10, -315 + 10, -240 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm5, CirclePlanter1, 0, -240 - 2.5, -315 - 2.5, -240 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm6A, datepalm_Trunk, 0.5, -280 - 0.75, -315 - 0.75, -280 + 0.75, -315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm6B, datepalm_Trunk, 0.5, -280 - 0.75, -315 + 0.75, -280 + 0.75, -315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm6A, datepalm_Leaves, 0.5, -280 - 10, -315 - 10, -280 + 10 , -315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm6B, datepalm_Leaves, 0.5, -280 - 10, -315 + 10, -280 + 10 , -315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm6, CirclePlanter1, 0, -280 - 2.5, -315 - 2.5, -280 + 2.5 , -315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall PalmTree7A, coconutpalmtall, 0, -305 - 5, -305 - 5, -305 + 5 , -305 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree7B, coconutpalmtall, 0, -305 - 5, -305 + 5, -305 + 5 , -305 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree8A, coconutpalmtall, 0, -315 - 5, -315 - 5, -315 + 5 , -315 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree8B, coconutpalmtall, 0, -315 - 5, -315 + 5, -315 + 5 , -315 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree9A, coconutpalmtall, 0, -325 - 5, -325 - 5, -325 + 5 , -325 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree9B, coconutpalmtall, 0, -325 - 5, -325 + 5, -325 + 5 , -325 - 5, 32, 32, 2, 2, 1, 1, true
+
+AddWall palm7A, datepalm_Trunk, 0.5, -315 - 0.75, -80 - 0.75, -315 + 0.75, -80 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm7B, datepalm_Trunk, 0.5, -315 - 0.75, -80 + 0.75, -315 + 0.75, -80 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm7A, datepalm_Leaves, 0.5, -315 - 10, -80 - 10, -315 + 10 , -80 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm7B, datepalm_Leaves, 0.5, -315 - 10, -80 + 10, -315 + 10 , -80 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm7, CirclePlanter1, 0, -315 - 2.5, -80 - 2.5, -315 + 2.5 , -80 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm8A, datepalm_Trunk, 0.5, -315 - 0.75, -120 - 0.75, -315 + 0.75, -120 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm8B, datepalm_Trunk, 0.5, -315 - 0.75, -120 + 0.75, -315 + 0.75, -120 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm8A, datepalm_Leaves, 0.5, -315 - 10, -120 - 10, -315 + 10 , -120 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm8B, datepalm_Leaves, 0.5, -315 - 10, -120 + 10, -315 + 10 , -120 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm8, CirclePlanter1, 0, -315 - 2.5, -120 - 2.5, -315 + 2.5 , -120 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm9A, datepalm_Trunk, 0.5, -315 - 0.75, -160 - 0.75, -315 + 0.75, -160 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm9B, datepalm_Trunk, 0.5, -315 - 0.75, -160 + 0.75, -315 + 0.75, -160 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm9A, datepalm_Leaves, 0.5, -315 - 10, -160 - 10, -315 + 10 , -160 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm9B, datepalm_Leaves, 0.5, -315 - 10, -160 + 10, -315 + 10 , -160 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm9, CirclePlanter1, 0, -315 - 2.5, -160 - 2.5, -315 + 2.5 , -160 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm10A, datepalm_Trunk, 0.5, -315 - 0.75, -200 - 0.75, -315 + 0.75, -200 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm10B, datepalm_Trunk, 0.5, -315 - 0.75, -200 + 0.75, -315 + 0.75, -200 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm10A, datepalm_Leaves, 0.5, -315 - 10, -200 - 10, -315 + 10 , -200 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm10B, datepalm_Leaves, 0.5, -315 - 10, -200 + 10, -315 + 10 , -200 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm10, CirclePlanter1, 0, -315 - 2.5, -200 - 2.5, -315 + 2.5 , -200 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm11A, datepalm_Trunk, 0.5, -315 - 0.75, -240 - 0.75, -315 + 0.75, -240 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm11B, datepalm_Trunk, 0.5, -315 - 0.75, -240 + 0.75, -315 + 0.75, -240 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm11A, datepalm_Leaves, 0.5, -315 - 10, -240 - 10, -315 + 10 , -240 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm11B, datepalm_Leaves, 0.5, -315 - 10, -240 + 10, -315 + 10 , -240 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm11, CirclePlanter1, 0, -315 - 2.5, -240 - 2.5, -315 + 2.5 , -240 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm12A, datepalm_Trunk, 0.5, -315 - 0.75, -280 - 0.75, -315 + 0.75, -280 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm12B, datepalm_Trunk, 0.5, -315 - 0.75, -280 + 0.75, -315 + 0.75, -280 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm12A, datepalm_Leaves, 0.5, -315 - 10, -280 - 10, -315 + 10 , -280 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm12B, datepalm_Leaves, 0.5, -315 - 10, -280 + 10, -315 + 10 , -280 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm12, CirclePlanter1, 0, -315 - 2.5, -280 - 2.5, -315 + 2.5 , -280 + 2.5, 2.55, 2.55, 1, 1, True
+
+#NW
+AddWall palm1A, datepalm_Trunk, 0.5, -80 - 0.75, 315 - 0.75, -80 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm1B, datepalm_Trunk, 0.5, -80 - 0.75, 315 + 0.75, -80 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm1A, datepalm_Leaves, 0.5, -80 - 10, 315 - 10, -80 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm1B, datepalm_Leaves, 0.5, -80 - 10, 315 + 10, -80 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm1, CirclePlanter1, 0, -80 - 2.5, 315 - 2.5, -80 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm2A, datepalm_Trunk, 0.5, -120 - 0.75, 315 - 0.75, -120 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm2B, datepalm_Trunk, 0.5, -120 - 0.75, 315 + 0.75, -120 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm2A, datepalm_Leaves, 0.5, -120 - 10, 315 - 10, -120 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm2B, datepalm_Leaves, 0.5, -120 - 10, 315 + 10, -120 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm2, CirclePlanter1, 0, -120 - 2.5, 315 - 2.5, -120 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm3A, datepalm_Trunk, 0.5, -160 - 0.75, 315 - 0.75, -160 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm3B, datepalm_Trunk, 0.5, -160 - 0.75, 315 + 0.75, -160 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm3A, datepalm_Leaves, 0.5, -160 - 10, 315 - 10, -160 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm3B, datepalm_Leaves, 0.5, -160 - 10, 315 + 10, -160 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm3, CirclePlanter1, 0, -160 - 2.5, 315 - 2.5, -160 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm4A, datepalm_Trunk, 0.5, -200 - 0.75, 315 - 0.75, -200 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm4B, datepalm_Trunk, 0.5, -200 - 0.75, 315 + 0.75, -200 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm4A, datepalm_Leaves, 0.5, -200 - 10, 315 - 10, -200 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm4B, datepalm_Leaves, 0.5, -200 - 10, 315 + 10, -200 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm4, CirclePlanter1, 0, -200 - 2.5, 315 - 2.5, -200 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm5A, datepalm_Trunk, 0.5, -240 - 0.75, 315 - 0.75, -240 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm5B, datepalm_Trunk, 0.5, -240 - 0.75, 315 + 0.75, -240 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm5A, datepalm_Leaves, 0.5, -240 - 10, 315 - 10, -240 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm5B, datepalm_Leaves, 0.5, -240 - 10, 315 + 10, -240 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm5, CirclePlanter1, 0, -240 - 2.5, 315 - 2.5, 0240 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm6A, datepalm_Trunk, 0.5, -280 - 0.75, 315 - 0.75, -280 + 0.75, 315 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm6B, datepalm_Trunk, 0.5, -280 - 0.75, 315 + 0.75, -280 + 0.75, 315 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm6A, datepalm_Leaves, 0.5, -280 - 10, 315 - 10, -280 + 10 , 315 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm6B, datepalm_Leaves, 0.5, -280 - 10, 315 + 10, -280 + 10 , 315 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm6, CirclePlanter1, 0, -280 - 2.5, 315 - 2.5, -280 + 2.5 , 315 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall PalmTree7A, coconutpalmtall, 0, -305 - 5, 305 - 5, -305 + 5 , 305 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree7B, coconutpalmtall, 0, -305 - 5, 305 + 5, -305 + 5 , 305 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree8A, coconutpalmtall, 0, -315 - 5, 315 - 5, -315 + 5 , 315 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree8B, coconutpalmtall, 0, -315 - 5, 315 + 5, -315 + 5 , 315 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree9A, coconutpalmtall, 0, -325 - 5, 325 - 5, -325 + 5 , 325 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTree9B, coconutpalmtall, 0, -325 - 5, 325 + 5, -325 + 5 , 325 - 5, 32, 32, 2, 2, 1, 1, true
+
+AddWall palm7A, datepalm_Trunk, 0.5, -315 - 0.75, 80 - 0.75, -315 + 0.75, 80 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm7B, datepalm_Trunk, 0.5, -315 - 0.75, 80 + 0.75, -315 + 0.75, 80 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm7A, datepalm_Leaves, 0.5, -315 - 10, 80 - 10, -315 + 10 , 80 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm7B, datepalm_Leaves, 0.5, -315 - 10, 80 + 10, -315 + 10 , 80 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm7, CirclePlanter1, 0, -315 - 2.5, 80 - 2.5, -315 + 2.5 , 80 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm8A, datepalm_Trunk, 0.5, -315 - 0.75, 120 - 0.75, -315 + 0.75, 120 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm8B, datepalm_Trunk, 0.5, -315 - 0.75, 120 + 0.75, -315 + 0.75, 120 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm8A, datepalm_Leaves, 0.5, -315 - 10, 120 - 10, -315 + 10 , 120 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm8B, datepalm_Leaves, 0.5, -315 - 10, 120 + 10, -315 + 10 , 120 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm8, CirclePlanter1, 0, -315 - 2.5, 120 - 2.5, -315 + 2.5 , 120 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm9A, datepalm_Trunk, 0.5, -315 - 0.75, 160 - 0.75, -315 + 0.75, 160 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm9B, datepalm_Trunk, 0.5, -315 - 0.75, 160 + 0.75, -315 + 0.75, 160 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm9A, datepalm_Leaves, 0.5, -315 - 10, 160 - 10, -315 + 10 , 160 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm9B, datepalm_Leaves, 0.5, -315 - 10, 160 + 10, -315 + 10 , 160 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm9, CirclePlanter1, 0, -315 - 2.5, 160 - 2.5, -315 + 2.5 , 160 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm10A, datepalm_Trunk, 0.5, -315 - 0.75, 200 - 0.75, -315 + 0.75, 200 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm10B, datepalm_Trunk, 0.5, -315 - 0.75, 200 + 0.75, -315 + 0.75, 200 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm10A, datepalm_Leaves, 0.5, -315 - 10, 200 - 10, -315 + 10 , 200 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm10B, datepalm_Leaves, 0.5, -315 - 10, 200 + 10, -315 + 10 , 200 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm10, CirclePlanter1, 0, -315 - 2.5, 200 - 2.5, -315 + 2.5 , 200 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm11A, datepalm_Trunk, 0.5, -315 - 0.75, 240 - 0.75, -315 + 0.75, 240 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm11B, datepalm_Trunk, 0.5, -315 - 0.75, 240 + 0.75, -315 + 0.75, 240 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm11A, datepalm_Leaves, 0.5, -315 - 10, 240 - 10, -315 + 10 , 240 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm11B, datepalm_Leaves, 0.5, -315 - 10, 240 + 10, -315 + 10 , 240 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm11, CirclePlanter1, 0, -315 - 2.5, 240 - 2.5, -315 + 2.5 , 240 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm12A, datepalm_Trunk, 0.5, -315 - 0.75, 280 - 0.75, -315 + 0.75, 280 + 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm12B, datepalm_Trunk, 0.5, -315 - 0.75, 280 + 0.75, -315 + 0.75, 280 - 0.75, 15, 15, 2.5, 2.5, 0, 0, True
+AddWall palm12A, datepalm_Leaves, 0.5, -315 - 10, 280 - 10, -315 + 10 , 280 + 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+AddWall palm12B, datepalm_Leaves, 0.5, -315 - 10, 280 + 10, -315 + 10 , 280 - 10, 17, 17, 15 + 2.5, 15 + 2.5, 0, 0, True
+#AddFloor palm12, CirclePlanter1, 0, -315 - 2.5, 280 - 2.5, -315 + 2.5 , 280 + 2.5, 2.55, 2.55, 1, 1, True
+
+
+DrawWalls = True, True, True, True, True, True
+AddWall HedgeSE1, Hedge, 2, 61, -328, 61, -300, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE2, Hedge, 2, 60, -329, 330, -329, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE3, Hedge, 2, 329, -328, 329, -61, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE4, Hedge, 2, 300, -61, 330, -61, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE1, Hedge, 2, 61, 328, 61, 300, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE2, Hedge, 2, 60, 329, 330, 329, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE3, Hedge, 2, 329, 328, 329, 61, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE4, Hedge, 2, 300, 61, 330, 61, 4, 4, 1, 1, 0, 0, True
+
+#East Parking Garage
+AddWall PalmTree101A, Palmetto3Tall, 0, 355 - 5, 20 - 5, 355 + 5 , 20 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree101B, Palmetto3Tall, 0, 355 - 5, 20 + 5, 355 + 5 , 20 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree102A, Palmetto3Tall, 0, 355 - 5, 50 - 5, 355 + 5 , 50 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree102B, Palmetto3Tall, 0, 355 - 5, 50 + 5, 355 + 5 , 50 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree103A, Palmetto3Tall, 0, 355 - 5, 80 - 5, 355 + 5 , 80 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree103B, Palmetto3Tall, 0, 355 - 5, 80 + 5, 355 + 5 , 80 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree104A, Palmetto3Tall, 0, 355 - 5, 110 - 5, 355 + 5 , 110 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree104B, Palmetto3Tall, 0, 355 - 5, 110 + 5, 355 + 5 , 110 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree105A, Palmetto3Tall, 0, 355 - 5, 140 - 5, 355 + 5 , 140 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree105B, Palmetto3Tall, 0, 355 - 5, 140 + 5, 355 + 5 , 140 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree106A, Palmetto3Tall, 0, 355 - 5, 170 - 5, 355 + 5 , 170 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree106B, Palmetto3Tall, 0, 355 - 5, 170 + 5, 355 + 5 , 170 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree107A, Palmetto3Tall, 0, 355 - 5, 200 - 5, 355 + 5 , 200 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree107B, Palmetto3Tall, 0, 355 - 5, 200 + 5, 355 + 5 , 200 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree108A, Palmetto3Tall, 0, 355 - 5, 230 - 5, 355 + 5 , 230 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree108B, Palmetto3Tall, 0, 355 - 5, 230 + 5, 355 + 5 , 230 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree109A, Palmetto3Tall, 0, 355 - 5, 260 - 5, 355 + 5 , 260 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree109B, Palmetto3Tall, 0, 355 - 5, 260 + 5, 355 + 5 , 260 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree110A, Palmetto3Tall, 0, 355 - 5, 290 - 5, 355 + 5 , 290 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree110B, Palmetto3Tall, 0, 355 - 5, 290 + 5, 355 + 5 , 290 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree111A, Palmetto3Tall, 0, 355 - 5, -20 - 5, 355 + 5 , -20 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree111B, Palmetto3Tall, 0, 355 - 5, -20 + 5, 355 + 5 , -20 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree112A, Palmetto3Tall, 0, 355 - 5, -50 - 5, 355 + 5 , -50 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree112B, Palmetto3Tall, 0, 355 - 5, -50 + 5, 355 + 5 , -50 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree113A, Palmetto3Tall, 0, 355 - 5, -80 - 5, 355 + 5 , -80 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree113B, Palmetto3Tall, 0, 355 - 5, -80 + 5, 355 + 5 , -80 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree114A, Palmetto3Tall, 0, 355 - 5, -110 - 5, 355 + 5 , -110 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree114B, Palmetto3Tall, 0, 355 - 5, -110 + 5, 355 + 5 , -110 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree115A, Palmetto3Tall, 0, 355 - 5, -140 - 5, 355 + 5 , -140 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree115B, Palmetto3Tall, 0, 355 - 5, -140 + 5, 355 + 5 , -140 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree116A, Palmetto3Tall, 0, 355 - 5, -170 - 5, 355 + 5 , -170 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree116B, Palmetto3Tall, 0, 355 - 5, -170 + 5, 355 + 5 , -170 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree117A, Palmetto3Tall, 0, 355 - 5, -200 - 5, 355 + 5 , -200 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree117B, Palmetto3Tall, 0, 355 - 5, -200 + 5, 355 + 5 , -200 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree118A, Palmetto3Tall, 0, 355 - 5, -230 - 5, 355 + 5 , -230 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree118B, Palmetto3Tall, 0, 355 - 5, -230 + 5, 355 + 5 , -230 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree119A, Palmetto3Tall, 0, 355 - 5, -260 - 5, 355 + 5 , -260 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree119B, Palmetto3Tall, 0, 355 - 5, -260 + 5, 355 + 5 , -260 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree120A, Palmetto3Tall, 0, 355 - 5, -290 - 5, 355 + 5 , -290 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree120B, Palmetto3Tall, 0, 355 - 5, -290 + 5, 355 + 5 , -290 - 5, 40, 40, 2, 2, 1, 1, true
+
+#West Parking Garage
+AddWall PalmTree121A, Palmetto3Tall, 0, -355 - 5, 20 - 5, -355 + 5 , 20 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree121B, Palmetto3Tall, 0, -355 - 5, 20 + 5, -355 + 5 , 20 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree122A, Palmetto3Tall, 0, -355 - 5, 50 - 5, -355 + 5 , 50 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree122B, Palmetto3Tall, 0, -355 - 5, 50 + 5, -355 + 5 , 50 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree123A, Palmetto3Tall, 0, -355 - 5, 80 - 5, -355 + 5 , 80 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree123B, Palmetto3Tall, 0, -355 - 5, 80 + 5, -355 + 5 , 80 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree124A, Palmetto3Tall, 0, -355 - 5, 110 - 5, -355 + 5 , 110 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree124B, Palmetto3Tall, 0, -355 - 5, 110 + 5, -355 + 5 , 110 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree125A, Palmetto3Tall, 0, -355 - 5, 140 - 5, -355 + 5 , 140 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree125B, Palmetto3Tall, 0, -355 - 5, 140 + 5, -355 + 5 , 140 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree126A, Palmetto3Tall, 0, -355 - 5, 170 - 5, -355 + 5 , 170 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree126B, Palmetto3Tall, 0, -355 - 5, 170 + 5, -355 + 5 , 170 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree127A, Palmetto3Tall, 0, -355 - 5, 200 - 5, -355 + 5 , 200 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree127B, Palmetto3Tall, 0, -355 - 5, 200 + 5, -355 + 5 , 200 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree128A, Palmetto3Tall, 0, -355 - 5, 230 - 5, -355 + 5 , 230 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree128B, Palmetto3Tall, 0, -355 - 5, 230 + 5, -355 + 5 , 230 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree129A, Palmetto3Tall, 0, -355 - 5, 260 - 5, -355 + 5 , 260 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree129B, Palmetto3Tall, 0, -355 - 5, 260 + 5, -355 + 5 , 260 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree130A, Palmetto3Tall, 0, -355 - 5, 290 - 5, -355 + 5 , 290 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree130B, Palmetto3Tall, 0, -355 - 5, 290 + 5, -355 + 5 , 290 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree131A, Palmetto3Tall, 0, -355 - 5, -20 - 5, -355 + 5 , -20 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree131B, Palmetto3Tall, 0, -355 - 5, -20 + 5, -355 + 5 , -20 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree132A, Palmetto3Tall, 0, -355 - 5, -50 - 5, -355 + 5 , -50 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree132B, Palmetto3Tall, 0, -355 - 5, -50 + 5, -355 + 5 , -50 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree133A, Palmetto3Tall, 0, -355 - 5, -80 - 5, -355 + 5 , -80 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree133B, Palmetto3Tall, 0, -355 - 5, -80 + 5, -355 + 5 , -80 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree134A, Palmetto3Tall, 0, -355 - 5, -110 - 5, -355 + 5 , -110 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree134B, Palmetto3Tall, 0, -355 - 5, -110 + 5, -355 + 5 , -110 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree135A, Palmetto3Tall, 0, -355 - 5, -140 - 5, -355 + 5 , -140 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree135B, Palmetto3Tall, 0, -355 - 5, -140 + 5, -355 + 5 , -140 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree136A, Palmetto3Tall, 0, -355 - 5, -170 - 5, -355 + 5 , -170 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree136B, Palmetto3Tall, 0, -355 - 5, -170 + 5, -355 + 5 , -170 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree137A, Palmetto3Tall, 0, -355 - 5, -200 - 5, -355 + 5 , -200 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree137B, Palmetto3Tall, 0, -355 - 5, -200 + 5, -355 + 5 , -200 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree138A, Palmetto3Tall, 0, -355 - 5, -230 - 5, -355 + 5 , -230 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree138B, Palmetto3Tall, 0, -355 - 5, -230 + 5, -355 + 5 , -230 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree139A, Palmetto3Tall, 0, -355 - 5, -260 - 5, -355 + 5 , -260 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree139B, Palmetto3Tall, 0, -355 - 5, -260 + 5, -355 + 5 , -260 - 5, 40, 40, 2, 2, 1, 1, true
+
+AddWall PalmTree140A, Palmetto3Tall, 0, -355 - 5, -290 - 5, -355 + 5 , -290 + 5, 40, 40, 2, 2, 1, 1, true
+AddWall PalmTree140B, Palmetto3Tall, 0, -355 - 5, -290 + 5, -355 + 5 , -290 - 5, 40, 40, 2, 2, 1, 1, true
+<EndFloor>

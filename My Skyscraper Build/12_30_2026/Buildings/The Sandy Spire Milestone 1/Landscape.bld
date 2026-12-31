@@ -1,0 +1,689 @@
+#Sandy Spire Resort and Convention Center Landscape
+#(c) 2023, Skyscraper Simulator Showcase
+
+#--------------------------------------------------------------------------------------
+<Globals>
+    Name = Sandy Spire Resort and Convention Center Landscape
+    Designer = Skyscraper Simulator Showcase
+    Location = 
+    Description = 
+    Version = Milestone 1
+    HorizScale = 1
+    CameraFloor = 0
+    CameraPosition = 155, 0
+    CameraRotation = 0, 0, 0
+    Sky = night
+	Location = 25, -80
+    DateTime = 2457919 #12:00 EDT, 6/14/2017
+	#DynamicSky = RainWind              2457919
+<EndGlobals>
+
+<Textures>
+#Concrete
+Load data/EG881/cinderblocks4.JPG, Concrete1Shaft, 0.25, 0.5
+Load data/EG881/cinderblocks4.JPG, Cinderblocks, 0.25, 0.5
+Load data/EG881/cem_tr2d.jpg, Concrete1, 0.075225, 0.0625
+
+<EndTextures>
+
+#Floor Assignments
+
+<Floor -1>
+    ID = B
+    Name = B
+    Type = Basement
+    Height = 14.5
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor 0>
+    ID = L
+    Name = Ground Level
+    Type = Lobby
+    Height = 14.5
+    InterfloorHeight = 2.5
+    Altitude = -1.5
+    Group = 1
+	Group = 2
+<EndFloor>
+
+<Floor 1>
+    ID = GH
+    Name = Great Hall
+    Type = Lobby
+	Height = 10.5
+    InterfloorHeight = 2.5
+    Group = 0
+	Group = 2
+<EndFloor>
+
+<Floor 2>
+    ID = EH
+    Name = Event Halls
+    Type = Lobby
+	Height = 10.5
+    InterfloorHeight = 2.5
+    Group = 0
+	Group = 1
+<EndFloor>
+
+
+#===================================================================================================================================================================================
+#Landscape
+#===================================================================================================================================================================================
+
+AddGround Ground, Grass, -158400, -158400, 365, 158400, 0, 7920, 7920
+AddGround Ground, Grass, 355, -158400, 395, 158400, 0, 7920, 7920
+AddGround Ground, Sand, 395, -158400, 595, 158400, 0, 2, 3168
+AddGround Ground, Water, 595, -158400, 158400, 158400, 0, 7920, 7920
+#AddGround Ground, Grass, 365, 158400, 365, -158400, 0, 0, 0
+Cut Landscape, -525, -1, -300, 295, 1, 300, false, true
+#AddGround Ground, Grass, -25, -200, -15, 200, 0, 7920, 7920
+#AddGround Ground, Grass, 75, -200, 85, 200, 0, 7920, 7920
+
+
+<Floor 0>
+#ROAD
+DrawWalls = true, true, false, false, false, false
+AddFloor Road1, threelanesonerev, 0.5, -12, 280, 30, -280, 5-2.76, 5-2.76, false, true, 14, 1, true
+AddFloor Road2, threelanesone, 0.5, 32, 280, 71, -280, 5-2.76, 5-2.76, false, true, 14, 1, true
+AddFloor Road3, twolanetwo, 0.5, -12005, -360, -95, -420, 5-2.75, 5-2.75, false, false, 299, 1, true
+AddFloor Road4, twolanetwoturn, 0.5, -95, -360, -15, -420, 5-2.75, 5-2.75, false, false, 1, 1, true
+AddFloor Road5, threelanetwoturn, 0.5, -10, -280, 70, -360, 5-2.75, 5-2.75, false, false, 1, 1, true
+AddFloor Road6, threelanetwoturn, 0.5, -10, -420, 70, -500, 5-2.75, 5-2.75, false, false, -1, -1, true
+AddFloor Road7, squarex, 0.5, -15, -360, 70, -420, 5-2.75, 5-2.75, false, false, 6.5, 7, true
+AddFloor Road8, threelanetwoturn, 0.5, -10, 280, 70, 360, 5-2.75, 5-2.75, false, false, -1, -1, true
+AddFloor Road9, threelanetwoturn, 0.5, -10, 400, 70, 480, 5-2.75, 5-2.75, false, false, 1, 1, true
+AddFloor Road10, threelanesone, 0.5, -10, 360, -110, 400, 5-2.76, 5-2.76, true, false, 2, -1, true
+AddFloor Road11, squarex, 0.5, -10, 360, 70, 400, 5-2.75, 5-2.75, false, false, 6, 4, true
+AddFloor Road15, threelanesonerev, 0.5, -12, -500, 30, -1750, 5-2.76, 5-2.76, false, true, 27, 1, true
+AddFloor Road16, threelanesone, 0.5, 32, -500, 71, -1750, 5-2.76, 5-2.76, false, true, 27, 1, true
+AddFloor Road17, threelanetwoturn_dbl+spc, 0.5, -30, -1750, 80, -1830, 5-2.75, 5-2.75, false, false, -1, -1, true
+AddFloor Road18, fourlanesone, 0.5, -12005, -1835, -35, -1895, 5-2.76, 5-2.76, false, false, -298, -1, true
+AddFloor Road18, fourlanesone, 0.5, -12005, -1898, -35, -1958, 5-2.76, 5-2.76, false, false, 298, 1, true
+AddFloor Road19, squarex, 0.5, -35, -1830, 80, -1963, 5-2.75, 5-2.75, false, false, 11, 9, true
+AddFloor Road20, threelanetwoturn_dbl, 0.5, -15, -1963, 80, -2043, 5-2.75, 5-2.75, false, false, 1, 1, true
+
+AddFloor Road21, squarex, 0.5, 85, -360, 100, 360, 5-2.75, 5-2.75, false, false, 1, 72, true
+AddFloor Road22, squarex, 0.5, -40, -360, -25, 360, 5-2.75, 5-2.75, false, false, 1, 72, true
+AddFloor Road23, onelanetwoturn, 0.5, 70, -400, 220, -360, 5-2.75, 5-2.75, false, false, -1, -1, true
+AddFloor Road24, squarex, 0.5, 70, -300, 85, -240, 5-2.75, 5-2.75, false, false, 1, 6, true
+AddFloor Road25, squarex, 0.5, 70, 240, 85, 300, 5-2.75, 5-2.75, false, false, 1, 6, true
+AddFloor Road26, squarex, 0.5, -25, -300, -10, -240, 5-2.75, 5-2.75, false, false, 1, 6, true
+AddFloor Road27, squarex, 0.5, -25, 240, -10, 300, 5-2.75, 5-2.75, false, false, 1, 6, true
+AddFloor Road28, onelanetwoturn, 0.5, 70, 360, 220, 400, 5-2.75, 5-2.75, false, false, -1, -1, true
+AddFloor Road29, threelanesonerev, 0.5, -12, 480, 30, 170480, 5-2.76, 5-2.76, false, true, 2700, 1, true
+AddFloor Road30, threelanesone, 0.5, 32, 480, 71, 170480, 5-2.76, 5-2.76, false, true, 2700, 1, true
+AddFloor Road31, threelanesonerev, 0.5, -12, -172043, 30, -2043, 5-2.76, 5-2.76, false, true, 2700, 1, true
+AddFloor Road32, threelanesone, 0.5, 32, -172043, 71, -2043, 5-2.76, 5-2.76, false, true, 2700, 1, true
+
+AddFloor Road33, squarex, 0.5, -565, -355, -525, -300, 5-2.75, 5-2.75, false, false, 4, 5, true
+AddFloor Road34, squarex, 0.5, -645, -355, -605, -300, 5-2.75, 5-2.75, false, false, 4, 5, true
+AddFloor Road35, squarex, 0.5, -525, 360, -110, 400, 5-2.75, 5-2.75, false, false, 54.5, 4, true
+AddFloor Road36, squarex, 0.5, -645, 300, -525, 400, 5-2.75, 5-2.75, false, false, 14, 10, true
+AddFloor Road37, squarex, 0.5, -525, 300, -485, 360, 5-2.75, 5-2.75, false, false, 4, 6, true
+AddFloor Road38, squarex, 0.5, -525, -330, -485, -300, 5-2.75, 5-2.75, false, false, 4, 3, true
+
+AddFloor SideWalk1W, sidewalk1, 0.500, -15, -240, -10, 240, 5-2.75, 5-2.75, false, false, 0, 180/3, true
+AddFloor SideWalk2W, sidewalk1, 0.500, -25, -70, -15, 70, 5-2.75, 5-2.75, false, false, 0, 200/3, true
+AddFloor Grass1W, Grass, 0.500, -25, -240, -15, -70, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass2W, Grass, 0.500, -25, 70, -15, 240, 5-2.75, 5-2.75, false, false, 0, 0, true
+
+AddFloor SideWalk1E, sidewalk1, 0.500, 70, -240, 75, 240, 5-2.75, 5-2.75, false, false, 0, 180/3, true
+AddFloor SideWalk2E, sidewalk1, 0.500, 75, -70, 85, 70, 5-2.75, 5-2.75, false, false, 0, 200/3, true
+
+AddFloor Grass1E, Grass, 0.500, 75, -240, 85, -70, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass2E, Grass, 0.500, 75, 70, 85, 240, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk7BA, sidewalk1, 0.500, 70, -350, 85, -360, 5-2.75, 5-2.75, false, false, 3, 75, true
+AddFloor SideWalk7BB, sidewalk1, 0.500, 70, -350, 75, -300, 5-2.75, 5-2.75, false, false, 3, 75, true
+AddFloor SideWalk7BC, sidewalk1, 0.500, 70, 350, 85, 360, 5-2.75, 5-2.75, false, false, 3, 75, true
+AddFloor SideWalk7BD, sidewalk1, 0.500, 70, 300, 75, 350, 5-2.75, 5-2.75, false, false, 3, 75, true
+
+
+AddFloor SideWalk7C, sidewalk1, 0.500, 100, -360, 105, -60, 5-2.75, 5-2.75, false, false, 1, 60, true
+
+
+AddFloor SideWalk8, sidewalk1, 0.500, -12010, -355, -55, -360, 5-2.75, 5-2.75, false, false, 6000/3, 1, true
+AddFloor SideWalk9, sidewalk1, 0.500, -25, -350, -15, -360, 5-2.75, 5-2.75, false, false, 0, 0, true
+#AddFloor SideWalk10, sidewalk1, 0.500, -25, -370, -10, -1750, 5-2.75, 5-2.75, false, false, 3, 60/3, true
+AddFloor SideWalk11, sidewalk1, 0.500, 25, 60, 35, -60, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass1C, Grass, 1, 25, 280, 35, 60, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass2C, Grass, 1, 25, -60, 35, -280, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass3CA, Grass, 0.500, 105, -270, 115, -190, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass3CB, Grass, 0.500, 105, -180, 115, -60, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass4CA, Grass, 0.500, 105, 60, 115, 180, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass4CB, Grass, 0.500, 105, 190, 115, 270, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass5C, Grass, 0.500, 105, -360, 115, -330, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass6C, Grass, 0.500, 105, 330, 115, 360, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass7CA, Grass, 0.500, -55, -270, -45, -190, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass7CB, Grass, 0.500, -55, -180, -45, -130, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass7CC, Grass, 0.500, -55, -120, -45, -60, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass8CA, Grass, 0.500, -55, 60, -45, 120, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass8CB, Grass, 0.500, -55, 130, -45, 180, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass8CC, Grass, 0.500, -55, 190, -45, 270, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor Grass9C, Grass, 0.500, -55, -360, -45, -330, 5-2.75, 5-2.75, false, false, 0, 0, true
+
+AddFloor SideWalk12, sidewalk1, 0.500, 100, -60, 115, 60, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk14, sidewalk1, 0.500, 105, -330, 115, -270, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk15, sidewalk1, 0.500, 105, 270, 115, 330, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk16, sidewalk1, 0.500, 100, -360, 105, -60, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk17, sidewalk1, 0.500, 100, 60, 105, 360, 5-2.75, 5-2.75, false, false, 0, 0, true
+
+AddFloor SideWalk18, sidewalk1, 0.500, -55, -60, -40, 60, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk19, sidewalk1, 0.500, -45, -360, -40, -60, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk20, sidewalk1, 0.500, -45, 60, -40, 360, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk21, sidewalk1, 0.500, -55, -330, -45, -270, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk22, sidewalk1, 0.500, -55, 270, -45, 330, 5-2.75, 5-2.75, false, false, 0, 0, true
+
+AddFloor SideWalk23, sidewalk1, 0.500, 105, -190, 115, -180, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk24, sidewalk1, 0.500, 105, 180, 115, 190, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk25, sidewalk1, 0.500, -15, -360, -10, -300, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk26, sidewalk1, 0.500, -15, 300, -10, 360, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk27, sidewalk1, 0.500, -55, -190, -45, -180, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk28, sidewalk1, 0.500, -55, 180, -45, 190, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk29, sidewalk1, 0.500, -55, -130, -45, -120, 5-2.75, 5-2.75, false, false, 0, 0, true
+AddFloor SideWalk30, sidewalk1, 0.500, -55, 120, -45, 130, 5-2.75, 5-2.75, false, false, 0, 0, true
+
+
+DrawWalls = true, true, true, true, true, true
+CreateWallBox2 external, sig1NW, concretepillar, -17.500, -357.500, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+CreateWallBox2 external, sig1NE, concretepillar, 77.500, -357.500, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+CreateWallBox2 external, sig1SW, concretepillar, -17.500, -422.500, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+CreateWallBox2 external, sig1SE, concretepillar, 77.500, -422.500, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+
+
+CreateWallBox external, Spanwire1L, Black, -17.5, 77.5, -357.5, -422.5, 0.0625, 17.000, 1.0000000000, 1.0000000000, true, true, false, false
+CreateWallBox external, Spanwire1U, Black, -17.5, 77.5, -357.5, -422.5, 0.0625, 20.000, 1.0000000000, 1.0000000000, true, true, false, false
+
+CreateWallBox2 external, hanger1_1, lighthanger, 56.500, -357.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger1_2, lighthanger, 46.500, -357.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger1_3, lighthanger, 36.500, -357.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+CreateWallBox2 external, hanger1_4, lighthanger, 23.000, -422.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger1_5, lighthanger, 13.000, -422.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger1_6, lighthanger, 3.000, -422.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+CreateWallBox2 external, hanger1_7, lighthanger, 77.500, -380.000, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger1_8, lighthanger, 77.500, -396.000, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+CreateWallBox2 external, hanger1_9, lighthanger, -17.500, -390.000, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger1_10, lighthanger, -17.500, -406.000, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+CreateWallBox2 external, hanger1_11, lighthanger, -17.500, -370.000, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger1_12, lighthanger, -17.500, -380.000, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+
+TextureOverride greenstandard, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_1, standardframe, 56.500, -357.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride greenstandard, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_2, standardframe, 46.500, -357.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride redarrowleft, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_3, standardframe, 36.500, -357.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, redarrowleft, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_4, standardframe, 23.000, -422.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, greenstandard, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_5, standardframe, 13.000, -422.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, greenstandard, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_6, standardframe, 3.000, -422.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, standardframe, redcombo, redcombo, standardframe, standardframe
+CreateWallBox2 external, light1_7, standardframe, 77.500, -380.000, 1.000, 2.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, standardframe, redarrowright, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_8, standardframe, 77.500, -396.000, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+
+
+TextureOverride standardframe, standardframe, redcombo, comboframe, standardframe, standardframe
+CreateWallBox2 external, light1_9, standardframe, -17.5, -390.000, 1.000, 2.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, standardframe, redarrowright, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_10, standardframe, -17.5, -406.000, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+
+TextureOverride standardframe, standardframe, standardframe, redstandard, standardframe, standardframe
+CreateWallBox2 external, light1_11, standardframe, -17.5, -370.000, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, standardframe, standardframe, redcombo, standardframe, standardframe
+CreateWallBox2 external, light1_12, standardframe, -17.5, -380.000, 1.000, 2.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+
+
+DrawWalls = true, true, true, true, true, true
+CreateWallBox2 external, sig2NW, concretepillar, -17.500, 406.5, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+CreateWallBox2 external, sig2NE, concretepillar, 77.500, 406.5, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+CreateWallBox2 external, sig2SW, concretepillar, -17.500, 354.5, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+CreateWallBox2 external, sig2SE, concretepillar, 77.500, 354.5, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+
+CreateWallBox external, Spanwire2L, Black, -17.5, 77.5, 354.5, 406.5, 0.0625, 17.000, 1.0000000000, 1.0000000000, true, true, false, false
+CreateWallBox external, Spanwire2U, Black, -17.5, 77.5, 354.5, 406.5, 0.0625, 20.000, 1.0000000000, 1.0000000000, true, true, false, false
+
+CreateWallBox2 external, hanger2_1, lighthanger, 56.500, 406.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger2_2, lighthanger, 46.500, 406.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger2_3, lighthanger, 36.500, 406.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+CreateWallBox2 external, hanger2_4, lighthanger, 23.000, 354.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger2_5, lighthanger, 13.000, 354.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger2_6, lighthanger, 3.000, 354.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+CreateWallBox2 external, hanger2_7, lighthanger, -17.5, 380, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger2_8, lighthanger, -17.5, 390, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger2_9, lighthanger, 77.5, 385, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+TextureOverride greenstandard, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light2_1, standardframe, 56.500, 406.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride greenstandard, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light2_2, standardframe, 46.500, 406.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride redarrowleft, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light2_3, standardframe, 36.500, 406.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+
+TextureOverride standardframe, redarrowleft, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light2_4, standardframe, 23.000, 354.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, greenstandard, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light2_5, standardframe, 13.000, 354.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, greenstandard, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light2_6, standardframe, 3.000, 354.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+
+TextureOverride standardframe, standardframe, standardframe, redstandard, comboframetop, comboframebottom
+CreateWallBox2 external, light2_7, standardframe, -17.5, 380, 1.000,  1.200, 3, 14.000, 1.0000000000, 1.0000000000, true, true, false, true
+TextureOverride standardframe, standardframe, standardframe, redstandard, standardframe, standardframe
+CreateWallBox2 external, light2_8, standardframe, -17.5, 390, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, standardframe, standardframe, redstandard, standardframe, standardframe
+CreateWallBox2 external, light2_9, standardframe, 77.5, 385, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+
+
+
+DrawWalls = true, true, true, true, true, true
+CreateWallBox2 external, sig3NW, concretepillar, -35.500, -1828.5, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+CreateWallBox2 external, sig3NE, concretepillar, 80.500, -1828.5, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+CreateWallBox2 external, sig3SW, concretepillar, -35.500, -1963.5, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+CreateWallBox2 external, sig3SE, concretepillar, 80.500, -1963.5, 1.000, 1.000, 25.000, 0, 0.0000000000, 0.0000000000, true, true, true, true
+
+
+CreateWallBox external, Spanwire3L, Black, -35.500, 80.5, -1828.5, -1963.5, 0.0625, 17.000, 1.0000000000, 1.0000000000, true, true, false, false
+CreateWallBox external, Spanwire3U, Black, -35.500, 80.5, -1828.5, -1963.5, 0.0625, 20.000, 1.0000000000, 1.0000000000, true, true, false, false
+
+CreateWallBox2 external, hanger3_1, lighthanger, 70, -1828.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger3_2, lighthanger, 60, -1828.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger3_3, lighthanger, 50, -1828.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger3_4, lighthanger, 40, -1828.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger3_5, lighthanger, 30, -1828.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+CreateWallBox2 external, hanger3_6, lighthanger, 6, -1963.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger3_7, lighthanger, -4, -1963.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger3_8, lighthanger, -14, -1963.500, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+CreateWallBox2 external, hanger3_9, lighthanger, 80.5, -1910, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger3_10, lighthanger, 80.5, -1922, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger3_11, lighthanger, 80.5, -1934, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+CreateWallBox2 external, hanger3_12, lighthanger, 80.5, -1946, 0.250, 0.250, 3, 17.000, 0.0000000000, 0.0000000000, true, true, false, true
+
+
+TextureOverride greenstandard, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light3_1, standardframe, 70, -1828.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride greenstandard, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light3_2, standardframe, 60, -1828.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride greenstandard, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light3_3, standardframe, 50, -1828.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride redarrowleft, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light3_4, standardframe, 40, -1828.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride redarrowleft, standardframe, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light3_5, standardframe, 30, -1828.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+
+TextureOverride standardframe, greenstandard, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light3_6, standardframe, 6, -1963.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, greenstandard, standardframe, standardframe, standardframe, standardframe
+CreateWallBox2 external, light3_7, standardframe, -4, -1963.500, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride comboframeside, greencomboR, comboframe, comboframeside, comboframetop, comboframebottom
+CreateWallBox2 external, light3_8, standardframe, -14, -1963.500, 2.200, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+
+TextureOverride standardframe, standardframe, redarrowleft, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_9, standardframe, 80.5, -1910, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, standardframe, redarrowleft, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_10, standardframe, 80.5, -1922, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, standardframe, redarrowright, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_11, standardframe, 80.5, -1934, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+TextureOverride standardframe, standardframe, redarrowright, standardframe, standardframe, standardframe
+CreateWallBox2 external, light1_12, standardframe, 80.5, -1946, 1.000, 1.000, 3, 14.000, 1.0000000000, 1.0000000000, true, true, true, true
+#Trees
+DrawWalls = true, true, false, false, false, false
+TextureOverride coconutpalmtall, coconutpalmtall, coconutpalmtall, coconutpalmtall, coconutpalmtall, coconutpalmtall
+AddWall PalmTreeSE1A, coconutpalmtall, 0, 110 - 5, -75 - 5, 110 + 5 , -75 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE1B, coconutpalmtall, 0, 110 - 5, -75 + 5, 110 + 5 , -75 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE2A, coconutpalmtall, 0, 110 - 5, -95 - 5, 110 + 5 , -95 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE2B, coconutpalmtall, 0, 110 - 5, -95 + 5, 110 + 5 , -95 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE3A, coconutpalmtall, 0, 110 - 5, -115 - 5, 110 + 5 , -115 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE3B, coconutpalmtall, 0, 110 - 5, -115 + 5, 110 + 5 , -115 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE4A, coconutpalmtall, 0, 110 - 5, -135 - 5, 110 + 5 , -135 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE4B, coconutpalmtall, 0, 110 - 5, -135 + 5, 110 + 5 , -135 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE5A, coconutpalmtall, 0, 110 - 5, -155 - 5, 110 + 5 , -155 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE5B, coconutpalmtall, 0, 110 - 5, -155 + 5, 110 + 5 , -155 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE6A, coconutpalmtall, 0, 110 - 5, -175 - 5, 110 + 5 , -175 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE6B, coconutpalmtall, 0, 110 - 5, -175 + 5, 110 + 5 , -175 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE7A, coconutpalmtall, 0, 110 - 5, -195 - 5, 110 + 5 , -195 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE7B, coconutpalmtall, 0, 110 - 5, -195 + 5, 110 + 5 , -195 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE8A, coconutpalmtall, 0, 110 - 5, -215 - 5, 110 + 5 , -215 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE8B, coconutpalmtall, 0, 110 - 5, -215 + 5, 110 + 5 , -215 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE8A, coconutpalmtall, 0, 110 - 5, -235 - 5, 110 + 5 , -235 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE8B, coconutpalmtall, 0, 110 - 5, -235 + 5, 110 + 5 , -235 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE9A, coconutpalmtall, 0, 110 - 5, -255 - 5, 110 + 5 , -255 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE9B, coconutpalmtall, 0, 110 - 5, -255 + 5, 110 + 5 , -255 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE10A, coconutpalmtall, 0, 110 - 5, -335 - 5, 110 + 5 , -335 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE10B, coconutpalmtall, 0, 110 - 5, -335 + 5, 110 + 5 , -335 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE11A, coconutpalmtall, 0, 110 - 5, -355 - 5, 110 + 5 , -355 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSE11B, coconutpalmtall, 0, 110 - 5, -355 + 5, 110 + 5 , -355 - 5, 32, 32, 2, 2, 1, 1, true
+
+AddWall PalmTreeNW1A, coconutpalmtall, 0, -50 - 5, 75 - 5, -50 + 5 , 75 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW1B, coconutpalmtall, 0, -50 - 5, 75 + 5, -50 + 5 , 75 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW2A, coconutpalmtall, 0, -50 - 5, 95 - 5, -50 + 5 , 95 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW2B, coconutpalmtall, 0, -50 - 5, 95 + 5, -50 + 5 , 95 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW3A, coconutpalmtall, 0, -50 - 5, 115 - 5, -50 + 5, 115 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW3B, coconutpalmtall, 0, -50 - 5, 115 + 5, -50 + 5 , 115 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW4A, coconutpalmtall, 0, -50 - 5, 135 - 5, -50 + 5 , 135 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW4B, coconutpalmtall, 0, -50 - 5, 135 + 5, -50 + 5 , 135 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW5A, coconutpalmtall, 0, -50 - 5, 155 - 5, -50 + 5 , 155 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW5B, coconutpalmtall, 0, -50 - 5, 155 + 5, -50 + 5 , 155 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW6A, coconutpalmtall, 0, -50 - 5, 175 - 5, -50 + 5 , 175 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW6B, coconutpalmtall, 0, -50 - 5, 175 + 5, -50 + 5 , 175 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW7A, coconutpalmtall, 0, -50 - 5, 195 - 5, -50 + 5 , 195 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW7B, coconutpalmtall, 0, -50 - 5, 195 + 5, -50 + 5 , 195 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW8A, coconutpalmtall, 0, -50 - 5, 215 - 5, -50 + 5 , 215 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW8B, coconutpalmtall, 0, -50 - 5, 215 + 5, -50 + 5 , 215 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW8A, coconutpalmtall, 0, -50 - 5, 235 - 5, -50 + 5 , 235 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW8B, coconutpalmtall, 0, -50 - 5, 235 + 5, -50 + 5 , 235 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW9A, coconutpalmtall, 0, -50 - 5, 255 - 5, -50 + 5 , 255 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW9B, coconutpalmtall, 0, -50 - 5, 255 + 5, -50 + 5 , 255 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW10A, coconutpalmtall, 0, -50 - 5, 335 - 5, -50 + 5 , 335 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW10B, coconutpalmtall, 0, -50 - 5, 335 + 5, -50 + 5 , 335 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW11A, coconutpalmtall, 0, -50 - 5, 355 - 5, -50 + 5 , 355 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNW11B, coconutpalmtall, 0, -50 - 5, 355 + 5, -50 + 5 , 355 - 5, 32, 32, 2, 2, 1, 1, true
+
+AddWall PalmTreeSW1A, coconutpalmtall, 0, -50 - 5, -75 - 5, -50 + 5 , -75 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW1B, coconutpalmtall, 0, -50 - 5, -75 + 5, -50 + 5 , -75 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW2A, coconutpalmtall, 0, -50 - 5, -95 - 5, -50 + 5 , -95 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW2B, coconutpalmtall, 0, -50 - 5, -95 + 5, -50 + 5 , -95 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW3A, coconutpalmtall, 0, -50 - 5, -115 - 5, -50 + 5 , -115 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW3B, coconutpalmtall, 0, -50 - 5, -115 + 5, -50 + 5 , -115 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW4A, coconutpalmtall, 0, -50 - 5, -135 - 5, -50 + 5 , -135 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW4B, coconutpalmtall, 0, -50 - 5, -135 + 5, -50 + 5 , -135 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW5A, coconutpalmtall, 0, -50 - 5, -155 - 5, -50 + 5 , -155 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW5B, coconutpalmtall, 0, -50 - 5, -155 + 5, -50 + 5 , -155 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW6A, coconutpalmtall, 0, -50 - 5, -175 - 5, -50 + 5 , -175 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW6B, coconutpalmtall, 0, -50 - 5, -175 + 5, -50 + 5 , -175 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW7A, coconutpalmtall, 0, -50 - 5, -195 - 5, -50 + 5 , -195 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW7B, coconutpalmtall, 0, -50 - 5, -195 + 5, -50 + 5 , -195 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW8A, coconutpalmtall, 0, -50 - 5, -215 - 5, -50 + 5 , -215 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW8B, coconutpalmtall, 0, -50 - 5, -215 + 5, -50 + 5 , -215 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW8A, coconutpalmtall, 0, -50 - 5, -235 - 5, -50 + 5 , -235 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW8B, coconutpalmtall, 0, -50 - 5, -235 + 5, -50 + 5 , -235 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW9A, coconutpalmtall, 0, -50 - 5, -255 - 5, -50 + 5 , -255 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSW9B, coconutpalmtall, 0, -50 - 5, -255 + 5, -50 + 5 , -255 - 5, 32, 32, 2, 2, 1, 1, true
+
+AddWall PalmTreeNE1A, coconutpalmtall, 0, 110 - 5, 75 - 5, 110 + 5 , 75 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE1B, coconutpalmtall, 0, 110 - 5, 75 + 5, 110 + 5 , 75 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE2A, coconutpalmtall, 0, 110 - 5, 95 - 5, 110 + 5 , 95 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE2B, coconutpalmtall, 0, 110 - 5, 95 + 5, 110 + 5 , 95 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE3A, coconutpalmtall, 0, 110 - 5, 115 - 5, 110 + 5, 115 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE3B, coconutpalmtall, 0, 110 - 5, 115 + 5, 110 + 5 , 115 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE4A, coconutpalmtall, 0, 110 - 5, 135 - 5, 110 + 5 , 135 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE4B, coconutpalmtall, 0, 110 - 5, 135 + 5, 110 + 5 , 135 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE5A, coconutpalmtall, 0, 110 - 5, 155 - 5, 110 + 5 , 155 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE5B, coconutpalmtall, 0, 110 - 5, 155 + 5, 110 + 5 , 155 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE6A, coconutpalmtall, 0, 110 - 5, 175 - 5, 110 + 5 , 175 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE6B, coconutpalmtall, 0, 110 - 5, 175 + 5, 110 + 5 , 175 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE7A, coconutpalmtall, 0, 110 - 5, 195 - 5, 110 + 5 , 195 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE7B, coconutpalmtall, 0, 110 - 5, 195 + 5, 110 + 5 , 195 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE8A, coconutpalmtall, 0, 110 - 5, 215 - 5, 110 + 5 , 215 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE8B, coconutpalmtall, 0, 110 - 5, 215 + 5, 110 + 5 , 215 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE8A, coconutpalmtall, 0, 110 - 5, 235 - 5, 110 + 5 , 235 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE8B, coconutpalmtall, 0, 110 - 5, 235 + 5, 110 + 5 , 235 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE9A, coconutpalmtall, 0, 110 - 5, 255 - 5, 110 + 5 , 255 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE9B, coconutpalmtall, 0, 110 - 5, 255 + 5, 110 + 5 , 255 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE10A, coconutpalmtall, 0, 110 - 5, 335 - 5, 110 + 5 , 335 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE10B, coconutpalmtall, 0, 110 - 5, 335 + 5, 110 + 5 , 335 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE11A, coconutpalmtall, 0, 110 - 5, 355 - 5, 110 + 5 , 355 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNE11B, coconutpalmtall, 0, 110 - 5, 355 + 5, 110 + 5 , 355 - 5, 32, 32, 2, 2, 1, 1, true
+
+AddWall PalmTreeSC1A, coconutpalmtall, 0, 30 - 5, -75 - 5, 30 + 5 , -75 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC1B, coconutpalmtall, 0, 30 - 5, -75 + 5, 30 + 5 , -75 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC2A, coconutpalmtall, 0, 30 - 5, -95 - 5, 30 + 5 , -95 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC2B, coconutpalmtall, 0, 30 - 5, -95 + 5, 30 + 5 , -95 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC3A, coconutpalmtall, 0, 30 - 5, -115 - 5, 30 + 5 , -115 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC3B, coconutpalmtall, 0, 30 - 5, -115 + 5, 30 + 5 , -115 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC4A, coconutpalmtall, 0, 30 - 5, -135 - 5, 30 + 5 , -135 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC4B, coconutpalmtall, 0, 30 - 5, -135 + 5, 30 + 5 , -135 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC5A, coconutpalmtall, 0, 30 - 5, -155 - 5, 30 + 5 , -155 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC5B, coconutpalmtall, 0, 30 - 5, -155 + 5, 30 + 5 , -155 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC6A, coconutpalmtall, 0, 30 - 5, -175 - 5, 30 + 5 , -175 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC6B, coconutpalmtall, 0, 30 - 5, -175 + 5, 30 + 5 , -175 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC7A, coconutpalmtall, 0, 30 - 5, -195 - 5, 30 + 5 , -195 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC7B, coconutpalmtall, 0, 30 - 5, -195 + 5, 30 + 5 , -195 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC8A, coconutpalmtall, 0, 30 - 5, -215 - 5, 30 + 5 , -215 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC8B, coconutpalmtall, 0, 30 - 5, -215 + 5, 30 + 5 , -215 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC9A, coconutpalmtall, 0, 30 - 5, -235 - 5, 30 + 5 , -235 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC9B, coconutpalmtall, 0, 30 - 5, -235 + 5, 30 + 5 , -235 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC10A, coconutpalmtall, 0, 30 - 5, -255 - 5, 30 + 5 , -255 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC10B, coconutpalmtall, 0, 30 - 5, -255 + 5, 30 + 5 , -255 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC11A, coconutpalmtall, 0, 30 - 5, -275 - 5, 30 + 5 , -275 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeSC11B, coconutpalmtall, 0, 30 - 5, -275 + 5, 30 + 5 , -275 - 5, 32, 32, 2, 2, 1, 1, true
+
+AddWall PalmTreeNC1A, coconutpalmtall, 0, 30 - 5, 75 - 5, 30 + 5 , 75 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC1B, coconutpalmtall, 0, 30 - 5, 75 + 5, 30 + 5 , 75 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC2A, coconutpalmtall, 0, 30 - 5, 95 - 5, 30 + 5 , 95 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC2B, coconutpalmtall, 0, 30 - 5, 95 + 5, 30 + 5 , 95 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC3A, coconutpalmtall, 0, 30 - 5, 115 - 5, 30 + 5 , 115 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC3B, coconutpalmtall, 0, 30 - 5, 115 + 5, 30 + 5 , 115 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC4A, coconutpalmtall, 0, 30 - 5, 135 - 5, 30 + 5 , 135 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC4B, coconutpalmtall, 0, 30 - 5, 135 + 5, 30 + 5 , 135 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC5A, coconutpalmtall, 0, 30 - 5, 155 - 5, 30 + 5 , 155 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC5B, coconutpalmtall, 0, 30 - 5, 155 + 5, 30 + 5 , 155 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC6A, coconutpalmtall, 0, 30 - 5, 175 - 5, 30 + 5 , 175 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC6B, coconutpalmtall, 0, 30 - 5, 175 + 5, 30 + 5 , 175 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC7A, coconutpalmtall, 0, 30 - 5, 195 - 5, 30 + 5 , 195 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC7B, coconutpalmtall, 0, 30 - 5, 195 + 5, 30 + 5 , 195 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC8A, coconutpalmtall, 0, 30 - 5, 215 - 5, 30 + 5 , 215 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC8B, coconutpalmtall, 0, 30 - 5, 215 + 5, 30 + 5 , 215 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC9A, coconutpalmtall, 0, 30 - 5, 235 - 5, 30 + 5 , 235 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC9B, coconutpalmtall, 0, 30 - 5, 235 + 5, 30 + 5 , 235 - 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC10A, coconutpalmtall, 0, 30 - 5, 255 - 5, 30 + 5 , 255 + 5, 32, 32, 2, 2, 1, 1, true
+AddWall PalmTreeNC10B, coconutpalmtall, 0, 30 - 5, 255 + 5, 30 + 5 , 255 - 5, 32, 32, 2, 2, 1, 1, true
+
+AddWall PalmTree2SE1A, Palmetto3, 0, 80 - 5, -75 - 5, 80 + 5 , -75 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE1B, Palmetto3, 0, 80 - 5, -75 + 5, 80 + 5 , -75 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE2A, Palmetto3, 0, 80 - 5, -95 - 5, 80 + 5 , -95 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE2B, Palmetto3, 0, 80 - 5, -95 + 5, 80 + 5 , -95 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE3A, Palmetto3, 0, 80 - 5, -115 - 5, 80 + 5 , -115 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE3B, Palmetto3, 0, 80 - 5, -115 + 5, 80 + 5 , -115 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE4A, Palmetto3, 0, 80 - 5, -135 - 5, 80 + 5 , -135 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE4B, Palmetto3, 0, 80 - 5, -135 + 5, 80 + 5 , -135 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE5A, Palmetto3, 0, 80 - 5, -155 - 5, 80 + 5 , -155 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE5B, Palmetto3, 0, 80 - 5, -155 + 5, 80 + 5 , -155 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE6A, Palmetto3, 0, 80 - 5, -175 - 5, 80 + 5 , -175 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE6B, Palmetto3, 0, 80 - 5, -175 + 5, 80 + 5 , -175 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE7A, Palmetto3, 0, 80 - 5, -195 - 5, 80 + 5 , -195 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE7B, Palmetto3, 0, 80 - 5, -195 + 5, 80 + 5 , -195 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE8A, Palmetto3, 0, 80 - 5, -215 - 5, 80 + 5 , -215 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE8B, Palmetto3, 0, 80 - 5, -215 + 5, 80 + 5 , -215 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE9A, Palmetto3, 0, 80 - 5, -235 - 5, 80 + 5 , -235 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE9B, Palmetto3, 0, 80 - 5, -235 + 5, 80 + 5 , -235 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE10A, Palmetto3, 0, 80 - 5, -305 - 5, 80 + 5 , -305 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE10B, Palmetto3, 0, 80 - 5, -305 + 5, 80 + 5 , -305 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE11A, Palmetto3, 0, 80 - 5, -325 - 5, 80 + 5 , -325 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE11B, Palmetto3, 0, 80 - 5, -325 + 5, 80 + 5 , -325 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE12A, Palmetto3, 0, 80 - 5, -345 - 5, 80 + 5 , -345 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE12B, Palmetto3, 0, 80 - 5, -345 + 5, 80 + 5 , -345 - 5, 21, 21, 2, 2, 1, 1, true
+
+AddWall PalmTree2NE1A, Palmetto3, 0, 80 - 5, 75 - 5, 80 + 5 , 75 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE1B, Palmetto3, 0, 80 - 5, 75 + 5, 80 + 5 , 75 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE2A, Palmetto3, 0, 80 - 5, 95 - 5, 80 + 5 , 95 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE2B, Palmetto3, 0, 80 - 5, 95 + 5, 80 + 5 , 95 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE3A, Palmetto3, 0, 80 - 5, 115 - 5, 80 + 5 , 115 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE3B, Palmetto3, 0, 80 - 5, 115 + 5, 80 + 5 , 115 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE4A, Palmetto3, 0, 80 - 5, 135 - 5, 80 + 5 , 135 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE4B, Palmetto3, 0, 80 - 5, 135 + 5, 80 + 5 , 135 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE5A, Palmetto3, 0, 80 - 5, 155 - 5, 80 + 5 , 155 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE5B, Palmetto3, 0, 80 - 5, 155 + 5, 80 + 5 , 155 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE6A, Palmetto3, 0, 80 - 5, 175 - 5, 80 + 5 , 175 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE6B, Palmetto3, 0, 80 - 5, 175 + 5, 80 + 5 , 175 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE7A, Palmetto3, 0, 80 - 5, 195 - 5, 80 + 5 , 195 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE7B, Palmetto3, 0, 80 - 5, 195 + 5, 80 + 5 , 195 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE8A, Palmetto3, 0, 80 - 5, 215 - 5, 80 + 5 , 215 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE8B, Palmetto3, 0, 80 - 5, 215 + 5, 80 + 5 , 215 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE9A, Palmetto3, 0, 80 - 5, 235 - 5, 80 + 5 , 235 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE9B, Palmetto3, 0, 80 - 5, 235 + 5, 80 + 5 , 235 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE10A, Palmetto3, 0, 80 - 5, 305 - 5, 80 + 5 , 305 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE10B, Palmetto3, 0, 80 - 5, 305 + 5, 80 + 5 , 305 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE11A, Palmetto3, 0, 80 - 5, 325 - 5, 80 + 5 , 325 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE11B, Palmetto3, 0, 80 - 5, 325 + 5, 80 + 5 , 325 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE12A, Palmetto3, 0, 80 - 5, 345 - 5, 80 + 5 , 345 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NE12B, Palmetto3, 0, 80 - 5, 345 + 5, 80 + 5 , 345 - 5, 21, 21, 2, 2, 1, 1, true
+
+AddWall PalmTree2SW1A, Palmetto3, 0, -20 - 5, -75 - 5, -20 + 5 , -75 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW1B, Palmetto3, 0, -20 - 5, -75 + 5, -20 + 5 , -75 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW2A, Palmetto3, 0, -20 - 5, -95 - 5, -20 + 5 , -95 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW2B, Palmetto3, 0, -20 - 5, -95 + 5, -20 + 5 , -95 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW3A, Palmetto3, 0, -20 - 5, -115 - 5, -20 + 5 , -115 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW3B, Palmetto3, 0, -20 - 5, -115 + 5, -20 + 5 , -115 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW4A, Palmetto3, 0, -20 - 5, -135 - 5, -20 + 5 , -135 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW4B, Palmetto3, 0, -20 - 5, -135 + 5, -20 + 5 , -135 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW5A, Palmetto3, 0, -20 - 5, -155 - 5, -20 + 5 , -155 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW5B, Palmetto3, 0, -20 - 5, -155 + 5, -20 + 5 , -155 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW6A, Palmetto3, 0, -20 - 5, -175 - 5, -20 + 5 , -175 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW6B, Palmetto3, 0, -20 - 5, -175 + 5, -20 + 5 , -175 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW7A, Palmetto3, 0, -20 - 5, -195 - 5, -20 + 5 , -195 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW7B, Palmetto3, 0, -20 - 5, -195 + 5, -20 + 5 , -195 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW8A, Palmetto3, 0, -20 - 5, -215 - 5, -20 + 5 , -215 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW8B, Palmetto3, 0, -20 - 5, -215 + 5, -20 + 5 , -215 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW9A, Palmetto3, 0, -20 - 5, -235 - 5, -20 + 5 , -235 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW9B, Palmetto3, 0, -20 - 5, -235 + 5, -20 + 5 , -235 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SE10A, Palmetto3, 0, -20 - 5, -305 - 5, -20 + 5 , -305 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW10B, Palmetto3, 0, -20 - 5, -305 + 5, -20 + 5 , -305 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW11A, Palmetto3, 0, -20 - 5, -325 - 5, -20 + 5 , -325 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW11B, Palmetto3, 0, -20 - 5, -325 + 5, -20 + 5 , -325 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW12A, Palmetto3, 0, -20 - 5, -345 - 5, -20 + 5 , -345 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2SW12B, Palmetto3, 0, -20 - 5, -345 + 5, -20 + 5 , -345 - 5, 21, 21, 2, 2, 1, 1, true
+
+AddWall PalmTree2NW1A, Palmetto3, 0, -20 - 5, 75 - 5, -20 + 5 , 75 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW1B, Palmetto3, 0, -20 - 5, 75 + 5, -20 + 5 , 75 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW2A, Palmetto3, 0, -20 - 5, 95 - 5, -20 + 5 , 95 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW2B, Palmetto3, 0, -20 - 5, 95 + 5, -20 + 5 , 95 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW3A, Palmetto3, 0, -20 - 5, 115 - 5, -20 + 5 , 115 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW3B, Palmetto3, 0, -20 - 5, 115 + 5, -20 + 5 , 115 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW4A, Palmetto3, 0, -20 - 5, 135 - 5, -20 + 5 , 135 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW4B, Palmetto3, 0, -20 - 5, 135 + 5, -20 + 5 , 135 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW5A, Palmetto3, 0, -20 - 5, 155 - 5, -20 + 5 , 155 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW5B, Palmetto3, 0, -20 - 5, 155 + 5, -20 + 5 , 155 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW6A, Palmetto3, 0, -20 - 5, 175 - 5, -20 + 5 , 175 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW6B, Palmetto3, 0, -20 - 5, 175 + 5, -20 + 5 , 175 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW7A, Palmetto3, 0, -20 - 5, 195 - 5, -20 + 5 , 195 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW7B, Palmetto3, 0, -20 - 5, 195 + 5, -20 + 5 , 195 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW8A, Palmetto3, 0, -20 - 5, 215 - 5, -20 + 5 , 215 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW8B, Palmetto3, 0, -20 - 5, 215 + 5, -20 + 5 , 215 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW9A, Palmetto3, 0, -20 - 5, 235 - 5, -20 + 5 , 235 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW9B, Palmetto3, 0, -20 - 5, 235 + 5, -20 + 5 , 235 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW10A, Palmetto3, 0, -20 - 5, 305 - 5, -20 + 5 , 305 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW10B, Palmetto3, 0, -20 - 5, 305 + 5, -20 + 5 , 305 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW11A, Palmetto3, 0, -20 - 5, 325 - 5, -20 + 5 , 325 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW11B, Palmetto3, 0, -20 - 5, 325 + 5, -20 + 5 , 325 - 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW12A, Palmetto3, 0, -20 - 5, 345 - 5, -20 + 5 , 345 + 5, 21, 21, 2, 2, 1, 1, true
+AddWall PalmTree2NW12B, Palmetto3, 0, -20 - 5, 345 + 5, -20 + 5 , 345 - 5, 21, 21, 2, 2, 1, 1, true
+
+DrawWalls = True, True, True, True, True, True
+AddWall HedgeSE1, Hedge, 2, 76, -70, 76, -240, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE2, Hedge, 2, 84, -70, 84, -240, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE3, Hedge, 2, 77, -71, 83, -71, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE4, Hedge, 2, 77, -239, 83, -239, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeSE5, Hedge, 2, 106, -60, 106, -180, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE6, Hedge, 2, 107, -61, 114.95, -61, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE7, Hedge, 2, 107, -179, 114.95, -179, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE8, Hedge, 2, 106, -190, 106, -270, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE9, Hedge, 2, 107, -191, 114.95, -191, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE10, Hedge, 2, 107, -269, 114.95, -269, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeSE11, Hedge, 2, 106, -330, 106, -360, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE12, Hedge, 2, 107, -331, 114.95, -331, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE14, Hedge, 2, 107, -359, 114.95, -359, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeSE15, Hedge, 2, 76, -300, 76, -350, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE16, Hedge, 2, 84, -300, 84, -350, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE17, Hedge, 2, 77, -301, 83, -301, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSE18, Hedge, 2, 77, -349, 83, -349, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeNE1, Hedge, 2, 76, 70, 76, 240, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE2, Hedge, 2, 84, 70, 84, 240, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE3, Hedge, 2, 77, 71, 83, 71, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE4, Hedge, 2, 77, 239, 83, 239, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeNE5, Hedge, 2, 106, 60, 106, 180, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE6, Hedge, 2, 107, 61, 114.95, 61, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE7, Hedge, 2, 107, 179, 114.95, 179, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE8, Hedge, 2, 106, 190, 106, 270, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE9, Hedge, 2, 107, 191, 114.95, 191, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE10, Hedge, 2, 107, 269, 114.95, 269, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeNE11, Hedge, 2, 106, 330, 106, 360, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE12, Hedge, 2, 107, 331, 114.95, 331, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE14, Hedge, 2, 107, 359, 114.95, 359, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeNE15, Hedge, 2, 76, 300, 76, 350, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE16, Hedge, 2, 84, 300, 84, 350, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE17, Hedge, 2, 77, 301, 83, 301, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNE18, Hedge, 2, 77, 349, 83, 349, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeSC1, Hedge, 2, 26, -60, 26, -280, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSC2, Hedge, 2, 34, -60, 34, -280, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSC3, Hedge, 2, 26, -61, 34, -61, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSC4, Hedge, 2, 26, -279, 34, -279, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeNC1, Hedge, 2, 26, 60, 26, 280, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNC2, Hedge, 2, 34, 60, 34, 280, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNC3, Hedge, 2, 26, 61, 34, 61, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNC4, Hedge, 2, 26, 279, 34, 279, 4, 4, 1, 1, 0, 0, True
+
+
+DrawWalls = True, True, True, True, True, True
+AddWall HedgeSW1, Hedge, 2, -16, -70, -16, -240, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW2, Hedge, 2, -24, -70, -24, -240, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW3, Hedge, 2, -23, -71, -17, -71, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW4, Hedge, 2, -23, -239, -17, -239, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeSW5A, Hedge, 2, -46, -60, -46, -120, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW5B, Hedge, 2, -46, -119, -54.95, -119, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW5C, Hedge, 2, -46, -131, -54.95, -131, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW5D, Hedge, 2, -46, -130, -46, -180, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW6, Hedge, 2, -47, -61, -54.95, -61, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW7, Hedge, 2, -47, -179, -54.95, -179, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW8, Hedge, 2, -46, -190, -46, -270, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW9, Hedge, 2, -47, -191, -54.95, -191, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW10, Hedge, 2, -47, -269, -54.95, -269, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeSW11, Hedge, 2, -46, -330, -46, -360, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW12, Hedge, 2, -47, -331, -54.95, -331, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW14, Hedge, 2, -47, -359, -54.95, -359, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeSW15, Hedge, 2, -16, -300, -16, -350, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW16, Hedge, 2, -24, -300, -24, -350, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW17, Hedge, 2, -23, -301, -17, -301, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeSW18, Hedge, 2, -23, -349, -17, -349, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeNW1, Hedge, 2, -16, 70, -16, 240, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW2, Hedge, 2, -24, 70, -24, 240, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW3, Hedge, 2, -23, 71, -17, 71, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW4, Hedge, 2, -23, 239, -17, 239, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeNW5A, Hedge, 2, -46, 60, -46, 120, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW5B, Hedge, 2, -46, 119, -54.95, 119, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW5C, Hedge, 2, -46, 131, -54.95, 131, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW5D, Hedge, 2, -46, 130, -46, 180, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW6, Hedge, 2, -47, 61, -54.95, 61, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW7, Hedge, 2, -47, 179, -54.95, 179, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW8, Hedge, 2, -46, 190, -46, 270, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW9, Hedge, 2, -47, 191, -54.95, 191, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW10, Hedge, 2, -47, 269, -54.95, 269, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeNW11, Hedge, 2, -46, 330, -46, 360, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW12, Hedge, 2, -47, 331, -54.95, 331, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW14, Hedge, 2, -47, 359, -54.95, 359, 4, 4, 1, 1, 0, 0, True
+
+AddWall HedgeNW15, Hedge, 2, -16, 300, -16, 350, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW16, Hedge, 2, -24, 300, -24, 350, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW17, Hedge, 2, -23, 301, -17, 301, 4, 4, 1, 1, 0, 0, True
+AddWall HedgeNW18, Hedge, 2, -23, 349, -17, 349, 4, 4, 1, 1, 0, 0, True
+
+
+<EndFloor>
+

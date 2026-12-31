@@ -1,0 +1,883 @@
+#Pyramid Plaza West Parking Garage (Divided Code Base)
+#(c) 2025, Skyscraper Simulator Showcase
+
+#Copyright Information
+	#Please do not redistrubute the building file without my prior permission.
+	#If you want to record a video of the building, please give me credit.
+
+	#Note: This is all fictitious and imaginary.
+
+#Building Information
+
+<Globals>
+    Version = Milestone 1
+<EndGlobals>
+
+
+<Floor -1>
+    ID = B
+    Name = B
+    Type = Basement
+    Height = 10.5
+    InterfloorHeight = 2.5
+	Group = -2 - 14
+<EndFloor>
+
+<Floor -2>
+    ID = SB
+    Name = SB
+    Type = Basement
+    Height = 10.5
+    InterfloorHeight = 2.5
+	Group = -2 - 14
+<EndFloor>
+
+<Floor -3>
+    ID = LSB
+    Name = LSB
+    Type = Basement
+    Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloor>
+
+<Floor 0>
+    ID = L
+    Name = Main Lobby Level
+    Type = Lobby
+    Height = 10.5
+    InterfloorHeight = 2.5
+    Altitude = 0
+	Group = -2 - 14
+<EndFloor>
+
+<Floor 1>
+    ID = IL
+    Name = Intermediate Lobby Level
+    Type = Lobby
+    Height = 10.5
+    InterfloorHeight = 2.5
+	Group = -2 - 14
+<EndFloor>
+
+<Floor 2>
+    ID = UL
+    Name = Upper Lobby Level
+    Type = Lobby
+    Height = 10.5
+    InterfloorHeight = 2.5
+	Group = -2 - 14
+<EndFloor>
+
+<Floors 3 to 13>
+    ID = %floor% -  1
+    Name = Parking Level
+    Type = Parking
+	Height = 10.5
+    InterfloorHeight = 2.5
+	Group = -2 - 14
+<EndFloors>
+
+<Floor 14>
+    ID = %floor%
+    Name = Parking Level
+    Type = Parking
+	Height = 10.5
+    InterfloorHeight = 2.5
+	Group = -2 - 14
+<EndFloor>
+
+<Floor -1>
+DrawWalls = True, True, False, False, False, False
+AddFloor ParkingDeck101A, Concrete1, 0.5, -480, -300, -360, -60, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck101B, Concrete1, 0.5, -480, 60, -360, 300, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck101C, Concrete1, 0.5, -480, -60, -380, 60, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck102, Concrete1, 0.5, -540, -300, -480, -240, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck103, Concrete1, 0.5, -540, 240, -480, 300, 2.5, 2.5, 0, 0, True
+AddFloor ParkingRamp, Concrete1, 0.5, -540, -240, -480, 240, 2.5, %fullheight% + 2.25, 0, 0, True
+TextureOverride Concrete1, Walkway, Concrete1, Concrete1, Concrete1, Concrete1
+AddFloor Walkway101, Walkway, 0.5, -380, -60, -360, 60, 2.5, 2.5, 0, 0, True
+TextureOverride Concrete1, Walkway, Concrete1, Concrete1, Concrete1, Concrete1
+AddFloor Walkway102, Walkway, 0.5, -440, -10, -400, 10, 2.6, 2.6, 0, 0, True
+
+#Parking Spaces
+AddFloor ParkingSpace1, ParkingSpaceX, 0.5, -380, 60, -362, 280, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace2, ParkingSpaceZ, 0.5, -470, 280, -380, 298, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 9, 1, True
+AddFloor ParkingSpace3, ParkingSpaceX, 0.5, -478, -240, -460, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 48, True
+AddFloor ParkingSpace4, ParkingSpaceZ, 0.5, -470, -298, -380, -280, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 9, -1, True
+AddFloor ParkingSpace5, ParkingSpaceX, 0.5, -380, -280, -362, -60, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace6A, ParkingSpaceX, 0.5, -440, 10, -420, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 23, True
+AddFloor ParkingSpace6B, ParkingSpaceX, 0.5, -440, -240, -420, -10, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 23, True
+AddFloor ParkingSpace7A, ParkingSpaceX, 0.5, -420, 10, -400, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 23, True
+AddFloor ParkingSpace7B, ParkingSpaceX, 0.5, -420, -240, -400, -10, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 23, True
+
+DrawWalls = True, True, True, True, False, False
+
+#Lower External Walls
+AddWall ExtWall101, Cinderblocks1, 2, -361, 60, -361, 300, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWall102, Cinderblocks1, 2, -361, -300, -361, -60, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWall103A, Cinderblocks1, 2, -362, -299, -470, -299, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWall103B, Cinderblocks1, 2, -480, -299, -538, -299, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWall104, Cinderblocks1, 2, -539, -300, -539, -240, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWall105, ParkingExtWall, 2, -539, -240, -539, 240, %fullheight%, %fullheight%, 2.5, %fullheight% + 2.5, 0, 0, True
+AddWall ExtWall106, Cinderblocks1, 2, -539, 240, -539, 300, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWall107A, Cinderblocks1, 2, -362, 299, -470, 299, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWall107B, Cinderblocks1, 2, -480, 299, -538, 299, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWall108, Cinderblocks1, 2, -479, -240, -479, 240, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWall109, ParkingExtWall, 2, -481, -240, -481, 240, 3.5, 3.5, 2.5, %fullheight% + 2.5, 0, 0, True
+AddWall ExtWall110, Concrete1, 2, -480, 240, -538, 240, %fullheight% - 0.5, %fullheight% - 0.5, 2.5, 2.5, 0, 0, True
+DrawWalls = True, True, True, True, True, True
+AddWall DividerWall, Concrete1, 2, -510, -240, -510, 240, 3.5, 3.5, 2.5, %fullheight% + 2.25, 0, 0, True
+
+AddWall ExtWall109, ParkingExtWall, 2, -481, -240, -481, 240, 3.5, 3.5, %fullheight% - 1, %fullheight% + %fullheight% - 1, 0, 0, True
+
+#Full Walls
+AddWall Wall101, Stucco22B, 0, -360, 50, -360, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall102, Stucco22B, 0, -360, 50, -380, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall103, Stucco22B, 0, -360, 60, -380, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall104, Stucco22B, 0, -380, 50, -380, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall105, Stucco22B, 0, -370, 20, -370, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall106, Stucco22B, 0, -360, 20, -370, 20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Windows101, Stucco22B, 0, -360, -20, -360, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+
+AddWall Wall108, Stucco22B, 0, -470, 280, -470, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall109, Stucco22B, 0, -480, 280, -480, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall110, Stucco22B, 0, -470, 280, -480, 280, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall111, Stucco22B, 0, -470, 300, -480, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall114, Stucco22B, 0, -380, -50, -380, 50, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+
+AddWall Wall121, Stucco22B, 0, -360, -50, -360, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall122, Stucco22B, 0, -360, -50, -380, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall123, Stucco22B, 0, -360, -60, -380, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall124, Stucco22B, 0, -380, -50, -380, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall125, Stucco22B, 0, -370, -20, -370, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall126, Stucco22B, 0, -360, -20, -370, -20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Windows121, Stucco22B, 0, -360, -20, -360, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+
+AddWall Wall128, Stucco22B, 0, -470, -280, -470, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall129, Stucco22B, 0, -480, -280, -480, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall130, Stucco22B, 0, -470, -280, -480, -280, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall131, Stucco22B, 0, -470, -300, -480, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+#Ceilings
+AddFloor Ceiling101, Stucco4A, 0, -360, -20, -380, 20, %height%, %height%, 0, 0, False
+AddFloor Ceiling102, Stucco4A, 0, -370, 20, -380, 50, %height%, %height%, 0, 0, False
+AddFloor Ceiling103, Stucco4A, 0, -370, -50, -380, -20, %height%, %height%, 0, 0, False
+
+#Columns
+CreateWallBox2 external, Column1A, Stucco22B, -361, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1B, Stucco22B, -390, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1C, Stucco22B, -420, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1D, Stucco22B, -450, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1E, Stucco22B, -480, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1F, Stucco22B, -510, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1G, Stucco22B, -539, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column2A, Stucco22B, -361, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column2C, Stucco22B, -420, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column2E, Stucco22B, -480, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column2G, Stucco22B, -539, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column3A, Stucco22B, -361, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3C, Stucco22B, -420, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3E, Stucco22B, -480, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3G, Stucco22B, -539, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column4A, Stucco22B, -361, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column4C, Stucco22B, -420, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column4E, Stucco22B, -480, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column4G, Stucco22B, -539, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column5A, Stucco22B, -361, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column5C, Stucco22B, -420, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column5E, Stucco22B, -480, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column5G, Stucco22B, -539, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column6A, Stucco22B, -361, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column6C, Stucco22B, -420, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column6E, Stucco22B, -480, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column6G, Stucco22B, -539, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column7A, Stucco22B, -361, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column7C, Stucco22B, -420, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column7E, Stucco22B, -480, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column7G, Stucco22B, -539, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column8A, Stucco22B, -361, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column8C, Stucco22B, -420, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column8E, Stucco22B, -480, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column8G, Stucco22B, -539, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column9A, Stucco22B, -361, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column9C, Stucco22B, -420, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column9E, Stucco22B, -480, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column9G, Stucco22B, -539, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+#CreateWallBox2 external, Column10A, Stucco22B, -361, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column10C, Stucco22B, -420, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column10E, Stucco22B, -480, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column10G, Stucco22B, -539, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column11C, Stucco22B, -420, 0, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column11E, Stucco22B, -480, 0, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column11G, Stucco22B, -539, 0, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+#CreateWallBox2 external, Column12A, Stucco22B, -361, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column12C, Stucco22B, -420, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column12E, Stucco22B, -480, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column12G, Stucco22B, -539, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column14A, Stucco22B, -361, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column14C, Stucco22B, -420, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column14E, Stucco22B, -480, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column14G, Stucco22B, -539, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column15A, Stucco22B, -361, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column15C, Stucco22B, -420, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column15E, Stucco22B, -480, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column15G, Stucco22B, -539, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column16A, Stucco22B, -361, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column16C, Stucco22B, -420, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column16E, Stucco22B, -480, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column16G, Stucco22B, -539, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column17A, Stucco22B, -361, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column17C, Stucco22B, -420, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column17E, Stucco22B, -480, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column17G, Stucco22B, -539, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column18A, Stucco22B, -361, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column18C, Stucco22B, -420, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column18E, Stucco22B, -480, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column18G, Stucco22B, -539, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column19A, Stucco22B, -361, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column19C, Stucco22B, -420, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column19E, Stucco22B, -480, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column19G, Stucco22B, -539, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column20A, Stucco22B, -361, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column20C, Stucco22B, -420, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column20E, Stucco22B, -480, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column20G, Stucco22B, -539, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column21A, Stucco22B, -361, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column21C, Stucco22B, -420, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column21E, Stucco22B, -480, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column21G, Stucco22B, -539, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column22A, Stucco22B, -361, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22B, Stucco22B, -390, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22C, Stucco22B, -420, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22D, Stucco22B, -450, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22E, Stucco22B, -480, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22F, Stucco22B, -510, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22G, Stucco22B, -539, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+
+#Lighting
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar1A, OutdoorBarBottomZ, -375, 30, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar1B, OutdoorBarBottomZ, -375, 40, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar2A, OutdoorBarBottomZ, -375, -30, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar2B, OutdoorBarBottomZ, -375, -40, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+
+<EndFloor>
+
+
+<Floor 0>
+DrawWalls = True, True, False, False, False, False
+FloorOrientation = Top
+AddFloor ParkingDeck101A, Concrete1, 0.5, -480, -300, -360, -60, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck101B, Concrete1, 0.5, -480, 60, -360, 300, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck101C, Concrete1, 0.5, -480, -60, -380, 60, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck102, Concrete1, 0.5, -540, -300, -480, -240, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck103, Concrete1, 0.5, -540, 240, -480, 300, 2.5, 2.5, 0, 0, True
+AddFloor ParkingRamp, Concrete1, 0.5, -540, -240, -480, 240, 2.5, %fullheight% + 2.5, 0, 0, True
+TextureOverride Concrete1, Walkway, Concrete1, Concrete1, Concrete1, Concrete1
+AddFloor Walkway101, Walkway, 0.5, -380, -60, -360, 60, 2.5, 2.5, 0, 0, True
+TextureOverride Concrete1, Walkway, Concrete1, Concrete1, Concrete1, Concrete1
+AddFloor Walkway102, Walkway, 0.5, -440, -10, -400, 10, 2.6, 2.6, 0, 0, True
+
+#Parking Spaces
+AddFloor ParkingSpace1, ParkingSpaceX, 0.5, -380, 60, -362, 280, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace2, ParkingSpaceZ, 0.5, -470, 280, -380, 298, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 9, 1, True
+AddFloor ParkingSpace3, ParkingSpaceX, 0.5, -478, -240, -460, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 48, True
+AddFloor ParkingSpace4, ParkingSpaceZ, 0.5, -470, -298, -380, -280, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 9, -1, True
+AddFloor ParkingSpace5, ParkingSpaceX, 0.5, -380, -280, -362, -60, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace6A, ParkingSpaceX, 0.5, -440, 10, -420, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 23, True
+AddFloor ParkingSpace6B, ParkingSpaceX, 0.5, -440, -240, -420, -10, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 23, True
+AddFloor ParkingSpace7A, ParkingSpaceX, 0.5, -420, 10, -400, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 23, True
+AddFloor ParkingSpace7B, ParkingSpaceX, 0.5, -420, -240, -400, -10, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 23, True
+
+DrawWalls = True, True, True, True, True, True
+
+#Lower External Walls
+AddWall ExtWall101, ParkingExtWall, 2, -361, 60, -361, 300, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall102, ParkingExtWall, 2, -361, -300, -361, -60, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall103, ParkingExtWall, 2, -362, -299, -470, -299, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall104, ParkingExtWall, 2, -539, -300, -539, -240, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall105, ParkingExtWall, 2, -539, -240, -539, 240, 3.5, 3.5, 2.5, %fullheight% + 2.5, 0, 0, True
+AddWall ExtWall106, ParkingExtWall, 2, -539, 240, -539, 300, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall107, ParkingExtWall, 2, -362, 299, -470, 299, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall108, ParkingExtWall, 2, -479, -240, -479, 240, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall109, ParkingExtWall, 2, -481, -240, -481, 240, 3.5, 3.5, 2.5, %fullheight% + 2.5, 0, 0, True
+
+AddWall DividerWall, Concrete1, 2, -510, -240, -510, 240, 3.5, 3.5, 2.5, %fullheight% + 2.5, 0, 0, True
+
+#Upper External Walls
+AddWall ExtWall101, ParkingExtWall, 2, -361, 60, -361, 300, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall102, ParkingExtWall, 2, -361, -300, -361, -60, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall103, ParkingExtWall, 2, -362, -299, -470, -299, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall104, ParkingExtWall, 2, -539, -300, -539, -240, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall105, ParkingExtWall, 2, -539, -240, -539, 240, 3.5, 3.5, %fullheight% - 1, %fullheight% + %fullheight% - 1, 0, 0, True
+AddWall ExtWall106, ParkingExtWall, 2, -539, 240, -539, 300, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall107, ParkingExtWall, 2, -362, 299, -470, 299, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall108, ParkingExtWall, 2, -479, -240, -479, 240, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall109, ParkingExtWall, 2, -481, -240, -481, 240, 3.5, 3.5, %fullheight% - 1, %fullheight% + %fullheight% - 1, 0, 0, True
+AddWall ExtWall110, ParkingExtWall, 2, -480, -299, -538, -299, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall111, ParkingExtWall, 2, -480, 299, -538, 299, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall Wall112, Stucco22B, 0, -360, -15, -360, 15, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall Wall114, Stucco22B, 0, -380, -50, -380, 50, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+
+#Full Walls
+AddWall Wall101, Stucco22B, 0, -360, 50, -360, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall102, Stucco22B, 0, -360, 50, -380, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall103, Stucco22B, 0, -360, 60, -380, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall104, Stucco22B, 0, -380, 50, -380, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall105, Stucco22B, 0, -370, 20, -370, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall106, Stucco22B, 0, -360, 20, -370, 20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+TextureOverride MainWindowsInt, MainWindows, MainWindows, MainWindows, MainWindows, MainWindows
+AddWall Windows101, MainWindows, 0, -360, 20, -360, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+
+AddWall Wall108, Stucco22B, 0, -470, 280, -470, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall109, Stucco22B, 0, -480, 280, -480, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall110, Stucco22B, 0, -470, 280, -480, 280, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall111, Stucco22B, 0, -470, 300, -480, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddWall Wall121, Stucco22B, 0, -360, -50, -360, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall122, Stucco22B, 0, -360, -50, -380, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall123, Stucco22B, 0, -360, -60, -380, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall124, Stucco22B, 0, -380, -50, -380, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall125, Stucco22B, 0, -370, -20, -370, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall126, Stucco22B, 0, -360, -20, -370, -20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+TextureOverride MainWindowsInt, MainWindows, MainWindows, MainWindows, MainWindows, MainWindows
+AddWall Windows121, MainWindows, 0, -360, -20, -360, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+
+AddWall Wall128, Stucco22B, 0, -470, -280, -470, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall129, Stucco22B, 0, -480, -280, -480, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall130, Stucco22B, 0, -470, -280, -480, -280, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall131, Stucco22B, 0, -470, -300, -480, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall132, Stucco22B, 0, -360, -20, -360, -15, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall133, Stucco22B, 0, -360, 15, -360, 20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+#Ceilings
+AddFloor Ceiling101, Stucco4A, 0, -360, -20, -380, 20, %height%, %height%, 0, 0, False
+AddFloor Ceiling102, Stucco4A, 0, -370, 20, -380, 50, %height%, %height%, 0, 0, False
+AddFloor Ceiling103, Stucco4A, 0, -370, -50, -380, -20, %height%, %height%, 0, 0, False
+
+#Columns
+CreateWallBox2 external, Column1A, Stucco22B, -361, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1B, Stucco22B, -390, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1C, Stucco22B, -420, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1D, Stucco22B, -450, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1E, Stucco22B, -480, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1G, Stucco22B, -539, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column2A, Stucco22B, -361, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column2C, Stucco22B, -420, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column2E, Stucco22B, -480, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column2G, Stucco22B, -539, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column3A, Stucco22B, -361, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3C, Stucco22B, -420, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3E, Stucco22B, -480, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3G, Stucco22B, -539, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column4A, Stucco22B, -361, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column4C, Stucco22B, -420, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column4E, Stucco22B, -480, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column4G, Stucco22B, -539, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column5A, Stucco22B, -361, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column5C, Stucco22B, -420, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column5E, Stucco22B, -480, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column5G, Stucco22B, -539, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column6A, Stucco22B, -361, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column6C, Stucco22B, -420, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column6E, Stucco22B, -480, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column6G, Stucco22B, -539, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column7A, Stucco22B, -361, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column7C, Stucco22B, -420, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column7E, Stucco22B, -480, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column7G, Stucco22B, -539, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column8A, Stucco22B, -361, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column8C, Stucco22B, -420, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column8E, Stucco22B, -480, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column8G, Stucco22B, -539, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column9A, Stucco22B, -361, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column9C, Stucco22B, -420, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column9E, Stucco22B, -480, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column9G, Stucco22B, -539, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+#CreateWallBox2 external, Column10A, Stucco22B, -361, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column10C, Stucco22B, -420, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column10E, Stucco22B, -480, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column10G, Stucco22B, -539, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column11C, Stucco22B, -420, 0, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column11E, Stucco22B, -480, 0, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column11G, Stucco22B, -539, 0, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+#CreateWallBox2 external, Column12A, Stucco22B, -361, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column12C, Stucco22B, -420, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column12E, Stucco22B, -480, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column12G, Stucco22B, -539, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column14A, Stucco22B, -361, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column14C, Stucco22B, -420, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column14E, Stucco22B, -480, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column14G, Stucco22B, -539, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column15A, Stucco22B, -361, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column15C, Stucco22B, -420, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column15E, Stucco22B, -480, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column15G, Stucco22B, -539, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column16A, Stucco22B, -361, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column16C, Stucco22B, -420, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column16E, Stucco22B, -480, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column16G, Stucco22B, -539, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column17A, Stucco22B, -361, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column17C, Stucco22B, -420, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column17E, Stucco22B, -480, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column17G, Stucco22B, -539, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column18A, Stucco22B, -361, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column18C, Stucco22B, -420, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column18E, Stucco22B, -480, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column18G, Stucco22B, -539, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column19A, Stucco22B, -361, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column19C, Stucco22B, -420, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column19E, Stucco22B, -480, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column19G, Stucco22B, -539, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column20A, Stucco22B, -361, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column20C, Stucco22B, -420, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column20E, Stucco22B, -480, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column20G, Stucco22B, -539, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column21A, Stucco22B, -361, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column21C, Stucco22B, -420, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column21E, Stucco22B, -480, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column21G, Stucco22B, -539, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column22A, Stucco22B, -361, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22B, Stucco22B, -390, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22C, Stucco22B, -420, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22D, Stucco22B, -450, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22E, Stucco22B, -480, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22G, Stucco22B, -539, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+#Lighting
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar1A, OutdoorBarBottomZ, -375, 30, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar1B, OutdoorBarBottomZ, -375, 40, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar2A, OutdoorBarBottomZ, -375, -30, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar2B, OutdoorBarBottomZ, -375, -40, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+
+#Walkway
+<EndFloor>
+
+<Floors 1 to 11>
+FloorOrientation = Top
+DrawWalls = True, True, False, False, False, False
+AddFloor ParkingDeck101A, Concrete1, 0.5, -480, -300, -360, -60, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck101B, Concrete1, 0.5, -480, 60, -360, 300, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck101C, Concrete1, 0.5, -480, -60, -380, 60, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck102, Concrete1, 0.5, -540, -300, -480, -240, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck103, Concrete1, 0.5, -540, 240, -480, 300, 2.5, 2.5, 0, 0, True
+AddFloor ParkingRamp, Concrete1, 0.5, -540, -240, -480, 240, 2.5, %fullheight% + 2.5, 0, 0, True
+TextureOverride Concrete1, Walkway, Concrete1, Concrete1, Concrete1, Concrete1
+AddFloor Walkway101, Walkway, 0.5, -380, -60, -360, 60, 2.5, 2.5, 0, 0, True
+TextureOverride Concrete1, Walkway, Concrete1, Concrete1, Concrete1, Concrete1
+AddFloor Walkway102, Walkway, 0.5, -440, -10, -400, 10, 2.6, 2.6, 0, 0, True
+
+if[%floor% = 2]AddWall Beam101, Stucco22B, 0, -300, 15, -360, 15, %interfloorheight%, %interfloorheight%, %fullheight%, %fullheight%, 0, 0, True
+if[%floor% = 2]AddWall Beam102, Stucco22B, 0, -300, -15, -360, -15, %interfloorheight%, %interfloorheight%, %fullheight%, %fullheight%, 0, 0, True
+if[%floor% = 2]AddFloor Ceiling, Stucco4A, 0, -360, -15, -300, 15, %fullheight%, %fullheight%, 0, 0, True
+if[%floor% = 3]AddFloor Bridge, Concrete1, 0.5, -360, -15, -300, 15, 2.5, 2.5, 0, 0, True
+if[%floor% = 3]AddWall Railing101A, RailingA, 0, -300, 15, -360, 15, 4, 4, 2.5, 2.5, 0.25, 0.25, True
+if[%floor% = 3]AddWall Railing101B, RailingA, 0, -300, -15, -360, -15, 4, 4, 2.5, 2.5, 0.25, 0.25, True
+
+DrawWalls = True, True, True, True, True, True
+
+#Lower External Walls
+AddWall ExtWall101, ParkingExtWall, 2, -361, 60, -361, 300, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall102, ParkingExtWall, 2, -361, -300, -361, -60, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall103A, ParkingExtWall, 2, -362, -299, -470, -299, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall103B, ParkingExtWall, 2, -480, -299, -538, -299, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall104, ParkingExtWall, 2, -539, -300, -539, -240, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall105, ParkingExtWall, 2, -539, -240, -539, 240, 3.5, 3.5, 2.5, %fullheight% + 2.5, 0, 0, True
+AddWall ExtWall106, ParkingExtWall, 2, -539, 240, -539, 300, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall107A, ParkingExtWall, 2, -362, 299, -470, 299, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall107B, ParkingExtWall, 2, -480, 299, -538, 299, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall108, ParkingExtWall, 2, -479, -240, -479, 240, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall109, ParkingExtWall, 2, -481, -240, -481, 240, 3.5, 3.5, 2.5, %fullheight% + 2.5, 0, 0, True
+
+if[%floor% < 8]AddWall DividerWall, Concrete1, 2, -510, -240, -510, 240, 3.5, 3.5, 2.5, %fullheight% + 2.5, 0, 0, True
+
+#Upper External Walls
+AddWall ExtWall101, ParkingExtWall, 2, -361, 60, -361, 300, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall102, ParkingExtWall, 2, -361, -300, -361, -60, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+#AddWall ExtWall103, ParkingExtWall, 2, -362, -299, -538, -299, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall103A, ParkingExtWall, 2, -362, -299, -470, -299, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall103B, ParkingExtWall, 2, -480, -299, -538, -299, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall104, ParkingExtWall, 2, -539, -300, -539, -240, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+if[%floor% < 11]AddWall ExtWall105, ParkingExtWall, 2, -539, -240, -539, 240, 3.5, 3.5, %fullheight% - 1, %fullheight% + %fullheight% - 1, 0, 0, True
+AddWall ExtWall106, ParkingExtWall, 2, -539, 240, -539, 300, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall107A, ParkingExtWall, 2, -362, 299, -470, 299, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall107B, ParkingExtWall, 2, -480, 299, -538, 299, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall ExtWall108, ParkingExtWall, 2, -479, -240, -479, 240, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+if[%floor% < 11]AddWall ExtWall109, ParkingExtWall, 2, -481, -240, -481, 240, 3.5, 3.5, %fullheight% - 1, %fullheight% + %fullheight% - 1, 0, 0, True
+if[%floor% = 3]AddWall Wall112, Stucco22B, 0, -360, -15, -360, 15, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+AddWall Wall114, Stucco22B, 0, -380, -50, -380, 50, 3.5, 3.5, %fullheight% - 1, %fullheight% - 1, 0, 0, True
+
+#Full Walls
+AddWall Wall101, Stucco22B, 0, -360, 50, -360, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall102, Stucco22B, 0, -360, 50, -380, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall103, Stucco22B, 0, -360, 60, -380, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall104, Stucco22B, 0, -380, 50, -380, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall105, Stucco22B, 0, -370, 20, -370, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall106, Stucco22B, 0, -360, 20, -370, 20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+TextureOverride MainWindowsInt, MainWindows, MainWindows, MainWindows, MainWindows, MainWindows
+AddWall Windows101, MainWindows, 0, -360, 20, -360, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+
+AddWall Wall108, Stucco22B, 0, -470, 280, -470, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall109, Stucco22B, 0, -480, 280, -480, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall110, Stucco22B, 0, -470, 280, -480, 280, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall111, Stucco22B, 0, -470, 300, -480, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddWall Wall121, Stucco22B, 0, -360, -50, -360, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall122, Stucco22B, 0, -360, -50, -380, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall123, Stucco22B, 0, -360, -60, -380, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall124, Stucco22B, 0, -380, -50, -380, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall125, Stucco22B, 0, -370, -20, -370, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall126, Stucco22B, 0, -360, -20, -370, -20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+TextureOverride MainWindowsInt, MainWindows, MainWindows, MainWindows, MainWindows, MainWindows
+AddWall Windows121, MainWindows, 0, -360, -20, -360, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+TextureOverride MainWindowsInt, MainWindows, MainWindows, MainWindows, MainWindows, MainWindows
+if[%floor% ! 3]AddWall Windows122, MainWindows, 0, -360, -15, -360, 15, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+
+AddWall Wall128, Stucco22B, 0, -470, -280, -470, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall129, Stucco22B, 0, -480, -280, -480, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall130, Stucco22B, 0, -470, -280, -480, -280, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall131, Stucco22B, 0, -470, -300, -480, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall132, Stucco22B, 0, -360, -20, -360, -15, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall133, Stucco22B, 0, -360, 15, -360, 20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+#Ceilings
+AddFloor Ceiling101, Stucco4A, 0, -360, -20, -380, 20, %height%, %height%, 0, 0, False
+AddFloor Ceiling102, Stucco4A, 0, -370, 20, -380, 50, %height%, %height%, 0, 0, False
+AddFloor Ceiling103, Stucco4A, 0, -370, -50, -380, -20, %height%, %height%, 0, 0, False
+
+#Columns
+CreateWallBox2 external, Column1A, Stucco22B, -361, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1B, Stucco22B, -390, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1C, Stucco22B, -420, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1D, Stucco22B, -450, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1E, Stucco22B, -480, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1F, Stucco22B, -510, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1G, Stucco22B, -539, -299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column2A, Stucco22B, -361, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column2C, Stucco22B, -420, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column2E, Stucco22B, -480, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column2G, Stucco22B, -539, -270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column3A, Stucco22B, -361, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3C, Stucco22B, -420, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3E, Stucco22B, -480, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3G, Stucco22B, -539, -240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column4A, Stucco22B, -361, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column4C, Stucco22B, -420, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column4E, Stucco22B, -480, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column4G, Stucco22B, -539, -210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column4G, Stucco22B, -539, -210, 2.25, 2.25, %fullheight% - 11, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column5A, Stucco22B, -361, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column5C, Stucco22B, -420, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column5E, Stucco22B, -480, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column5G, Stucco22B, -539, -180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column5G, Stucco22B, -539, -180, 2.25, 2.25, %fullheight% - 10, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column6A, Stucco22B, -361, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column6C, Stucco22B, -420, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column6E, Stucco22B, -480, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column6G, Stucco22B, -539, -150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column6G, Stucco22B, -539, -150, 2.25, 2.25, %fullheight% - 9, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column7A, Stucco22B, -361, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column7C, Stucco22B, -420, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column7E, Stucco22B, -480, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column7G, Stucco22B, -539, -120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column7G, Stucco22B, -539, -120, 2.25, 2.25, %fullheight% - 8, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column8A, Stucco22B, -361, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column8C, Stucco22B, -420, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column8E, Stucco22B, -480, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column8G, Stucco22B, -539, -90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column8G, Stucco22B, -539, -90, 2.25, 2.25, %fullheight% - 7, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column9A, Stucco22B, -361, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column9C, Stucco22B, -420, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column9E, Stucco22B, -480, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column9G, Stucco22B, -539, -60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column9G, Stucco22B, -539, -60, 2.25, 2.25, %fullheight% - 6, 0, 0, 0, true, true, false, false
+
+#CreateWallBox2 external, Column10A, Stucco22B, -361, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column10C, Stucco22B, -420, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column10E, Stucco22B, -480, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column10G, Stucco22B, -539, -30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column10G, Stucco22B, -539, -30, 2.25, 2.25, %fullheight% - 5, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column11C, Stucco22B, -420, 0, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column11E, Stucco22B, -480, 0, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column11G, Stucco22B, -539, 0, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column11G, Stucco22B, -539, 0, 2.25, 2.25, %fullheight% - 4, 0, 0, 0, true, true, false, false
+
+#CreateWallBox2 external, Column12A, Stucco22B, -361, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column12C, Stucco22B, -420, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column12E, Stucco22B, -480, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column12G, Stucco22B, -539, 30, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column12G, Stucco22B, -539, 30, 2.25, 2.25, %fullheight% - 3, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column14A, Stucco22B, -361, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column14C, Stucco22B, -420, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column14E, Stucco22B, -480, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column14G, Stucco22B, -539, 60, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column14G, Stucco22B, -539, 60, 2.25, 2.25, %fullheight% - 2, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column15A, Stucco22B, -361, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column15C, Stucco22B, -420, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column15E, Stucco22B, -480, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column15G, Stucco22B, -539, 90, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column15G, Stucco22B, -539, 90, 2.25, 2.25, %fullheight% - 1, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column16A, Stucco22B, -361, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column16C, Stucco22B, -420, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column16E, Stucco22B, -480, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% < 11]CreateWallBox2 external, Column16G, Stucco22B, -539, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+if[%floor% = 11]CreateWallBox2 external, Column16G, Stucco22B, -539, 120, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column17A, Stucco22B, -361, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column17C, Stucco22B, -420, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column17E, Stucco22B, -480, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column17G, Stucco22B, -539, 150, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column18A, Stucco22B, -361, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column18C, Stucco22B, -420, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column18E, Stucco22B, -480, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column18G, Stucco22B, -539, 180, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column19A, Stucco22B, -361, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column19C, Stucco22B, -420, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column19E, Stucco22B, -480, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column19G, Stucco22B, -539, 210, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column20A, Stucco22B, -361, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column20C, Stucco22B, -420, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column20E, Stucco22B, -480, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column20G, Stucco22B, -539, 240, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column21A, Stucco22B, -361, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column21C, Stucco22B, -420, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+#CreateWallBox2 external, Column21E, Stucco22B, -480, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column21G, Stucco22B, -539, 270, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column22A, Stucco22B, -361, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22B, Stucco22B, -390, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22C, Stucco22B, -420, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22D, Stucco22B, -450, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22E, Stucco22B, -480, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22F, Stucco22B, -510, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column22G, Stucco22B, -539, 299, 2.25, 2.25, %fullheight%, 0, 0, 0, true, true, false, false
+
+#Parking Spaces
+AddFloor ParkingSpace1, ParkingSpaceX, 0.5, -380, 60, -362, 280, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace2, ParkingSpaceZ, 0.5, -470, 280, -380, 298, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 9, 1, True
+AddFloor ParkingSpace3, ParkingSpaceX, 0.5, -478, -240, -460, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 48, True
+AddFloor ParkingSpace4, ParkingSpaceZ, 0.5, -470, -298, -380, -280, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 9, -1, True
+AddFloor ParkingSpace5, ParkingSpaceX, 0.5, -380, -280, -362, -60, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace6A, ParkingSpaceX, 0.5, -440, 10, -420, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 23, True
+AddFloor ParkingSpace6B, ParkingSpaceX, 0.5, -440, -240, -420, -10, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 23, True
+AddFloor ParkingSpace7A, ParkingSpaceX, 0.5, -420, 10, -400, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 23, True
+AddFloor ParkingSpace7B, ParkingSpaceX, 0.5, -420, -240, -400, -10, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 23, True
+if[%floor% > 7]AddFloor ParkingSpace8, ParkingSpaceX, 0.5, -500, -240, -482, 240, %interfloorheight% + 0.05, %fullheight% + %interfloorheight% + 0.05, 1, 48, True
+if[%floor% > 7]AddFloor ParkingSpace9, ParkingSpaceX, 0.5, -538, -240, -520, 240, %interfloorheight% + 0.05, %fullheight% + %interfloorheight% + 0.05, -1, 48, True
+if[%floor% > 7]AddFloor ParkingSpace10, ParkingSpaceX, 0.5, -538, -290, -520, -240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 5, True
+if[%floor% > 8]AddFloor ParkingSpace11, ParkingSpaceX, 0.5, -538, 240, -520, 290, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 5, True
+
+#Lighting
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar1A, OutdoorBarBottomZ, -375, 30, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar1B, OutdoorBarBottomZ, -375, 40, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar2A, OutdoorBarBottomZ, -375, -30, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar2B, OutdoorBarBottomZ, -375, -40, 0.5, 4, 0.5, 9.98, 1, 1, true, true, true, true
+
+#Roofs
+DrawWalls = True, True, False, False, False, False
+if[%floor% = 3]AddFloor RoofA, GrayTinRoof, 0, -360, 0, -300, 16, 15, 12 + 0.8, 0, 0, True
+if[%floor% = 3]AddFloor RoofB, GrayTinRoof, 0, -360, 0, -300, -16, 15, 12 + 0.8, 0, 0, True
+<EndFloors>
+
+<Floor 12>
+FloorOrientation =  Top
+DrawWalls = True, True, False, False, False, False
+AddFloor ParkingDeck101A, Concrete1, 0.5, -480, -300, -360, -60, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck101B, Concrete1, 0.5, -480, 60, -360, 300, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck101C, Concrete1, 0.5, -480, -60, -380, 60, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck102, Concrete1, 0.5, -540, -300, -480, -240, 2.5, 2.5, 0, 0, True
+AddFloor ParkingDeck103, Concrete1, 0.5, -540, 240, -480, 300, 2.5, 2.5, 0, 0, True
+TextureOverride Concrete1, Walkway, Concrete1, Concrete1, Concrete1, Concrete1
+AddFloor Walkway101, Walkway, 0.5, -380, -60, -360, 60, 2.5, 2.5, 0, 0, True
+TextureOverride Concrete1, Walkway, Concrete1, Concrete1, Concrete1, Concrete1
+AddFloor Walkway102, Walkway, 0.5, -440, -10, -400, 10, 2.6, 2.6, 0, 0, True
+
+DrawWalls = True, True, True, True, True, True
+
+#Lower External Walls
+AddWall ExtWall101, ParkingExtWall, 2, -361, 60, -361, 300, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall102, ParkingExtWall, 2, -361, -300, -361, -60, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall103A, ParkingExtWall, 2, -362, -299, -470, -299, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall103B, ParkingExtWall, 2, -480, -299, -538, -299, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall104, ParkingExtWall, 2, -539, -300, -539, -240, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall106, ParkingExtWall, 2, -539, 240, -539, 300, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall107A, ParkingExtWall, 2, -362, 299, -470, 299, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall107B, ParkingExtWall, 2, -480, 299, -538, 299, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+
+AddWall ExtWall108, ParkingExtWall, 2, -479, -240, -479, 240, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall109, ParkingExtWall, 2, -478, -241, -538, -241, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall ExtWall110, ParkingExtWall, 2, -361, -20, -361, 20, 3.5, 3.5, 2.5, 2.5, 0, 0, True
+AddWall Windows101, MainWindowsInt, 0, -380, -50, -380, -20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+AddWall Windows102, MainWindowsInt, 0, -380, 20, -380, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+
+#Full Walls
+AddWall Wall101, Stucco22B, 0, -360, 50, -360, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall102, Stucco22B, 0, -360, 50, -380, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall103, Stucco22B, 0, -360, 60, -380, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall104, Stucco22B, 0, -380, 50, -380, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall105, Stucco22B, 0, -370, 20, -370, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall106, Stucco22B, 0, -360, 20, -370, 20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+TextureOverride MainWindowsInt, MainWindows, MainWindows, MainWindows, MainWindows, MainWindows
+AddWall Windows101, MainWindows, 0, -360, 20, -360, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+
+AddWall Wall108, Stucco22B, 0, -470, 280, -470, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall109, Stucco22B, 0, -480, 280, -480, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall110, Stucco22B, 0, -470, 280, -480, 280, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall111, Stucco22B, 0, -470, 300, -480, 300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddWall Wall121, Stucco22B, 0, -360, -50, -360, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall122, Stucco22B, 0, -360, -50, -380, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall123, Stucco22B, 0, -360, -60, -380, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall124, Stucco22B, 0, -380, -50, -380, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall125, Stucco22B, 0, -370, -20, -370, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall126, Stucco22B, 0, -360, -20, -370, -20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+TextureOverride MainWindowsInt, MainWindows, MainWindows, MainWindows, MainWindows, MainWindows
+AddWall Windows121, MainWindows, 0, -360, -20, -360, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 1.5, 1, True
+
+AddWall Wall128, Stucco22B, 0, -470, -280, -470, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall129, Stucco22B, 0, -480, -280, -480, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall130, Stucco22B, 0, -470, -280, -480, -280, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall131, Stucco22B, 0, -470, -300, -480, -300, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+#AddWall Wall132, Stucco22B, 0, -360, -20, -360, -15, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+#AddWall Wall133, Stucco22B, 0, -360, 15, -360, 20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+CreateWallBox2 external, Column1, Stucco22B, -379, 21, 1, 1, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column2, Stucco22B, -379, -21, 1, 1, %fullheight%, 0, 0, 0, true, true, false, false
+
+#Parking Spaces
+AddFloor ParkingSpace1, ParkingSpaceX, 0.5, -380, 60, -362, 280, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace2, ParkingSpaceZ, 0.5, -470, 280, -380, 298, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 9, 1, True
+AddFloor ParkingSpace3, ParkingSpaceX, 0.5, -478, -240, -460, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 48, True
+AddFloor ParkingSpace4, ParkingSpaceZ, 0.5, -470, -298, -380, -280, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 9, -1, True
+AddFloor ParkingSpace5, ParkingSpaceX, 0.5, -380, -280, -362, -60, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace6A, ParkingSpaceX, 0.5, -440, 10, -420, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 23, True
+AddFloor ParkingSpace6B, ParkingSpaceX, 0.5, -440, -240, -420, -10, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 23, True
+AddFloor ParkingSpace7A, ParkingSpaceX, 0.5, -420, 10, -400, 240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 23, True
+AddFloor ParkingSpace7B, ParkingSpaceX, 0.5, -420, -240, -400, -10, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 23, True
+AddFloor ParkingSpace10, ParkingSpaceX, 0.5, -538, -290, -520, -240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 5, True
+AddFloor ParkingSpace11, ParkingSpaceX, 0.5, -538, 240, -520, 290, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 5, True
+
+#Lighting
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar1A, OutdoorBarBottomZ, -375, 30, 0.5, 4, 0.5, 12.48, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar1B, OutdoorBarBottomZ, -375, 40, 0.5, 4, 0.5, 12.48, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar2A, OutdoorBarBottomZ, -375, -30, 0.5, 4, 0.5, 12.48, 1, 1, true, true, true, true
+TextureOverride OutdoorBarEnd, OutdoorBarEnd, OutdoorBarSide, OutdoorBarSide, Black, OutdoorBarBottomZ
+CreateWallBox2 external, Bar2B, OutdoorBarBottomZ, -375, -40, 0.5, 4, 0.5, 12.48, 1, 1, true, true, true, true
+
+<EndFloor>
+
+<Floor 13>
+AddFloor Floor101, Concrete1, 0, -380, 20, -360, 60, 0, 0, 0, 0, False
+AddFloor Floor102, Concrete1, 0, -380, -60, -360, -20, 0, 0, 0, 0, False
+
+DrawWalls = True, True, False, False, False, False
+AddFloor Floor103, Concrete1, 0.5, -480, 280, -470, 300, 2.5, 2.5, 0, 0, True
+AddFloor Floor104, Concrete1, 0.5, -480, -300, -470, -280, 2.5, 2.5, 0, 0, True
+DrawWalls = True, True, True, True, True, True
+
+#Full Walls
+AddWall Wall101, Stucco22B, 0, -360, 50, -360, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall102, Stucco22B, 0, -360, 50, -380, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall103, Stucco22B, 0, -360, 60, -380, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall104, Stucco22B, 0, -380, 20, -380, 60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall105, Vents1, 0, -360, 20, -360, 50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 3, 1, True
+AddWall Wall106, Stucco22B, 0, -360, 20, -380, 20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddWall Wall121, Stucco22B, 0, -360, -50, -360, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall122, Stucco22B, 0, -360, -50, -380, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall123, Stucco22B, 0, -360, -60, -380, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall124, Stucco22B, 0, -380, -20, -380, -60, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddWall Wall125, Vents1, 0, -360, -20, -360, -50, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 3, 1, True
+AddWall Wall126, Stucco22B, 0, -360, -20, -380, -20, %fullheight%, %fullheight%, %interfloorheight%, %interfloorheight%, 0, 0, True
+<EndFloor>
+
+<Floor 14>
+DrawWalls = True, True, False, False, False, False
+AddFloor Floor101, Concrete1, 0.5, -380, 20, -360, 60, 2.5, 2.5, 0, 0, True
+AddFloor Floor102, Concrete1, 0.5, -380, -60, -360, -20, 2.5, 2.5, 0, 0, True
+DrawWalls = True, True, True, True, True, True
+<EndFloor>
+
+<Floors -1 to 12>
+CutAll -375.76, %interfloorheight%, -50.05, -379.24, %interfloorheight% + 8, -49.95, true, false
+CutAll -375.76, %interfloorheight%, 50.05, -379.24, %interfloorheight% + 8, 49.95, true, false
+CutAll -470.76, %interfloorheight%, 280.05, -474.24, %interfloorheight% + 8, 279.95, true, false
+CutAll -470.76, %interfloorheight%, -280.05, -474.24, %interfloorheight% + 8, -279.95, true, false
+
+<EndFloors>
+
+<Floor 13>
+CutAll -375.76, %interfloorheight%, -50.05, -379.24, %interfloorheight% + 8, -49.95, true, false
+CutAll -375.76, %interfloorheight%, 50.05, -379.24, %interfloorheight% + 8, 49.95, true, false
+<EndFloor>

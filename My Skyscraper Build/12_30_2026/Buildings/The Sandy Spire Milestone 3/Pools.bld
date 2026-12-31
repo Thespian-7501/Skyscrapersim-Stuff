@@ -1,0 +1,611 @@
+#Sandy Spire Resort and Convention Center East Pools
+#(c) 2024, Skyscraper Simulator Showcase
+
+#--------------------------------------------------------------------------------------
+<Globals>
+    Version = Milestone 3
+<EndGlobals>
+
+<Textures>
+#Concrete
+Load data/EG881/cinderblocks4.JPG, Concrete1Shaft, 0.25, 0.5
+Load data/EG881/cinderblocks4.JPG, Cinderblocks, 0.25, 0.5
+Load data/EG881/cem_tr2d.jpg, Concrete1, 0.075225, 0.0625
+
+#Pool
+Load data/S3/pool.jpg, Pool, 1, 1
+Load data/S3/FlooringSets/Tiles/Mosaics/tile5.jpg, PoolTile, 1, 1
+
+#Pavers
+Load data/S3/graypavers.jpg, lt_graypavers, 0.25, 0.25
+Load data/S3/medgraypavers.jpg, med_graypavers, 0.25, 0.25
+Load data/S3/darkgraypavers.jpg, dark_graypavers, 0.25, 0.25
+
+#Trees
+Load data/S3/Trees/coconutpalm_tall.png, coconutpalmtall, 1, 1, force
+Load data/S3/Trees/coconutpalm_medium.png, coconutpalmmedium, 1, 1, force
+Load data/S3/Trees/coconutpalm_medium_trunk.png, coconutpalmmedium_Trunk, 1, 1, force
+Load data/S3/Trees/coconutpalm_medium_leaves.png, coconutpalmmedium_Leaves, 1, 1, force
+Load data/S3/Trees/coconutpalm2.png, coconutpalm2, 1, 1, force
+Load data/S3/Trees/datepalm.png, datepalm, 1, 1, force
+Load data/S3/Trees/datepalm_leaves.png, datepalm_Leaves, 1, 1, force
+Load data/S3/Trees/datepalm_trunk.png, datepalm_Trunk, 1, 1, force
+Load data/EG881/Trees_Other/tree1_bush.gif, bush, 1, 1, force
+Load data/S3/Trees/palmetto3.png, Palmetto3, 1, 1, force
+Load data/S3/Trees/palmetto3tall.png, Palmetto3Tall, 1, 1, force
+Load data/S3/Trees/palmetto3tall_trunk.png, Palmetto3Tall_Trunk, 1, 1, force
+Load data/S3/Trees/palmetto3tall_leaves.png, Palmetto3Tall_Leaves, 1, 1, force
+Load data/S3/Trees/circleplanter1.png, CirclePlanter1, 1, 1, force
+Load data/S3/Hedge_LowRes.jpg, Hedge, 0.5, 0.5
+
+#Concrete
+Load data/EG881/concrete/smoothconcrete1_white.jpg, WhiteConcrete, 0.1, 0.1
+
+#Railings
+Load data/glasselevator1.gif, RailingA, 0.25, 1
+Load data/S3/BarRailing2.png, ParkingRailing, 0.25, 0.25
+Load data/S3/BarColumn1.jpg, BarColumn1, 0.1, 0.1
+Load data/S3/BarHeader1.jpg, ParkingRailingHeader, 0.1, 0.1
+Load data/S3/BarHeader1.jpg, ParkingExtWall, 0.1, 0.1
+
+#Glass
+Load data/S3/glassside2.png, GlassRail1, 0.2, 0.2
+Load data/S3/glassside1.png, GlassRail2, 0.2, 0.2
+
+LoadAlphaBlend data/windows44.jpg, data/windows44-spec.png, data/S3/WindowsSpec1.jpg, ExteriorRailingSpec, true, 0.05, 0.25
+
+<EndTextures>
+
+#Floor Assignments
+
+<Floor -1>
+    ID = B
+    Name = B
+    Type = Basement
+    Height = 16
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor -2>
+    ID = SB
+    Name = SB
+    Type = Basement
+    Height = 16
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor -3>
+    ID = LSB
+    Name = LSB
+    Type = Basement
+    Height = 10.5
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor 0>
+    ID = L
+    Name = Ground Level
+    Type = Lobby
+    Height = 14.5
+    InterfloorHeight = 2.5
+    Altitude = -1.5
+    Group = 0 - 16
+<EndFloor>
+
+<Floor 1>
+    ID = GH
+    Name = Great Hall
+    Type = Lobby
+	Height = 10.5
+    InterfloorHeight = 2.5
+    Group = 0 - 16
+<EndFloor>
+
+<Floor 2>
+    ID = EH
+    Name = Event Halls
+    Type = Lobby
+	Height = 10.5
+    InterfloorHeight = 2.5
+    Group = 0 - 16
+<EndFloor>
+
+<Floors 3 to 13>
+    ID = %floor% -  1
+    Name = Parking Level
+    Type = Parking
+	Height = 10.5
+    InterfloorHeight = 2.5
+	Group = 0 - 16
+<EndFloors>
+
+<Floor 14>
+    ID = %floor%
+    Name = Parking Level
+    Type = Parking
+	Height = 10.5
+    InterfloorHeight = 2.5
+	Group = 0 - 16
+<EndFloor>
+
+<EndFloors>
+
+#Outdoors
+
+<Floor 0>
+AddFloor PoolDeck101, lt_graypavers, 0, 295, -20, 395, 20, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck102, lt_graypavers, 0, 295, -330, 395, -300, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck103, lt_graypavers, 0, 295, 300, 395, 330, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck104, Concrete1, 0, 295, -300, 395, -90, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck105, Concrete1, 0, 295, 90, 395, 300, 2.5, 2.5, false, false, 0, 0, true
+
+AddFloor PoolDeck106, lt_graypavers, 0, 295, 20, 335, 90, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck107, lt_graypavers, 0, 295, -90, 335, -20, 2.5, 2.5, false, false, 0, 0, true
+
+AddFloor PoolDeck108, lt_graypavers, 0, 335, 20, 365, 90, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck109, lt_graypavers, 0, 335, -90, 365, -20, 2.5, 2.5, false, false, 0, 0, true
+
+
+AddFloor Grass101, Grass, 0, 365, 20, 395, 90, 2.5, 2.5, false, false, 0, 0, true
+AddFloor Grass102, Grass, 0, 365, -90, 395, -20, 2.5, 2.5, false, false, 0, 0, true
+
+
+AddFloor DeckCeiling101, WhiteConcrete, 0, 295, -300, 335, -30, %fullheight%, %fullheight%, false, false, 0, 0, true
+AddFloor DeckCeiling102, WhiteConcrete, 0, 295, 30, 335, 300, %fullheight%, %fullheight%, false, false, 0, 0, true
+
+#Beams
+AddWall outdoorbeam1, WhiteConcrete, 0, 295, 30, 335, 30, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam2, WhiteConcrete, 0, 295, 300, 335, 300, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam3, WhiteConcrete, 0, 335, 30, 335, 80, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam4, WhiteConcrete, 0, 295, -30, 335, -30, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam5, WhiteConcrete, 0, 295, -300, 335, -300, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam6, WhiteConcrete, 0, 335, -30, 335, -80, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+
+#ExteriorWalls
+DrawWalls = True, True, True, True, True, True
+AddWall Wall101, WhiteConcrete, 0, 295, 90, 395, 90, %fullheight%, %fullheight%, 0, 0, 0, 0, false
+AddWall Wall102, WhiteConcrete, 0, 395, 90, 395, 300, %fullheight%, %fullheight%, 0, 0, 0, 0, false
+AddWall Wall103, WhiteConcrete, 0, 295, 300, 395, 300, %fullheight%, %fullheight%, 0, 0, 0, 0, false
+AddWall Wall104, WhiteConcrete, 0, 295, -90, 395, -90, %fullheight%, %fullheight%, 0, 0, 0, 0, false
+AddWall Wall105, WhiteConcrete, 0, 395, -90, 395, -300, %fullheight%, %fullheight%, 0, 0, 0, 0, false
+AddWall Wall106, WhiteConcrete, 0, 295, -300, 395, -300, %fullheight%, %fullheight%, 0, 0, 0, 0, false
+AddWall Wall107, Stucco1, 0, 365, 63, 365, 90, 0.6, 17, 0, 0, 0, 0, false
+AddWall Wall108, Stucco1, 0, 365, -63, 365, -90, 0.6, 17, 0, 0, 0, 0, false
+AddWall Wall109, Stucco1, 0, 345, 63, 345, 80, 0.6, 12, 0, 0, 0, 0, false
+AddWall Wall110, Stucco1, 0, 345, -63, 345, -80, 0.6, 12, 0, 0, 0, 0, false
+
+#Exterior Walls
+AddWall ExtWallP101, Stucco1, 0, 335, 80, 345, 80, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWallP102, Stucco1, 0, 335, 80, 335, 90, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+#TextureOveridde MainWindowsB, MainWindowsIntB, MainWindowsB, MainWindowsB, MainWindowsB, MainWindowsB
+AddWall ExtWallP103, Stucco1, 0, 345, 80, 345, 90, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+
+AddWall ExtWallP105, Stucco1, 0, 335, -80, 345, -80, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWallP106, Stucco1, 0, 335, -80, 335, -90, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+#TextureOveridde MainWindowsB, MainWindowsIntB, MainWindowsB, MainWindowsB, MainWindowsB, MainWindowsB
+AddWall ExtWallP107, Stucco1, 0, 345, -80, 345, -90, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+
+
+#Columns
+CreateWallBox2 external, ColumnP1I, BarColumn1, 314, -60, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1J, BarColumn1, 314, -31, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, ColumnP1L, BarColumn1, 314, 31, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1M, BarColumn1, 314, 60, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, ColumnP1N, BarColumn1, 334, -60, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1O, BarColumn1, 334, -31, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, ColumnP1P, BarColumn1, 334, 31, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1Q, BarColumn1, 334, 60, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+
+#Trees
+Drawwalls = true, true, false, false, false, false
+AddWall palm1A, datepalm_Trunk, 0.5, 315 - 0.75, -0.75, 315 + 0.75, 0.75, 10, 10, 2.5, 2.5, 0, 0, True
+AddWall palm1B, datepalm_Trunk, 0.5, 315 - 0.75, 0.75, 315 + 0.75, -0.75, 10, 10, 2.5, 2.5, 0, 0, True
+AddWall palm1A, datepalm_Leaves, 0.5, 315 - 10, -0 - 10, 315 + 10 , -0 + 10, 17, 17, 10 + 2.5, 10 + 2.5, 0, 0, True
+AddWall palm1B, datepalm_Leaves, 0.5, 315 - 10, -0 + 10, 315 + 10 , -0 - 10, 17, 17, 10 + 2.5, 10 + 2.5, 0, 0, True
+AddFloor palm1, CirclePlanter1, 0, 315 - 2.5, -0 - 2.5, 315 + 2.5 , -0 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm2A, datepalm_Trunk, 0.5, 345 - 0.75, -0.75, 345 + 0.75, 0.75, 10, 10, 2.5, 2.5, 0, 0, True
+AddWall palm2B, datepalm_Trunk, 0.5, 345 - 0.75, 0.75, 345 + 0.75, -0.75, 10, 10, 2.5, 2.5, 0, 0, True
+AddWall palm2A, datepalm_Leaves, 0.5, 345 - 10, -0 - 10, 345 + 10 , -0 + 10, 17, 17, 10 + 2.5, 10 + 2.5, 0, 0, True
+AddWall palm2B, datepalm_Leaves, 0.5, 345 - 10, -0 + 10, 345 + 10 , -0 - 10, 17, 17, 10 + 2.5, 10 + 2.5, 0, 0, True
+AddFloor palm2, CirclePlanter1, 0, 345 - 2.5, -0 - 2.5, 345 + 2.5 , -0 + 2.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm3A, datepalm_Trunk, 0.5, 375 - 0.75, -0.75, 375 + 0.75, 0.75, 10, 10, 2.5, 2.5, 0, 0, True
+AddWall palm3B, datepalm_Trunk, 0.5, 375 - 0.75, 0.75, 375 + 0.75, -0.75, 10, 10, 2.5, 2.5, 0, 0, True
+AddWall palm3A, datepalm_Leaves, 0.5, 375 - 10, -0 - 10, 375 + 10 , -0 + 10, 17, 17, 10 + 2.5, 10 + 2.5, 0, 0, True
+AddWall palm3B, datepalm_Leaves, 0.5, 375 - 10, -0 + 10, 375 + 10 , -0 - 10, 17, 17, 10 + 2.5, 10 + 2.5, 0, 0, True
+AddFloor palm3, CirclePlanter1, 0, 375 - 2.5, -0 - 2.5, 375 + 2.5 , -0 + 2.5, 2.55, 2.55, 1, 1, True
+
+<EndFloor>
+
+<Floor 1>
+AddFloor PoolDeck101A, dark_graypavers, 0, 295, 30, 315, 300, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck101B, lt_graypavers, 0, 315, 30, 335, 300, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck102, lt_graypavers, 0, 335, 90, 395, 130, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck103, lt_graypavers, 0, 375, 130, 395, 260, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck104, lt_graypavers, 0, 335, 260, 395, 300, 2.5, 2.5, false, false, 0, 0, true
+#AddFloor PoolDeck105, Grass, 0, 385, 90, 395, 300, 2.5, 2.5, false, false, 0, 0, true
+
+AddFloor PoolDeck106A, dark_graypavers, 0, 295, -300, 315, -30, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck106B, lt_graypavers, 0, 315, -300, 335, -30, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck107, lt_graypavers, 0, 335, -130, 395, -90, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck108, lt_graypavers, 0, 375, -260, 395, -130, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck109, lt_graypavers, 0, 335, -300, 395, -260, 2.5, 2.5, false, false, 0, 0, true
+#AddFloor PoolDeck110, Grass, 0, 385, -300, 395, -90, 2.5, 2.5, false, false, 0, 0, true
+
+
+
+AddFloor DeckCeiling101, WhiteConcrete, 0, 295, -300, 315, -30, %fullheight%, %fullheight%, false, false, 0, 0, true
+AddFloor DeckCeiling102, WhiteConcrete, 0, 295, 30, 315, 300, %fullheight%, %fullheight%, false, false, 0, 0, true
+AddFloor DeckCeiling103, WhiteConcrete, 0, 315, 80, 335, 90, %fullheight%, %fullheight%, false, false, 0, 0, true
+AddFloor DeckCeiling104, WhiteConcrete, 0, 315, -90, 335, -80, %fullheight%, %fullheight%, false, false, 0, 0, true
+
+
+AddWall outdoorbeam4, WhiteConcrete, 0, 295, -30, 315, -30, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+
+
+#Beams
+AddWall outdoorbeam1, WhiteConcrete, 0, 295, 30, 315, 30, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam2, WhiteConcrete, 0, 295, 300, 315, 300, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam3, WhiteConcrete, 0, 315, 30, 315, 300, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam4, WhiteConcrete, 0, 295, -30, 315, -30, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam5, WhiteConcrete, 0, 295, -300, 315, -300, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam6, WhiteConcrete, 0, 315, -30, 315, -300, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam7, WhiteConcrete, 0, 315, 80, 335, 80, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam8, WhiteConcrete, 0, 315, 90, 335, 90, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam9, WhiteConcrete, 0, 315, -80, 335, -80, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam10, WhiteConcrete, 0, 315, -90, 335, -90, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+
+#Columns
+CreateWallBox2 external, ColumnP1A, BarColumn1, 314, -299, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1B, BarColumn1, 314, -270, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1C, BarColumn1, 314, -240, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1D, BarColumn1, 314, -210, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1E, BarColumn1, 314, -180, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1F, BarColumn1, 314, -150, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1G, BarColumn1, 314, -120, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1H, BarColumn1, 314, -90, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1I, BarColumn1, 314, -60, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1J, BarColumn1, 314, -31, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, ColumnP1L, BarColumn1, 314, 31, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1M, BarColumn1, 314, 60, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1N, BarColumn1, 314, 90, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1O, BarColumn1, 314, 120, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1P, BarColumn1, 314, 150, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1Q, BarColumn1, 314, 180, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1R, BarColumn1, 314, 210, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1S, BarColumn1, 314, 240, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1T, BarColumn1, 314, 270, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1U, BarColumn1, 314, 299, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+
+#Exterior Walls
+AddWall ExtWallP101, Stucco1, 0, 335, 80, 345, 80, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWallP102, Stucco1, 0, 335, 80, 335, 90, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+TextureOveridde MainWindowsB, MainWindowsIntB, MainWindowsB, MainWindowsIntB, MainWindowsB, MainWindowsB
+DrawWalls = True, False, True, True, True, True
+AddWall IntWallP103, MainWindowsIntB, 0, 345, 80, 345, 90, %fullheight%, %fullheight%, 0, 0, 0.5, 1, False
+DrawWalls = False, True, True, True, True, True
+AddWall ExtWallP103, MainWindowsB, 0, 345, 80, 345, 90, %fullheight%, %fullheight%, 2.5, 2.5, 0.5, 1, True
+DrawWalls = True, True, True, True, True, True
+AddWall ExtWallP104, Stucco1, 0, 335, 90, 345, 90, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+
+AddWall ExtWallP105, Stucco1, 0, 335, -80, 345, -80, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWallP106, Stucco1, 0, 335, -80, 335, -90, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall IntWallP107, MainWindowsIntB, 0, 345, -90, 345, -80, %fullheight%, %fullheight%, 0, 0, 0.5, 1, False
+DrawWalls = False, True, True, True, True, True
+AddWall ExtWallP107, MainWindowsB, 0, 345, -90, 345, -80, %fullheight%, %fullheight%, 2.5, 2.5, 0.5, 1, True
+DrawWalls = True, True, True, True, True, True
+AddWall ExtWallP108, Stucco1, 0, 335, -90, 345, -90, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+
+#Pools
+AddFloor Pool101, Pool, 0.5, 335, 130, 375, 260, 1.51, 1.51, 0.11, 0.11, True
+AddWall PoolTile101A, PoolTile, 0, 335, 130, 335, 260, 2.51, 2.51, 0, 0, 0, 0, True
+AddWall PoolTile101B, PoolTile, 0, 375, 130, 375, 260, 2.51, 2.51, 0, 0, 0, 0, True
+AddWall PoolTile101C, PoolTile, 0, 335, 130, 375, 130, 2.51, 2.51, 0, 0, 0, 0, True
+AddWall PoolTile101D, PoolTile, 0, 335, 260, 375, 260, 2.51, 2.51, 0, 0, 0, 0, True
+
+
+AddFloor Pool102, Pool, 0.5, 335, -260, 375, -130, 1.51, 1.51, 0.11, 0.11, True
+AddWall PoolTile102A, PoolTile, 0, 335, -130, 335, -260, 2.51, 2.51, 0, 0, 0, 0, True
+AddWall PoolTile102B, PoolTile, 0, 375, -130, 375, -260, 2.51, 2.51, 0, 0, 0, 0, True
+AddWall PoolTile102C, PoolTile, 0, 335, -130, 375, -130, 2.51, 2.51, 0, 0, 0, 0, True
+AddWall PoolTile102D, PoolTile, 0, 335, -260, 375, -260, 2.51, 2.51, 0, 0, 0, 0, True
+
+#Trees
+Drawwalls = true, true, false, false, false, false
+AddWall palm1A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -290 - 0.75, 390 + 0.75 , -290 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm1B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -290 + 0.75, 390 + 0.75 , -290 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm1A, coconutpalmmedium_Leaves, 0.5, 390 - 5, -290 - 5, 390 + 5 , -290 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm1B, coconutpalmmedium_Leaves, 0.5, 390 - 5, -290 + 5, 390 + 5 , -290 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm1, CirclePlanter1, 0, 390 - 1.5, -290 - 1.5, 390 + 1.5 , -290 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm2A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -260 - 0.75, 390 + 0.75 , -260 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm2B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -260 + 0.75, 390 + 0.75 , -260 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm2A, coconutpalmmedium_Leaves, 0.5, 390 - 5, -260 - 5, 390 + 5 , -260 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm2B, coconutpalmmedium_Leaves, 0.5, 390 - 5, -260 + 5, 390 + 5 , -260 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm2, CirclePlanter1, 0, 390 - 1.5, -260 - 1.5, 390 + 1.5 , -260 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm3A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -230 - 0.75, 390 + 0.75 , -230 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm3B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -230 + 0.75, 390 + 0.75 , -230 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm3A, coconutpalmmedium_Leaves, 0.5, 390 - 5, -230 - 5, 390 + 5 , -230 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm3B, coconutpalmmedium_Leaves, 0.5, 390 - 5, -230 + 5, 390 + 5 , -230 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm3, CirclePlanter1, 0, 390 - 1.5, -230 - 1.5, 390 + 1.5 , -230 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm4A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -200 - 0.75, 390 + 0.75 , -200 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm4B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -200 + 0.75, 390 + 0.75 , -200 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm4A, coconutpalmmedium_Leaves, 0.5, 390 - 5, -200 - 5, 390 + 5 , -200 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm4B, coconutpalmmedium_Leaves, 0.5, 390 - 5, -200 + 5, 390 + 5 , -200 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm4, CirclePlanter1, 0, 390 - 1.5, -200 - 1.5, 390 + 1.5 , -200 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm5A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -170 - 0.75, 390 + 0.75 , -170 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm5B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -170 + 0.75, 390 + 0.75 , -170 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm5A, coconutpalmmedium_Leaves, 0.5, 390 - 5, -170 - 5, 390 + 5 , -170 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm5B, coconutpalmmedium_Leaves, 0.5, 390 - 5, -170 + 5, 390 + 5 , -170 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm5, CirclePlanter1, 0, 390 - 1.5, -170 - 1.5, 390 + 1.5 , -170 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm6A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -140 - 0.75, 390 + 0.75 , -140 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm6B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -140 + 0.75, 390 + 0.75 , -140 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm6A, coconutpalmmedium_Leaves, 0.5, 390 - 5, -140 - 5, 390 + 5 , -140 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm6B, coconutpalmmedium_Leaves, 0.5, 390 - 5, -140 + 5, 390 + 5 , -140 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm6, CirclePlanter1, 0, 390 - 1.5, -140 - 1.5, 390 + 1.5 , -140 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm7A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -110 - 0.75, 390 + 0.75 , -110 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm7B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, -110 + 0.75, 390 + 0.75 , -110 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm7A, coconutpalmmedium_Leaves, 0.5, 390 - 5, -110 - 5, 390 + 5 , -110 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm7B, coconutpalmmedium_Leaves, 0.5, 390 - 5, -110 + 5, 390 + 5 , -110 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm7, CirclePlanter1, 0, 390 - 1.5, -110 - 1.5, 390 + 1.5 , -110 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm8A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 110 - 0.75, 390 + 0.75 , 110 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm8B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 110 + 0.75, 390 + 0.75 , 110 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm8A, coconutpalmmedium_Leaves, 0.5, 390 - 5, 110 - 5, 390 + 5 , 110 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm8B, coconutpalmmedium_Leaves, 0.5, 390 - 5, 110 + 5, 390 + 5 , 110 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm8, CirclePlanter1, 0, 390 - 1.5, 110 - 1.5, 390 + 1.5 , 110 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm9A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 140 - 0.75, 390 + 0.75 , 140 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm9B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 140 + 0.75, 390 + 0.75 , 140 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm9A, coconutpalmmedium_Leaves, 0.5, 390 - 5, 140 - 5, 390 + 5 , 140 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm9B, coconutpalmmedium_Leaves, 0.5, 390 - 5, 140 + 5, 390 + 5 , 140 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm9, CirclePlanter1, 0, 390 - 1.5, 140 - 1.5, 390 + 1.5 , 140 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm10A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 170 - 0.75, 390 + 0.75 , 170 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm10B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 170 + 0.75, 390 + 0.75 , 170 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm10A, coconutpalmmedium_Leaves, 0.5, 390 - 5, 170 - 5, 390 + 5 , 170 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm10B, coconutpalmmedium_Leaves, 0.5, 390 - 5, 170 + 5, 390 + 5 , 170 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm10, CirclePlanter1, 0, 390 - 1.5, 170 - 1.5, 390 + 1.5 , 170 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm11A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 200 - 0.75, 390 + 0.75 , 200 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm11B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 200 + 0.75, 390 + 0.75 , 200 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm11A, coconutpalmmedium_Leaves, 0.5, 390 - 5, 200 - 5, 390 + 5 , 200 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm11B, coconutpalmmedium_Leaves, 0.5, 390 - 5, 200 + 5, 390 + 5 , 200 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm11, CirclePlanter1, 0, 390 - 1.5, 200 - 1.5, 390 + 1.5 , 200 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm12A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 230 - 0.75, 390 + 0.75 , 230 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm12B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 230 + 0.75, 390 + 0.75 , 230 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm12A, coconutpalmmedium_Leaves, 0.5, 390 - 5, 230 - 5, 390 + 5 , 230 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm12B, coconutpalmmedium_Leaves, 0.5, 390 - 5, 230 + 5, 390 + 5 , 230 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm12, CirclePlanter1, 0, 390 - 1.5, 230 - 1.5, 390 + 1.5 , 230 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm14A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 260 - 0.75, 390 + 0.75 , 260 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm14B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 260 + 0.75, 390 + 0.75 , 260 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm14A, coconutpalmmedium_Leaves, 0.5, 390 - 5, 260 - 5, 390 + 5 , 260 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm14B, coconutpalmmedium_Leaves, 0.5, 390 - 5, 260 + 5, 390 + 5 , 260 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm14, CirclePlanter1, 0, 390 - 1.5, 260 - 1.5, 390 + 1.5 , 260 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm14A, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 290 - 0.75, 390 + 0.75 , 290 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm14B, coconutpalmmedium_Trunk, 0.5, 390 - 0.75, 290 + 0.75, 390 + 0.75 , 290 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm14A, coconutpalmmedium_Leaves, 0.5, 390 - 5, 290 - 5, 390 + 5 , 290 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm14B, coconutpalmmedium_Leaves, 0.5, 390 - 5, 290 + 5, 390 + 5 , 290 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm14, CirclePlanter1, 0, 390 - 1.5, 290 - 1.5, 390 + 1.5 , 290 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm16A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -290 - 0.75, 320 + 0.75 , -290 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm16B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -290 + 0.75, 320 + 0.75 , -290 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm16A, coconutpalmmedium_Leaves, 0.5, 320 - 5, -290 - 5, 320 + 5 , -290 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm16B, coconutpalmmedium_Leaves, 0.5, 320 - 5, -290 + 5, 320 + 5 , -290 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm16, CirclePlanter1, 0, 320 - 1.5, -290 - 1.5, 320 + 1.5 , -290 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm17A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -260 - 0.75, 320 + 0.75 , -260 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm17B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -260 + 0.75, 320 + 0.75 , -260 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm17A, coconutpalmmedium_Leaves, 0.5, 320 - 5, -260 - 5, 320 + 5 , -260 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm17B, coconutpalmmedium_Leaves, 0.5, 320 - 5, -260 + 5, 320 + 5 , -260 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm17, CirclePlanter1, 0, 320 - 1.5, -260 - 1.5, 320 + 1.5 , -260 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm18A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -230 - 0.75, 320 + 0.75 , -230 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm18B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -230 + 0.75, 320 + 0.75 , -230 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm18A, coconutpalmmedium_Leaves, 0.5, 320 - 5, -230 - 5, 320 + 5 , -230 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm18B, coconutpalmmedium_Leaves, 0.5, 320 - 5, -230 + 5, 320 + 5 , -230 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm18, CirclePlanter1, 0, 320 - 1.5, -230 - 1.5, 320 + 1.5 , -230 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm19A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -200 - 0.75, 320 + 0.75 , -200 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm19B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -200 + 0.75, 320 + 0.75 , -200 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm19A, coconutpalmmedium_Leaves, 0.5, 320 - 5, -200 - 5, 320 + 5 , -200 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm19B, coconutpalmmedium_Leaves, 0.5, 320 - 5, -200 + 5, 320 + 5 , -200 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm19, CirclePlanter1, 0, 320 - 1.5, -200 - 1.5, 320 + 1.5 , -200 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm20A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -170 - 0.75, 320 + 0.75 , -170 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm20B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -170 + 0.75, 320 + 0.75 , -170 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm20A, coconutpalmmedium_Leaves, 0.5, 320 - 5, -170 - 5, 320 + 5 , -170 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm20B, coconutpalmmedium_Leaves, 0.5, 320 - 5, -170 + 5, 320 + 5 , -170 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm20, CirclePlanter1, 0, 320 - 1.5, -170 - 1.5, 320 + 1.5 , -170 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm21A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -140 - 0.75, 320 + 0.75 , -140 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm21B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -140 + 0.75, 320 + 0.75 , -140 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm21A, coconutpalmmedium_Leaves, 0.5, 320 - 5, -140 - 5, 320 + 5 , -140 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm21B, coconutpalmmedium_Leaves, 0.5, 320 - 5, -140 + 5, 320 + 5 , -140 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm21, CirclePlanter1, 0, 320 - 1.5, -140 - 1.5, 320 + 1.5 , -140 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm22A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -110 - 0.75, 320 + 0.75 , -110 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm22B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, -110 + 0.75, 320 + 0.75 , -110 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm22A, coconutpalmmedium_Leaves, 0.5, 320 - 5, -110 - 5, 320 + 5 , -110 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm22B, coconutpalmmedium_Leaves, 0.5, 320 - 5, -110 + 5, 320 + 5 , -110 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm22, CirclePlanter1, 0, 320 - 1.5, -110 - 1.5, 320 + 1.5 , -110 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm23A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 110 - 0.75, 320 + 0.75 , 110 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm23B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 110 + 0.75, 320 + 0.75 , 110 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm23A, coconutpalmmedium_Leaves, 0.5, 320 - 5, 110 - 5, 320 + 5 , 110 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm23B, coconutpalmmedium_Leaves, 0.5, 320 - 5, 110 + 5, 320 + 5 , 110 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm23, CirclePlanter1, 0, 320 - 1.5, 110 - 1.5, 320 + 1.5 , 110 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm24A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 140 - 0.75, 320 + 0.75 , 140 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm24B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 140 + 0.75, 320 + 0.75 , 140 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm24A, coconutpalmmedium_Leaves, 0.5, 320 - 5, 140 - 5, 320 + 5 , 140 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm24B, coconutpalmmedium_Leaves, 0.5, 320 - 5, 140 + 5, 320 + 5 , 140 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm24, CirclePlanter1, 0, 320 - 1.5, 140 - 1.5, 320 + 1.5 , 140 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm25A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 170 - 0.75, 320 + 0.75 , 170 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm25B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 170 + 0.75, 320 + 0.75 , 170 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm25A, coconutpalmmedium_Leaves, 0.5, 320 - 5, 170 - 5, 320 + 5 , 170 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm25B, coconutpalmmedium_Leaves, 0.5, 320 - 5, 170 + 5, 320 + 5 , 170 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm25, CirclePlanter1, 0, 320 - 1.5, 170 - 1.5, 320 + 1.5 , 170 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm26A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 200 - 0.75, 320 + 0.75 , 200 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm26B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 200 + 0.75, 320 + 0.75 , 200 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm26A, coconutpalmmedium_Leaves, 0.5, 320 - 5, 200 - 5, 320 + 5 , 200 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm26B, coconutpalmmedium_Leaves, 0.5, 320 - 5, 200 + 5, 320 + 5 , 200 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm26, CirclePlanter1, 0, 320 - 1.5, 200 - 1.5, 320 + 1.5 , 200 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm27A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 230 - 0.75, 320 + 0.75 , 230 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm27B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 230 + 0.75, 320 + 0.75 , 230 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm27A, coconutpalmmedium_Leaves, 0.5, 320 - 5, 230 - 5, 320 + 5 , 230 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm27B, coconutpalmmedium_Leaves, 0.5, 320 - 5, 230 + 5, 320 + 5 , 230 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm27, CirclePlanter1, 0, 320 - 1.5, 230 - 1.5, 320 + 1.5 , 230 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm28A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 260 - 0.75, 320 + 0.75 , 260 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm28B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 260 + 0.75, 320 + 0.75 , 260 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm28A, coconutpalmmedium_Leaves, 0.5, 320 - 5, 260 - 5, 320 + 5 , 260 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm28B, coconutpalmmedium_Leaves, 0.5, 320 - 5, 260 + 5, 320 + 5 , 260 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm28, CirclePlanter1, 0, 320 - 1.5, 260 - 1.5, 320 + 1.5 , 260 + 1.5, 2.55, 2.55, 1, 1, True
+
+AddWall palm29A, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 290 - 0.75, 320 + 0.75 , 290 + 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm29B, coconutpalmmedium_Trunk, 0.5, 320 - 0.75, 290 + 0.75, 320 + 0.75 , 290 - 0.75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm29A, coconutpalmmedium_Leaves, 0.5, 320 - 5, 290 - 5, 320 + 5 , 290 + 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddWall palm29B, coconutpalmmedium_Leaves, 0.5, 320 - 5, 290 + 5, 320 + 5 , 290 - 5, 10, 10, 18 + 2.5, 18 + 2.5, 0, 0, True
+AddFloor palm29, CirclePlanter1, 0, 320 - 1.5, 290 - 1.5, 320 + 1.5 , 290 + 1.5, 2.55, 2.55, 1, 1, True
+
+
+#Railings
+AddWall ExtRailing1, GlassRail2, 0, 395, 90, 395, 300, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing2, GlassRail2, 0, 295, 30, 335, 30, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing3, GlassRail2, 0, 295, 300, 395, 300, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing4, GlassRail2, 0, 335, 30, 335, 80, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing5, GlassRail2, 0, 365, 90, 395, 90, 4, 4, 2.5, 2.5, 0, 0, True
+
+AddWall ExtRailing6, GlassRail2, 0, 395, -90, 395, -300, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing7, GlassRail2, 0, 295, -30, 335, -30, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing8, GlassRail2, 0, 295, -300, 395, -300, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing9, GlassRail2, 0, 335, -30, 335, -80, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing10, GlassRail2, 0, 365, -90, 395, -90, 4, 4, 2.5, 2.5, 0, 0, True
+
+<EndFloor>
+
+<Floor 2>
+AddFloor PoolDeck101, dark_graypavers, 0, 295, 30, 315, 300, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck102, dark_graypavers, 0, 315, 80, 336, 90, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck103, dark_graypavers, 0, 295, -300, 315, -30, 2.5, 2.5, false, false, 0, 0, true
+AddFloor PoolDeck104, dark_graypavers, 0, 315, -90, 336, -80, 2.5, 2.5, false, false, 0, 0, true
+AddFloor DeckCeiling101, WhiteConcrete, 0, 295, -300, 315, -60, %fullheight%, %fullheight%, false, false, 0, 0, true
+AddFloor DeckCeiling102, WhiteConcrete, 0, 295, 60, 315, 300, %fullheight%, %fullheight%, false, false, 0, 0, true
+AddFloor DeckCeiling103, WhiteConcrete, 0, 315, 80, 335, 90, %fullheight%, %fullheight%, false, false, 0, 0, true
+AddFloor DeckCeiling104, WhiteConcrete, 0, 315, -90, 335, -80, %fullheight%, %fullheight%, false, false, 0, 0, true
+
+#Beams
+AddWall outdoorbeam1, WhiteConcrete, 0, 295, 60, 315, 60, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam2, WhiteConcrete, 0, 295, 300, 315, 300, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam3, WhiteConcrete, 0, 315, 60, 315, 300, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam4, WhiteConcrete, 0, 295, -60, 315, -60, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam5, WhiteConcrete, 0, 295, -300, 315, -300, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam6, WhiteConcrete, 0, 315, -60, 315, -300, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam7, WhiteConcrete, 0, 315, 80, 335, 80, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam8, WhiteConcrete, 0, 315, 90, 335, 90, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam9, WhiteConcrete, 0, 315, -80, 335, -80, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+AddWall outdoorbeam10, WhiteConcrete, 0, 315, -90, 335, -90, 2.5, 2.5, %fullheight%, %fullheight%, 0, 0, True
+
+#Columns
+CreateWallBox2 external, ColumnP1A, BarColumn1, 314, -299, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1B, BarColumn1, 314, -270, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1C, BarColumn1, 314, -240, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1D, BarColumn1, 314, -210, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1E, BarColumn1, 314, -180, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1F, BarColumn1, 314, -150, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1G, BarColumn1, 314, -120, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1H, BarColumn1, 314, -90, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1I, BarColumn1, 314, -61, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, ColumnP1M, BarColumn1, 314, 61, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1N, BarColumn1, 314, 90, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1O, BarColumn1, 314, 120, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1P, BarColumn1, 314, 150, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1Q, BarColumn1, 314, 180, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1R, BarColumn1, 314, 210, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1S, BarColumn1, 314, 240, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1T, BarColumn1, 314, 270, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, ColumnP1U, BarColumn1, 314, 299, 1.9, 1.9, %fullheight%, 0, 0, 0, true, true, false, false
+
+#Exterior Walls
+AddWall ExtWallP101, Stucco1, 0, 335, 80, 345, 80, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWallP102, Stucco1, 0, 335, 80, 335, 90, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+TextureOveridde MainWindowsB, MainWindowsIntB, MainWindowsB, MainWindowsIntB, MainWindowsB, MainWindowsB
+DrawWalls = True, False, True, True, True, True
+AddWall IntWallP103, MainWindowsIntB, 0, 345, 80, 345, 90, %fullheight%, %fullheight%, 0, 0, 0.5, 1, False
+DrawWalls = False, True, True, True, True, True
+AddWall ExtWallP103, MainWindowsB, 0, 345, 80, 345, 90, %fullheight%, %fullheight%, 2.5, 2.5, 0.5, 1, True
+DrawWalls = True, True, True, True, True, True
+AddWall ExtWallP104, Stucco1, 0, 335, 90, 345, 90, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+
+AddWall ExtWallP105, Stucco1, 0, 335, -80, 345, -80, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall ExtWallP106, Stucco1, 0, 335, -80, 335, -90, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+AddWall IntWallP107, MainWindowsIntB, 0, 345, -90, 345, -80, %fullheight%, %fullheight%, 0, 0, 0.5, 1, False
+DrawWalls = False, True, True, True, True, True
+AddWall ExtWallP107, MainWindowsB, 0, 345, -90, 345, -80, %fullheight%, %fullheight%, 2.5, 2.5, 0.5, 1, True
+DrawWalls = True, True, True, True, True, True
+AddWall ExtWallP108, Stucco1, 0, 335, -90, 345, -90, %fullheight%, %fullheight%, 2.5, 2.5, 0, 0, True
+
+#Railings
+AddWall ExtRailing1, GlassRail2, 0, 295, 30, 315, 30, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing2, GlassRail2, 0, 315, 30, 315, 80, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing3, GlassRail2, 0, 315, 80, 335, 80, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing4, GlassRail2, 0, 315, 90, 335, 90, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing5, GlassRail2, 0, 315, 90, 315, 300, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing6, GlassRail2, 0, 295, 300, 315, 300, 4, 4, 2.5, 2.5, 0, 0, True
+
+AddWall ExtRailing7, GlassRail2, 0, 295, -30, 315, -30, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing8, GlassRail2, 0, 315, -30, 315, -80, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing9, GlassRail2, 0, 315, -80, 335, -80, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing10, GlassRail2, 0, 315, -90, 335, -90, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing11, GlassRail2, 0, 315, -90, 315, -300, 4, 4, 2.5, 2.5, 0, 0, True
+AddWall ExtRailing12, GlassRail2, 0, 295, -300, 315, -300, 4, 4, 2.5, 2.5, 0, 0, True
+
+<EndFloor>
+
+
+<Floor 3>
+
+#Exterior Walls
+AddWall ExtWallP101, VentsExt, 0, 335, 80, 345, 80, %fullheight%, %fullheight%, 2.5, 2.5, 1, 1, True
+AddWall ExtWallP102, VentsExt, 0, 335, 80, 335, 90, %fullheight%, %fullheight%, 2.5, 2.5, 1, 1, True
+AddWall ExtWallP103, VentsExt, 0, 345, 80, 345, 90, %fullheight%, %fullheight%, 2.5, 2.5, 1, 1, True
+AddWall ExtWallP104, VentsExt, 0, 335, 90, 345, 90, %fullheight%, %fullheight%, 2.5, 2.5, 1, 1, True
+
+AddWall ExtWallP105, VentsExt, 0, 335, -80, 345, -80, %fullheight%, %fullheight%, 2.5, 2.5, 1, 1, True
+AddWall ExtWallP106, VentsExt, 0, 335, -80, 335, -90, %fullheight%, %fullheight%, 2.5, 2.5, 1, 1, True
+AddWall ExtWallP107, VentsExt, 0, 345, -80, 345, -90, %fullheight%, %fullheight%, 2.5, 2.5, 1, 1, True
+AddWall ExtWallP108, VentsExt, 0, 335, -90, 345, -90, %fullheight%, %fullheight%, 2.5, 2.5, 1, 1, True
+
+#Roofs
+AddFloor RoofP1, Concrete1, 0, 295, 60, 315, 300, %interfloorheight%, %interfloorheight%, false, false, 0, 0, True
+AddFloor RoofP2, Concrete1, 0, 295, -300, 315, -60, %interfloorheight%, %interfloorheight%, false, false, 0, 0, True
+AddFloor RoofP3, Concrete1, 0, 315, 80, 335, 90, %interfloorheight%, %interfloorheight%, false, false, 0, 0, True
+AddFloor RoofP4, Concrete1, 0, 315, -90, 335, -80, %interfloorheight%, %interfloorheight%, false, false, 0, 0, True
+
+<EndFloor>
+
+<Floor 4>
+
+#Roofs
+AddFloor RoofP1, Concrete1, 0, 335, 80, 345, 90, %interfloorheight%, %interfloorheight%, false, false, 0, 0, True
+AddFloor RoofP2, Concrete1, 0, 335, -90, 345, -80, %interfloorheight%, %interfloorheight%, false, false, 0, 0, True
+
+<EndFloor>

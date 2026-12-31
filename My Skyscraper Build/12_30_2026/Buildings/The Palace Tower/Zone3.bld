@@ -1,0 +1,2290 @@
+#The Palace Tower Divided Codebase Part 4 of 11
+#(c) 2016, escalatorgeek881
+#(c) 2024, Skyscraper Simulator Showcase
+
+#--------------------------------------------------------------------------------------
+<Globals>
+    Name = The Palace Tower Zone 3
+    Designer = escalatorgeek881, Skyscraper Simulator Showcase
+    Location = 
+    Description = 
+    Version = 1.0.2
+    HorizScale = 1
+    CameraFloor = 80
+    CameraPosition = 0, -115
+    CameraRotation = 0, 0, 0
+    Sky = night
+	Location = 25, -80
+    DateTime = 2457919 #12:00 EDT, 6/14/2017
+	#DynamicSky = RainWind              2457919
+<EndGlobals>
+
+<Textures>
+#Zone 3 Textures
+Load data/EG881/cinderblocks4.jpg, Concrete2, 0.269, 0.5
+Load data/Carpet0021c_S.jpg, Carpet8, 0.2, 0.2
+Load data/EG881/cem_tr2d.jpg, cement, 0.0909, 0.0909
+Load data/EG881/floortile1_white.jpg, FloorTile1, 0.5, 0.5
+Load data/EG881/ceilingtile3x3.jpg, Ceiling1, 0.1, 0.1
+Load data/S3/ceilingtile8A.jpg, Ceiling9, 0.1, 0.1
+Load data/S3/ceilingtile8B.jpg, Ceiling10, 0.1, 0.1
+Load data/dropceilinglights/paraboliclight2C.png, 2x4Light, 1, 1, force
+Load data/dropceilinglights/paraboliclight2B.png, 1x4Light, 1, 1, force
+Load Data/EG881/Doors/servicedoor2_graynovents_push.jpg, Servicedoor4, 1, 1, false
+Load data/vents1b.jpg, VentsExt, 1, 1
+Load data/bracing1.jpg, VentsInt, 1, 1
+Load data/S3/Doors/miscdoor9b_brown_men.jpg, men, 1, 1, false
+Load data/S3/Doors/miscdoor9b_brown_women.jpg, women, 1, 1, false
+Load data/S3/Doors/miscdoor9b_brown_menrev.jpg, menrev, 1, 1, false
+Load data/S3/Doors/miscdoor9b_brown_womenrev.jpg, womenrev, 1, 1, false
+Load data/EG881/Doors/miscdoor9b_brown_pull2.jpg, Door9Pull, 1, 1, false
+Load data/EG881/Doors/miscdoor9b_brown_pull2.jpg, Door9PullRev, -1, 1, false
+Load data/EG881/Doors/miscdoor9b_brown_side.jpg, Door9Side, 1, 1, false
+Load data/square_offices.jpg, WindowsExt, 1, 1
+Load data/S3/square_officesedge.jpg, SqEdge, 1, 1, force
+Load data/EG881/square_offices_int.gif, WindowsInt, 1, 1
+Load data/EG881/square_offices_intwht.gif, WindowsInt2, 1, 1
+Load data/stucco1.jpg, Stucco1, 0.25, 0.25
+Load data/EG881/stucco2f_white2.jpg, Stucco48, 0.25, 0.25
+Load data/EG881/stucco5_dark.jpg, Stucco49, 0.25, 0.25
+Load data/S3/WallSets/bigmarbwall.jpg, bigmarbwall, 1, 1, force
+Load data/S3/WallSets/bigmarbwallinvert.jpg, bigmarbwallinvert, 1, 1, force
+Load data/S3/Trees/coconutpalm_short.png, palm, 1, 1, force
+Load data/S3/Lighting/long_rectangle_chandelier.png, long_rect-ch1, 1, 1, force
+Load data/S3/Lighting/short_rectangle_chandelier.png, short_rect-ch1, 1, 1, force
+Load data/S3/Lighting/long_rectangle_chandelier bottom.png, long_rect-chbtm1, 1, 1, force
+Load data/S3/Lighting/roundchandelier.png, roundch1, 1, 1, force
+Load data/S3/Lighting/roundchandelier2.png, roundch2, 1, 1, force
+Load data/S3/Lighting/roundchandelierbase.png, roundch1base, 1, 1, force
+Load data/dropceilinglights/paraboliclight2A.png, 2x2Light, 1, 1, force
+Load data/S3/Lighting/bulbtrack1lit.png, bulbtrack1lit, 0.5, 2
+Load data/S3/marblediamond2.jpg, DiamondMarble, 0.1, 0.1
+Load data/S3/marblediamond2invert.jpg, DiamondMarbleInvert, 0.1, 0.1
+Load data/marble5c.jpg, marb5, 0.1, 0.1
+Load data/S3/ceilingtile2.jpg, SmallCeilingTile, 1, 1, force
+Load data/S3/FlooringSets/Tiles/tile17.jpg, tile16, 0.25, 0.25
+Load data/S3/brightwhitedrywall.jpg, BrightWhiteDrywall, 0, 0
+Load data/EG881/Doors/miscdoor9b_brown_push.jpg, Door14, 1, 1, false
+Load data/S3/brnmch.jpg, mulch, 10, 10, force
+Load data/graniteTexture_0018c.jpg, Granite8, 0.125, 0.125
+Load data/graniteTexture_0018c.jpg, Granite8B, 1, 1, false
+Load data/EG881/light1z.jpg, Ceiling3Z, 1, 1, false
+Load data/EG881/light1x.jpg, Ceiling3X, 1, 1, false
+Load data/EG881/light1z.jpg, Ceiling3B, 0.05, 1
+Load data/S3/modernceiling1.jpg, CeilingModern, 0.1, 0.1
+Load data/ceilingpanel.jpg, CeilingModern2, 0.1, 0.1
+Load data/S3/blackcarpet1.jpg, Carpet17, 0.2, 0.2
+Load data/S3/bluecarpet1_lowres.jpg, Carpet18, 0.2, 0.2
+Load data/gray2.jpg, GrayDrywall, 0, 0
+Load data/S3/glassside1.png, side17, 0.2, 0.2
+Load data/S3/solidbeam.png, beam, 1, 1, force
+Load data/S3/truss.png, truss, 1, 1, force
+Load data/S3/trussplate.png, plate, 1, 1 
+Load data/EG881/cem_tr2d.jpg, concrete6, 0.1, 0.1
+Load data/miscdoor88b.gif, Door72, 1, 1, false
+Load data/S3/ceilingtile5A.jpg, Ceiling12, 0.1, 0.1
+Load data/S3/FlooringSets/Stone/slate1.jpg, Slate1, 0.2, 0.2
+Load data/S3/DrywallSquare3.jpg, DrywallSq3, 1, 1, force
+Load data/S3/DrywallSquare4.jpg, DrywallSq4, 1, 1, force
+Load data/S3/DrywallSquare4sq.jpg, DrywallSq5_10, 0.1, 0.1
+Load data/S3/Palace_signs/Zone3L.png, Zone3L_sgn, 1, 1, force
+Load data/S3/Palace_signs/Zone3I.png, Zone3I_sgn, 1, 1, force
+Load data/S3/Palace_signs/Zone3U.png, Zone3U_sgn, 1, 1, force
+LoadAlphaBlend data/S3/mirrorceilingtile.jpg, data/S3/mirrorceilingtile-spec.png, data/S3/Mirrors/Mirror3.gif, MirrorCeiling, true, 1, 1, false
+Load data/S3/Boarders/MallBoarder2.jpg, Boarder1, 0, 1, force
+Load data/S3/Lighting/BlueNeonStrip.jpg, BlueNeonStrip, 0, 0
+Load data/wall5.jpg, StripDrywall, 0, 0
+Load data/S3/FlooringSets/Tiles/tile8.jpg, WhiteTiles1, 1, 1
+Load data/S3/Lighting/silverchandeliertier.png, SilverChandelier, 1, 1, force
+Load data/S3/graypavers.jpg, graypavers, 1, 1
+Load data/EG881/grass2.jpg, Grass, 0.125, 0.125
+Load data/S3/Palace_signs/ToGroundLevel2.png, Ground_sgn2, 1, 1, force
+Load data/S3/Palace_signs/ToMezzanineLevel2.png, Mezzanine_sgn2, 1, 1, force
+Load data/S3/Palace_signs/Zones3to6.png, Zones36_sgn, 1, 1, force
+Load data/S3/Palace_signs/Zones3to6Upper.png, Zones36Upper_sgn, 1, 1, force
+Load data/S3/WallSets/bigmarbwallinvert.jpg, blackmarblecolumn, 0.02, 0.02
+Load data/S3/FlooringSets/Tiles/tile19.jpg, tile19, 0.25, 0.25
+Load data/S3/Terrazo/navyblue1.jpg, BlueTerrazo, 0.125, 0.125
+Load data/S3/Terrazo/white1_lowres.jpg, Terrazo2, 0.25, 0.25
+Load data/granite_0008c.jpg, Granite4, 0.125, 0.125
+Load data/granite_0008c.jpg, Granite4B, 1, 1, false
+Load data/EG881/concrete/smoothconcrete1_white.jpg, WhiteConcrete, 0.1, 0.1
+
+
+Load data/black.jpg, RoomSgn, 1, 1
+AddTextRange 8001, 8008, RoomSgn, RoomSgn%number%E, nimbus_sans.ttf, 38, %number%E, -1, -1, -1, -1, center, center, 255, 255, 255, force
+AddTextRange 8001, 8008, RoomSgn, RoomSgn%number%W, nimbus_sans.ttf, 38, %number%W, -1, -1, -1, -1, center, center, 255, 255, 255, force
+
+AddTextRange 8101, 8108, RoomSgn, RoomSgn%number%E, nimbus_sans.ttf, 38, %number%E, -1, -1, -1, -1, center, center, 255, 255, 255, force
+AddTextRange 8101, 8108, RoomSgn, RoomSgn%number%W, nimbus_sans.ttf, 38, %number%W, -1, -1, -1, -1, center, center, 255, 255, 255, force
+
+
+#Water
+Load data/EG881/runningwater.png, Waterfall, 1, 1, false
+ScrollAnim Waterfall, 0, -0.75
+Load data/EG881/runningwater.png, WaterfallB, 1, 1, false
+ScrollAnim WaterfallB, 0, 0.75
+Load data/EG881/runningwater.png, WaterfallC, -1, 1, false
+ScrollAnim WaterfallC, 0, -0.75
+Load data/EG881/water1.jpg, Water2, 0.05, 0.05
+
+<EndTextures>
+
+#Floor Assignments
+<Floor -1>
+    ID = LL1
+    Name = Basement Level 1
+    Type = Basement
+    Height = 8.5
+    InterfloorHeight = 1.5
+    Altitude = -12.5
+<EndFloor>
+
+<Floor -2>
+    ID = LL2
+    Name = Basement Level 2
+    Type = Basement
+    Height = 8.5
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor -3>
+    ID = LL3
+    Name = Basement Level 3
+    Type = Basement
+   Height = 8.5
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor -4>
+    ID = LL4
+    Name = Basement Level 4
+    Type = Basement
+   Height = 8.5
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor -5>
+    ID = LL5
+    Name = Basement Level 5
+    Type = Basement
+	Height = 8.5
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor -6>
+    ID = LL6
+    Name = Basement Level 6
+    Type = Basement
+	Height = 8.5
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor 0>
+    ID = L
+    Name = Ground Level
+    Type = Lobby
+    Height = 10.5
+    InterfloorHeight = 2.5
+    Altitude = -2.5
+    Group = 1
+
+    #This is considerably the street level, and is divided into three parts. The south portion contains the entrance to the residential elevators and observation deck,
+    #the central portion contaions service areas and loading docks, and the north portion is the entrance to the office elevators.
+<EndFloor>
+
+<Floor 1>
+    ID = M
+    Name = Mezzanine Level
+    Type = Lobby
+    Height = 18.5
+    InterfloorHeight = 2.5
+    Group = 0
+
+    #The mezzanine level, part of the lobby, mainly accomodates the double-deck office express elevators and the entrance to the observation deck.
+<EndFloor>
+
+<Floors 2 to 13>
+    ID = %floor% - 1
+    Name = Mezzanine Level
+    Type = Service
+    Height = 8.5
+    InterfloorHeight = 1.5
+
+    #The first 18 floors of Sky I is the tower parking garage.
+<EndFloors>
+
+<Floors 14 to 18>
+    ID = %floor%
+    Name = Mezzanine Level
+    Type = Service
+    Height = 8.5
+    InterfloorHeight = 1.5
+    if[%floor% = 17] Group = 18
+    if[%floor% = 18] Group = 17
+
+    #The first 18 floors of Sky I is the tower parking garage.
+<EndFloors>
+
+<Floor 19>
+    ID = %floor%
+    Name = Interconnection Level
+    Type = Skylobby
+    Height = 10.5
+    InterfloorHeight = 2.5
+    Group = 20, 21
+
+    #This floor accesses the interconnection, where you can access the other buildings in the Skyline Center complex.
+<EndFloor>
+
+<Floor 20>
+    ID = %floor%
+    Name = Skylobby 1
+    Type = Skylobby
+    Height = 10.5
+    InterfloorHeight = 2.5
+    Group = 19, 21
+
+    #This is the skylobby for the Zone 1 offices.
+<EndFloor>
+
+<Floor 21>
+    ID = %floor%
+    Name = Skylobby 1 Service Mezzanine
+    Type = Service
+    Height = 10.5
+    InterfloorHeight = 2.5
+    Group = 19, 20
+
+    #This is a service mezzanine for Skylobby 1.
+<EndFloor>
+
+<Floors 22 to 37>
+    ID = %floor%
+    Name = Office Level %floor%
+    Type = Office
+    Height = 10.5
+    InterfloorHeight = 2.5
+
+    #These floors contain the Zone 1 offices.
+<EndFloors>
+
+<Floors 38 to 39>
+    ID = %floor%
+    Name = Level %floor%
+    Type = Service
+    Height = 10.5
+    InterfloorHeight = 2.5
+
+    #Floor 38 is the top mechanical floor for Zone 1, and Floor 39 is the bottom mechanical floor for Zone 2.
+<EndFloors>
+
+<Floors 40 to 41>
+    ID = %floor%
+    Name = Skylobby 2
+    Type = Skylobby
+    Height = 10.5
+    InterfloorHeight = 2.5
+    Group = 40, 41
+    #This is the skylobby for the Zone 2 offices.
+<EndFloors>
+
+<Floors 42 to 77>
+    ID = %floor%
+    Name = Office Level %floor%
+    Type = Office
+    Height = 10.5
+    InterfloorHeight = 2.5
+
+    #These floors contain the Zone 2 offices.
+<EndFloors>
+
+<Floors 78 to 79>
+    ID = %floor%
+    Name = Level %floor%
+    Type = Service
+    Height = 10.5
+    InterfloorHeight = 2.5
+
+    #Floor 78 is the top mechanical floor for Zone 2, and Floor 79 is the bottom mechanical floor for Zone 3.
+<EndFloors>
+
+<Floors 80 to 81>
+    ID = %floor%
+    Name = Skylobby 3
+    Type = Skylobby
+    Height = 10.5
+    InterfloorHeight = 2.5
+	Group = 80, 81
+
+    #This is the skylobby for the Zone 3 offices.
+<EndFloors>
+
+<Floors 82 to 117>
+    ID = %floor%
+    Name = Office Level %floor%
+    Type = Office
+    Height = 10.5
+    InterfloorHeight = 2.5
+
+    #These floors contain the Zone 3 offices.
+<EndFloors>
+
+<Floors 118 to 119>
+    ID = %floor%
+    Name = Level %floor%
+    Type = Service
+    Height = 10.5
+    InterfloorHeight = 2.5
+
+    #Floor 118 is the top mechanical floor for Zone 3, and Floor 119 is the bottom mechanical floor for Zone 4.
+<EndFloors>
+
+<Floor 79>
+#Floor
+FloorOrientation = top
+Drawwalls = false, true, false, false, false, false
+AddFloor Floor1, cement, 0.5, -135, -135, 135, 135, 0, 0, 0, 0, False
+
+#Ceiling
+FloorOrientation = bottom
+Drawwalls = true, false, false, false, false, false
+AddFloor Floor1, cement, 0.5, -135, -135, 135, 135, %height%, %height%, 0, 0, False
+
+#Internal Windows
+SetAutoSize = false, false
+WallOrientation = left
+DrawWalls = false, true, false, false, false, false
+AddWall FrontVents, VentsInt, 0, -135, -135, 135, -135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 18, 1, False
+AddWall LeftVents, VentsInt, 0, -135, -135, -135, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 18, 1, False
+WallOrientation = right
+DrawWalls = true, false, false, false, false, false
+AddWall RightVents, VentsInt, 0, 135, -135, 135, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 18, 1, False
+AddWall BackVents, VentsInt, 0, -135, 135, 135, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 18, 1, False
+SetAutoSize = true, true
+
+#Inner Core
+Drawwalls = true, true, true, true, true, true
+TextureOverride Concrete2, Concrete2, Concrete2, Concrete2, Concrete2, Concrete2
+AddWall CoreWall1, Concrete2, 0, -15, 25, 15, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall2, Concrete2, 0, -15, 34.95, 15, 34.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall3, Concrete2, 0, -15, 25, -15, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall4, Concrete2, 0, 15, 25, 15, 35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall CoreWall5, Concrete2, 0, -25, -15, -25, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall6, Concrete2, 0, -34.95, -15, -34.95, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall7, Concrete2, 0, -35, -15, -25, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall8, Concrete2, 0, -35, 15, -25, 15, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall CoreWall9, Concrete2, 0, -15, -25, 15, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall10, Concrete2, 0, -5, -34.95, 15, -34.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall11, Concrete2, 0, -15, -35, -15, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall12, Concrete2, 0, 15, -35, 15, -25, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall CoreWall14, Concrete2, 0, 10, -2.66, 35, -2.66, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall15, Concrete2, 0, 10, -2.66, 10, -12, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall16, Concrete2, 0, 10, -12, 15, -12, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall17, Concrete2, 0, 15, -12, 15, -14.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall18, Concrete2, 0, 15, -14.95, 35, -14.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall19, Concrete2, 0, 34.95, -14.95, 34.95, -2.66, %height%, %height%, 0, 0, 0, 0, False
+
+#Interior Walls
+Drawwalls = true, true, true, true, true, true
+AddWall IntWall1, Concrete2, 0, -15, -75, 15, -75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall2, Concrete2, 0, -15, -65, 15, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall3, Concrete2, 0, 15, -75, 15, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall4, Concrete2, 0, -15, -75, -15, -65, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall5, Concrete2, 0, -35, -35, -15, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall6, Concrete2, 0, -5, -25, -5, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall7, Concrete2, 0, -5, -45, 25, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall8, Concrete2, 0, 25, -45, 25, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall9, Concrete2, 0, 25, -15, 35, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall10, Concrete2, 0, 35, -15, 35, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall11, Concrete2, 0, -35, 35, 35, 35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall12, Concrete2, 0, -85, 45, -85, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall14, Concrete2, 0, -75, 45, -75, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall15, Concrete2, 0, -75, 75, -85, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall16, Concrete2, 0, -75, 45, -85, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall17, Concrete2, 0, -55, 45, -55, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall18, Concrete2, 0, -35, 45, -35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall19, Concrete2, 0, -35, 75, -55, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall20, Concrete2, 0, -35, 45, -55, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall21, Concrete2, 0, -15, 45, -15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall22, Concrete2, 0, 15, 45, 15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall23, Concrete2, 0, 15, 75, -15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall24, Concrete2, 0, 15, 45, -15, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall25, Concrete2, 0, 35, 45, 35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall26, Concrete2, 0, 45, 45, 45, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall27, Concrete2, 0, 45, 75, 35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall28, Concrete2, 0, 45, 45, 35, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall29, Concrete2, 0, -114, 25, -114, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall30, Concrete2, 0, -114, 25, -135, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall31, Concrete2, 0, -114, 5, -135, 5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall33, Concrete2, 0, 108.36, 18.37, 125, 18.37, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall34, Concrete2, 0, 108.36, -18.37, 125, -18.37, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall35, Concrete2, 0, 108.36, 18.37, 108.36, -18.37, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall36, Concrete2, 0, 125, 18.37, 125, -18.37, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall37, Concrete2, 0, 55, 25, 75, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall38, Concrete2, 0, 45, -5, 75, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall39, Concrete2, 0, 55, -5, 55, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall40, Concrete2, 0, 75, 35, 75, -5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall41, Concrete2, 0, 45, -15, 75, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall42, Concrete2, 0, 45, -45, 75, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall43, Concrete2, 0, 55, -15, 55, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall44, Concrete2, 0, 75, -15, 75, -45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall45, Concrete2, 0, -75, 35, -75, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall46, Concrete2, 0, -55, 35, -55, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall47, Concrete2, 0, -75, 35, -45, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall48, Concrete2, 0, -75, 5, -45, 5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall49, Concrete2, 0, -75, -5, -45, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall50, Concrete2, 0, -75, -25, -45, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall51, Concrete2, 0, -75, -5, -75, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall52, Concrete2, 0, -45, -5, -45, -35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall53, Concrete2, 0, -35, 15, -35, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall54, Concrete2, 0, -75, -35, -45, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall55, Concrete2, 0, -75, -25, -75, -35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall56, Concrete2, 0, 45, -15, 45, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall57, Concrete2, 0, 45, 35, 75, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall58, Concrete2, 0, 45, -5, 45, 5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall59, Concrete2, 0, -114, 25, -114, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall60, Concrete2, 0, -114, 35, -75, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall61, Concrete2, 0, -135, 45, -85, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall62, Concrete2, 0, -75, -5, -75, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall63, Concrete2, 0, -75, -45, -15, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall64, Concrete2, 0, -75, -45, -75, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall65, Concrete2, 0, -15, -65, -15, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall66, Concrete2, 0, 15, -65, 45, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall67, Concrete2, 0, 45, -65, 45, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall68, Concrete2, 0, -75, 75, -55, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall69, Concrete2, 0, -35, 75, -15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall70, Concrete2, 0, 15, 75, 35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall71, Concrete2, 0, 45, 45, 65, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall72, Concrete2, 0, 65, 35, 65, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall73, Concrete2, 0, 75, -15, 108.36, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall74, Concrete2, 0, 75, -5, 100, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall75, Concrete2, 0, 100, -5, 100, 18.37, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall76, Concrete2, 0, 100, 18.37, 108.36, 18.37, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall ElevHall1, Concrete2, 0, -35, 35, -35, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall ElevHall2, Concrete2, 0, -45, 35, -45, 5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall ElevHall3, Concrete2, 0, 45, 35, 45, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall ElevHall4, Concrete2, 0, 35, 35, 35, 15, %height%, %height%, 0, 0, 0, 0, False
+
+ColumnWallBox2 Column1SE, cement, 45, -95 - 7.5, 4, 4, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column1SW, cement, -45, -95 - 7.5, 4, 4, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column1NE, cement, 45, 95 + 7.5, 4, 4, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column1NW, cement, -45, 95 + 7.5, 4, 4, %fullheight%, 0, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column1S, cement, -105, -45, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column5S, cement, 105, -45, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column6S, cement, -105, -75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column7S, cement, -75, -75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column8S, cement, -45, -75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column10S, cement, 45, -75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column11S, cement, 75, -75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column12S, cement, 105, -75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column2N, cement, 75, 45, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column3N, cement, 105, 45, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column4N, cement, -105, 75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column5N, cement, 75, 75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column6N, cement, 105, 75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+
+#Doors
+AddDoor , , False, Servicedoor4, 0, 5, 0, -5 + 1.75, 35, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 8, 0, -5 - 1.75, 35, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, 35, -10 - 1.5, 5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, 35, -10 + 3.5, 5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, -35, -1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, -35, 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 7, 0, 105, 18.37, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 6, 0, -60, 5, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, -75, -1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, -75, 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 2, 0, 65, 40 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 3, 0, 65, 40 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 2, 0, 45, -60 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 3, 0, 45, -60 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, -75, -40 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, -75, -40 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, -15, -60 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, -15, -60 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 5, 0, -120 + 1.75, 45, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 8, 0, -120 - 1.75, 45, 3.5, 8, 0, 1, 1
+
+<EndFloor>
+
+#===================================================================================================================================================================================
+#Zone 3 Skylobby Level 80
+#===================================================================================================================================================================================
+
+<Floor 80>
+#Terraces
+FloorOrientation = top
+Drawwalls = true, true, false, false, false, false
+AddFloor TerraceFloor1, Grass, 0, -135, -65, -65, -135, 2.5, 2.5, 0, 0, True
+AddFloor TerraceFloorA, graypavers, 0, -135, -65, -45, -45, 2.5, 2.5, 0.5, 0.5, True
+AddFloor TerraceFloorB, graypavers, 0, -65, -135, -45, -65, 2.5, 2.5, 0.5, 0.5, True
+
+AddFloor TerraceFloor2, Grass, 0, 65, 135, 135, 65, 2.5, 2.5, 0, 0, True
+AddFloor TerraceFloorC, graypavers, 0, 45, 45, 135, 65, 2.5, 2.5, 0.5, 0.5, True
+AddFloor TerraceFloorD, graypavers, 0, 45, 65, 65, 135, 2.5, 2.5, 0.5, 0.5, True
+	
+#Edge
+WallOrientation = center
+DrawWalls = true, true, true, true, true, true
+AddWall FrontEdge, SqEdge, 0, -45, -135, -135, -135, 4, 4, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+AddWall RightEdge, SqEdge, 0, 135, 45, 135, 135, 4, 4, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+AddWall BackEdge, SqEdge, 0, 135, 135, 45, 135, 4, 4, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+AddWall LeftEdge, SqEdge, 0, -135, -135, -135, -45, 4, 4, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+	
+#Mulch
+Drawwalls = true, true, false, false, false, false
+AddFloor m1, mulch, 0, -30, -75, -20, -45, 0.05, 0.05, 0, 0, False
+
+#Exterior Trees
+Drawwalls = true, true, false, false, false, false
+TextureOverride palm, palm, palm, palm, palm, palm
+#AddWall palm1A, palm, 0.5, -115, -110, -125, -110, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm1B, palm, 0.5, -120, -105, -120, -115, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm1C, palm, 0.5, -115, -105, -125, -115, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm1D, palm, 0.5, -125, -105, -115, -115, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm2A, palm, 0.5, -115, -100, -125, -100, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm2B, palm, 0.5, -120, -95, -120, -105, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm2C, palm, 0.5, -115, -95, -125, -105, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm2D, palm, 0.5, -125, -95, -115, -105, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm3A, palm, 0.5, -115, -90, -125, -90, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm3B, palm, 0.5, -120, -85, -120, -95, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm3C, palm, 0.5, -115, -85, -125, -95, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm3D, palm, 0.5, -125, -85, -115, -95, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm4A, palm, 0.5, -115, -80, -125, -80, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm4B, palm, 0.5, -120, -75, -120, -85, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm4C, palm, 0.5, -115, -75, -125, -85, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm4D, palm, 0.5, -125, -75, -115, -85, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm5A, palm, 0.5, -115, -70, -125, -70, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm5B, palm, 0.5, -120, -65, -120, -75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm5C, palm, 0.5, -115, -65, -125, -75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm5D, palm, 0.5, -125, -65, -115, -75, 18, 18, 2.5, 2.5, 0, 0, True
+	
+#AddWall palm6A, palm, 0.5, -105, -120, -115, -120, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm6B, palm, 0.5, -105, -125, -115, -115, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm6C, palm, 0.5, -105, -115, -115, -125, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm6D, palm, 0.5, -110, -115, -110, -125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm7A, palm, 0.5, -95, -120, -105, -120, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm7B, palm, 0.5, -95, -125, -105, -115, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm7C, palm, 0.5, -95, -115, -105, -125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm7D, palm, 0.5, -100, -115, -100, -125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm8A, palm, 0.5, -85, -120, -95, -120, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm8B, palm, 0.5, -85, -125, -95, -115, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm8C, palm, 0.5, -85, -115, -95, -125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm8D, palm, 0.5, -90, -115, -90, -125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm9A, palm, 0.5, -75, -120, -85, -120, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm9B, palm, 0.5, -75, -125, -85, -115, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm9C, palm, 0.5, -75, -115, -85, -125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm9D, palm, 0.5, -80, -115, -80, -125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm10A, palm, 0.5, -65, -120, -75, -120, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm10B, palm, 0.5, -65, -125, -75, -115, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm10C, palm, 0.5, -65, -115, -75, -125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm10D, palm, 0.5, -70, -115, -70, -125, 18, 18, 2.5, 2.5, 0, 0, True
+	
+	
+#AddWall palm11A, palm, 0.5, 115, 110, 125, 110, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm11B, palm, 0.5, 120, 105, 120, 115, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm11C, palm, 0.5, 115, 105, 125, 115, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm11D, palm, 0.5, 125, 105, 115, 115, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm12A, palm, 0.5, 115, 100, 125, 100, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm12B, palm, 0.5, 120, 95, 120, 105, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm12C, palm, 0.5, 115, 95, 125, 105, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm12D, palm, 0.5, 125, 95, 115, 105, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm13A, palm, 0.5, 115, 90, 125, 90, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm13B, palm, 0.5, 120, 85, 120, 95, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm13C, palm, 0.5, 115, 85, 125, 95, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm13D, palm, 0.5, 125, 85, 115, 95, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm14A, palm, 0.5, 115, 80, 125, 80, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm14B, palm, 0.5, 120, 75, 120, 85, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm14C, palm, 0.5, 115, 75, 125, 85, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm14D, palm, 0.5, 125, 75, 115, 85, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm15A, palm, 0.5, 115, 70, 125, 70, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm15B, palm, 0.5, 120, 65, 120, 75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm15C, palm, 0.5, 115, 65, 125, 75, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm15D, palm, 0.5, 125, 65, 115, 75, 18, 18, 2.5, 2.5, 0, 0, True
+	
+#AddWall palm16A, palm, 0.5, 105, 120, 115, 120, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm16B, palm, 0.5, 105, 125, 115, 115, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm16C, palm, 0.5, 105, 115, 115, 125, 18, 18, 2.5, 2.5, 0, 0, True
+#AddWall palm16D, palm, 0.5, 110, 115, 110, 125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm17A, palm, 0.5, 95, 120, 105, 120, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm17B, palm, 0.5, 95, 125, 105, 115, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm17C, palm, 0.5, 95, 115, 105, 125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm17D, palm, 0.5, 100, 115, 100, 125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm18A, palm, 0.5, 85, 120, 95, 120, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm18B, palm, 0.5, 85, 125, 95, 115, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm18C, palm, 0.5, 85, 115, 95, 125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm18D, palm, 0.5, 90, 115, 90, 125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm19A, palm, 0.5, 75, 120, 85, 120, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm19B, palm, 0.5, 75, 125, 85, 115, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm19C, palm, 0.5, 75, 115, 85, 125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm19D, palm, 0.5, 80, 115, 80, 125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm20A, palm, 0.5, 65, 120, 75, 120, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm20B, palm, 0.5, 65, 125, 75, 115, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm20C, palm, 0.5, 65, 115, 75, 125, 18, 18, 2.5, 2.5, 0, 0, True
+AddWall palm20D, palm, 0.5, 70, 115, 70, 125, 18, 18, 2.5, 2.5, 0, 0, True
+
+
+#Interior Trees
+Drawwalls = true, true, false, false, false, false
+TextureOverride palm, palm, palm, palm, palm, palm
+AddWall palm1A, palm, 0.5, -25 - 5, -50, -25 + 5, -50, 18, 18, 0, 0, 0, 0, False
+AddWall palm1B, palm, 0.5, -25, -50 - 5, -25, -50 + 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm1C, palm, 0.5, -25 - 5, -50 - 5, -25 + 5, -50 + 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm1D, palm, 0.5, -25 + 5, -50 - 5, -25 - 5, -50 + 5, 18, 18, 0, 0, 0, 0, False
+
+AddWall palm2A, palm, 0.5, -25 - 5, -60, -25 + 5, -60, 18, 18, 0, 0, 0, 0, False
+AddWall palm2B, palm, 0.5, -25, -60 - 5, -25, -60 + 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm2C, palm, 0.5, -25 - 5, -60 - 5, -25 + 5, -60 + 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm2D, palm, 0.5, -25 + 5, -60 - 5, -25 - 5, -60 + 5, 18, 18, 0, 0, 0, 0, False
+
+AddWall palm3A, palm, 0.5, -25 - 5, -70, -25 + 5, -70, 18, 18, 0, 0, 0, 0, False
+AddWall palm3B, palm, 0.5, -25, -70 - 5, -25, -70 + 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm3C, palm, 0.5, -25 - 5, -70 - 5, -25 + 5, -70 + 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm3D, palm, 0.5, -25 + 5, -70 - 5, -25 - 5, -70 + 5, 18, 18, 0, 0, 0, 0, False
+
+#Inner Core
+Drawwalls = true, true, true, true, true, true
+TextureOverride WhiteConcrete, WhiteConcrete, WhiteConcrete, WhiteConcrete, WhiteConcrete, WhiteConcrete
+AddWall CoreWall1, WhiteConcrete, 0, 15, 35, 15, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall2, WhiteConcrete, 0, -25, 35, -25, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall3, WhiteConcrete, 0, -15, 15, 15, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall4, WhiteConcrete, 0, -15, 34.95, 15, 34.95, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall CoreWall5, WhiteConcrete, 0, 10, -12, 10, -2.66, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall6, WhiteConcrete, 0, 10, -2.66, 35, -2.66, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall7, WhiteConcrete, 0, 34.95, 15, 34.95, -15.1, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall8, WhiteConcrete, 0, 15, -14.95, 35, -14.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall9, WhiteConcrete, 0, 15, -14.95, 15, -12, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall10, WhiteConcrete, 0, 10, -12, 15, -12, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall11, WhiteConcrete, 0, -15, 35, -15, 15, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall CoreWall12, WhiteConcrete, 0, -25, -15, -25, 15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall14, WhiteConcrete, 0, -34.95, -15, -34.95, 15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall15, WhiteConcrete, 0, -35, -15, -25, -15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall16, WhiteConcrete, 0, -35, 15, -25, 15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+
+#External Windows
+SetAutoSize = false, false
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddWall FrontWindows1, WindowsExt, 0, -45, -135, 135, -135, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+AddWall FrontWindows2, WindowsExt, 0, -135, -45,-45,-45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+AddWall LeftWindows1, WindowsExt, 0, -135, 135, -135, -45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+AddWall LeftWindows2, WindowsExt, 0, -45, -135,-45,-45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddWall RightWindows1, WindowsExt, 0, 135, -135, 135, 45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+AddWall RightWindows3, WindowsExt, 0, 45, 45, 45, 135, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+AddWall BackWindows1, WindowsExt, 0, -135, 135, 45, 135, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+AddWall BackWindows3, WindowsExt, 0, 45, 45, 135, 45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+SetAutoSize = true, true
+
+#Internal Windows
+SetAutoSize = false, false
+WallOrientation = left
+DrawWalls = false, true, false, false, false, false
+AddWall FrontWindows1, WindowsInt2, 0, -45, -135, 135, -135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+AddWall FrontWindows2, WindowsInt2, 0, -135, -45,-45,-45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+
+AddWall LeftWindows1, WindowsInt2, 0, -135, 135, -135, -45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+AddWall LeftWindows2, WindowsInt2, 0, -45, -135,-45,-45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+
+WallOrientation = right
+DrawWalls = true, false, false, false, false, false
+AddWall RightWindows1, WindowsInt2, 0, 135, -135, 135, 45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+AddWall RightWindows3, WindowsInt2, 0, 45, 75, 45, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 4, 1, False
+
+AddWall BackWindows1, WindowsInt2, 0, -135, 135, 45, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+AddWall BackWindows3, WindowsInt2, 0, 45, 45, 135, 45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+SetAutoSize = true, true
+
+#Beams
+DrawWalls = true, true, true, true, true, true
+AddWall beam1AE, GrayDrywall, 0, 15, -75, 95, -75, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam1BE, GrayDrywall, 0, 95, -75, 95, -135, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam2E, GrayDrywall, 0, 95, -45, 95, -15, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam3E, GrayDrywall, 0, 95, -15, 75, -15, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam4E, GrayDrywall, 0, 95, -5, 75, -5, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam5E, GrayDrywall, 0, 95, -5, 95, 35, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam6E, GrayDrywall, 0, 95, 35, 75, 35, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam10E, GrayDrywall, 0, 75, -45, 95, -45, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+
+AddWall beam1AW, GrayDrywall, 0, -35, -75, -15, -75, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam1BW, GrayDrywall, 0, -5, -75, -5, -135, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam3W, GrayDrywall, 0, -95, -35, -75, -35, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam4W, GrayDrywall, 0, -95, -35, -95, -5, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam5W, GrayDrywall, 0, -95, 5, -95, 35, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam6W, GrayDrywall, 0, -95, 35, -75, 35, 2.5, 2.5, 10.5, 10.5, 0, 0, false
+AddWall beam11W, GrayDrywall, 0, -95, -5, -75, -5, 2.5, 2.5, 10.5, 10.5, 0, 0, false	
+AddWall beam12W, GrayDrywall, 0, -95, 5, -75, 5, 2.5, 2.5, 10.5, 10.5, 0, 0, false	
+
+#Floor
+FloorOrientation = top
+Drawwalls = false, true, false, false, false, false
+AddFloor Floor1, DiamondMarble, 0.5, -45, 45, 45, 75, 0, 0, 0, 0, False
+AddFloor Floor2, DiamondMarble, 0.5, -105, 35, 45, 45, 0, 0, 0, 0, False
+AddFloor Floor3, DiamondMarble, 0.5, -95, -45, -75, -5, 0, 0, 0, 0, False
+AddFloor Floor4, DiamondMarble, 0.5, -55, -35, -35, 35, 0, 0, 0, 0, False
+AddFloor Floor5, DiamondMarble, 0, 45, 35, 85, 45, 0, 0, 0, 0, False
+AddFloor Floor6, DiamondMarble, 0.5, 25, 5, 55, 35, 0, 0, 0, 0, False
+AddFloor Floor7, DiamondMarble, 0.5, 35, -15, 55, 5, 0, 0, 0, 0, False
+AddFloor Floor8, DiamondMarble, 0.5, 55, -15, 75, -5, 0, 0, 0, 0, False
+AddFloor Floor9, DiamondMarble, 0.5, -75, -5, -55, 5, 0, 0, 0, 0, False
+AddFloor Floor10, DiamondMarble, 0.5, 15, -45, 55, -15, 0, 0, 0, 0, False
+AddFloor WestRestroom1, DiamondMarble, 0.5, -75, 5, -55, 35, 0, 0, 0, 0, False
+AddFloor WestRestroom2, DiamondMarble, 0.5, -75, -25, -45, -5, 0, 0, 0, 0, False
+AddFloor EastRestroom1, DiamondMarble, 0.5, 55, -45, 75, -15, 0, 0, 0, 0, False
+AddFloor EastRestroom2, DiamondMarble, 0.5, 55, -5, 75, 25, 0, 0, 0, 0, False
+
+#AddFloor WestService, cement, 0.5, -35, -10, -25 + 0.66, 10, 0, 0, 0, 0, False
+AddFloor NorthService, cement, 0.5, -25, 15, 25, 35, 0, 0, 0, 0, False
+#AddFloor EastService, cement, 0.5, 25 - 0.66, -10, 35, 10, 0, 0, 0, 0, False
+AddFloor SouthService, DiamondMarble, 0.5, -15, -35, 15, -25 + 0.66, 0, 0, 0, 0, False
+
+FloorOrientation = center
+DrawWalls = true, true, false, false, false, false
+AddFloor Floor12, DiamondMarble, 0, 85, 35, 105, 45, 0, 0, 0, 0, False
+AddFloor Floor14, Carpet17, 0, -135, 45, -45, 75, 0, 0, 0, 0, False
+AddFloor Floor15A, DiamondMarble, 0, 125, -135, 135, -75, 0, 0, 0, 0, False
+AddFloor Floor15B, DiamondMarble, 0, -45, -135, -35, -75, 0, 0, 0, 0, False
+AddFloor Floor15C, DiamondMarble, 0, -35, -135, 125, -125, 0, 0, 0, 0, False
+AddFloor Floor15D, DiamondMarble, 0, -35, -85, 125, -75, 0, 0, 0, 0, False
+AddFloor Floor15E, DiamondMarbleInvert, 0, -35, -125, 125, -85, 0, 0, 0, 0, False
+AddFloor Floor16, Carpet17, 0, -135, 75, 45, 135, 0, 0, 0, 0, False
+AddFloor Floor18, DiamondMarble, 0, 75, -75, 105, 35, 0, 0, 0, 0, False
+AddFloor Floor19, DiamondMarble, 0, -105, -45, -95, 35, 0, 0, 0, 0, False
+AddFloor Floor21, DiamondMarble, 0, -95, -5, -75, 35, 0, 0, 0, 0, False
+AddFloor Floor22, DiamondMarble, 0, -75, -45, -5, -35, 0, 0, 0, 0, False
+AddFloor Floor23, cement, 0, -15, -55, 75, -45, 0, 0, 0, 0, False
+AddFloor Floor24, DiamondMarble, 0, -45, -75, -35, -45, 0, 0, 0, 0, False
+AddFloor Floor25, DiamondMarble, 0, -35, -75, -15, -45, 0, 0, 0, 0, False
+AddFloor Floor26, Slate1, 0, -15, -75, 75, -55, 0, 0, 0.5, 0.5, False
+
+AddFloor Floor34, Carpet17, 0, -135, 5, -105, 45, 0, 0, 0, 0, False
+AddFloor Floor35, Carpet17, 0, -135, -45, -105, 5, 0, 0, 0, 0, False
+AddFloor Floor36, Carpet17, 0, 105, -75, 135, 45, 0, 0, 0, 0, False
+
+AddFloor Floor39, cement, 0, -25, -15, 35, 15, 0, 0, 0, 0, False
+AddFloor Floor47, DiamondMarble, 0, -35, -35, -25, -15, 0, 0, 0, 0, False
+AddFloor Floor48, cement, 0, -35, -15, -25, 15, 0, 0, 0, 0, False
+AddFloor Floor49, DiamondMarble, 0, -35, 15, -25, 35, 0, 0, 0, 0, False
+
+AddFloor Ceiling11, BrightWhiteDrywall, 0, 15, -80, 75, -75, %height% - 1.5, %height% - 1.5, 0, 0, False
+
+#Ceiling
+FloorOrientation = bottom
+Drawwalls = true, false, false, false, false, false
+AddFloor Ceiling1, SmallCeilingTile, 0.5, -45, 45, 45, 75, %height%, %height%, 90, 30, False
+AddFloor Ceiling2A, CeilingModern, 0.5, -75, 35, 75, 45, %height%, %height%, True, True, 0, 0, False
+AddFloor Ceiling2B, DrywallSq5_10, 0.5, -105, 35, -75, 45, %height%, %height%, 0, 0, False
+AddFloor Ceiling2C, DrywallSq5_10, 0.5, 75, 35, 105, 45, %height%, %height%, 0, 0, False
+AddFloor Ceiling3, CeilingModern, 0.5, -75, -45, -5, -35, %height%, %height%, True, True, 0, 0, False
+AddFloor Ceiling4, SmallCeilingTile, 0.5, -45, -35, -35, 35, %height%, %height%, 10, 70, False
+AddFloor Ceiling5, SmallCeilingTile, 0.5, -45, -75, -35, -45, %height%, %height%, 10, 30, False
+AddFloor Ceiling6, SmallCeilingTile, 0.5, 35, -45, 45, 35, %height%, %height%, 10, 80, False
+AddFloor Ceiling7, Ceiling9, 0.5, 45, -5, 55, 5, %height%, %height%, 0, 0, False
+AddFloor Ceiling8, Ceiling9, 0.5, -15, -75, 75, -45, %height%, %height%, 0, 0, False
+AddFloor Ceiling9, DrywallSq5_10, 0.5, -45, -135, -5, -75, %height%, %height%, 0, 0, False
+AddFloor Ceiling10, DrywallSq5_10, 0.5, 95, -135, 135, -75, %height%, %height%, 0, 0, False
+
+
+AddFloor WestRestroom1, Ceiling9, 0.5, -75, 5, -55, 35, %height%, %height%, 0, 0, False
+AddFloor WestRestroom2, Ceiling9, 0.5, -75, -25, -45, -5, %height%, %height%, 0, 0, False
+AddFloor EastRestroom1A, Ceiling9, 0.5, 55, -45, 75, -35, %height%, %height%, 0, 0, False
+AddFloor EastRestroom1B, Ceiling10, 0.5, 55, -35, 75, -15, %height%, %height%, 0, 0, False
+AddFloor EastRestroom2A, Ceiling10, 0.5, 55, -5, 75, 15, %height%, %height%, 0, 0, False
+AddFloor EastRestroom2B, Ceiling9, 0.5, 55, 15, 75, 25, %height%, %height%, 0, 0, False
+
+#AddFloor SouthwestStair, Ceiling9, 0.5, -75, -45, -45, -35, %height%, %height%, 0, 0, False
+AddFloor WestService, Ceiling9, 0.5, -35, -15, -25, 15, %height%, %height%, 0, 0, False
+AddFloor NorthService, Ceiling9, 0.5, -25, 15, 25, 35, %height%, %height%, 0, 0, False
+#AddFloor EastService, Ceiling9, 0.5, 25, -10, 35, 10, %height%, %height%, 0, 0, False
+AddFloor SouthService, Ceiling9, 0.5, -15, -35, 15, -25, %height%, %height%, 0, 0, False
+AddFloor Ceiling18, DrywallSq5_10, 0.5, -105, -45, -75, -35, %height%, %height%, 0, 0, False
+AddFloor Ceiling19, Ceiling12, 0.5, -135, 45, -45, 75, %height%, %height%, 0, 0, False
+AddFloor Ceiling21, DrywallSq5_10, 0.5, -105, -35, -95, 35, %height%, %height%, 0, 0, False
+AddFloor Ceiling22, Ceiling9, 0.5, -135, -45, -105, 45, %height%, %height%, 0, 0, False
+AddFloor Ceiling23A, Ceiling9, 0.5, -75, -5, -45, 5, %height%, %height%, 0, 0, False
+AddFloor Ceiling23B, DrywallSq5_10, 0.5, -95, -5, -75, 5, %height%, %height%, 0, 0, False
+AddFloor Ceiling24, DrywallSq5_10, 0.5, 75, -75, 105, -45, %height%, %height%, 0, 0, False
+AddFloor Ceiling25, DrywallSq5_10, 0.5, 95, -45, 105, 35, %height%, %height%, 0, 0, False
+AddFloor Ceiling26A, Ceiling9, 0.5, 45, -15, 75, -5, %height%, %height%, 0, 0, False
+AddFloor Ceiling26B, DrywallSq5_10, 0.5, 75, -15, 95, -5, %height%, %height%, 0, 0, False
+AddFloor Ceiling27, Ceiling9, 0.5, 105, -75, 135, 45, %height%, %height%, 0, 0, False
+AddFloor Ceiling28, Ceiling12, 0.5, -135, 75, 45, 135, %height%, %height%, 0, 0, False
+AddFloor Ceiling30, Ceiling10, 0.5, 5, -15, 35, 5, %height%, %height%, 0, 0, False
+AddFloor DropCeilingLight1, 2x4Light, 0, 19, -11, 21, -7, %height% - 0.01, %height% - 0.01, 0, 0, False
+AddFloor DropCeilingLight2, 2x4Light, 0, 27, -11, 29, -7, %height% - 0.01, %height% - 0.01, 0, 0, False
+
+
+#Setback Lights
+AddFloor Setback1, Ceiling3B, 0.5, 35, -45, 45, -44.5, %height% - 1, %height%, 0, 0, False
+
+AddFloor Setback10B, Ceiling3B, 0.5, -35, 45, -15, 45.5, %height% - 1, %height%, 0, 0, False
+AddFloor Setback10C, Ceiling3B, 0.5, 15, 45, 35, 45.5, %height% - 1, %height%, 0, 0, False
+AddFloor Setback11A, Ceiling3B, 0.5, 35, 34.5, 45, 35, %height%, %height% - 1, 0, 0, False
+AddFloor Setback11B, Ceiling3B, 0.5, -45, 34.5, -35, 35, %height%, %height% - 1, 0, 0, False
+AddFloor Setback11C, Ceiling3B, 0.5, -45, -45.5, -35, -45, %height%, %height% - 1, 0, 0, False
+AddFloor Setback17, Ceiling3B, 0.5, -45, -75, -35, -74.5, %height% - 1, %height%, 0, 0, False
+AddFloor Setback18, Ceiling3B, 0.5, -45, -35, -35, -34.5, %height% - 1, %height%, 0, 0, False
+AddFloor Setback19B, Ceiling3B, 0.5, -14.5, -65, -15, -45, %height%, %height% - 1, 0, 0, False
+AddFloor Setback20A, Ceiling3B, 0.5, -35, 74, -15, 74.5, %height%, %height% - 1, 0, 0, False
+AddFloor Setback20B, Ceiling3B, 0.5, -35, 74, -45, 74.5, %height%, %height% - 1, 0, 0, False
+AddFloor Setback21, Ceiling3B, 0.5, 15, 74, 35, 74.5, %height%, %height% - 1, 0, 0, False
+
+ReverseAxis = true
+
+AddFloor Setback5, Ceiling3B, 0.5, 35, 35, 35.5, -45, %height% - 1, %height%, 0, 0, False
+AddFloor Setback6, Ceiling3B, 0.5, -35.5, -45, -35, -75, %height%, %height% - 1, 0, 0, False
+AddFloor Setback9, Ceiling3B, 0.5, -44.5, -75, -45, -45, %height%, %height% - 1, 0, 0, False
+AddFloor Setback12, Ceiling3B, 0.5, -35.5, 35, -35, -35, %height%, %height% - 1, 0, 0, False
+AddFloor Setback13, Ceiling3B, 0.5, -45, 35, -44.5, -35, %height% - 1, %height%, 0, 0, False
+AddFloor Setback20C, Ceiling3B, 0.5, 45, -45, 44.5, 35, %height% - 1, %height%, 0, 0, False
+AddFloor Setback24, Ceiling3B, 0.5, -35, 75, -34.5, 45, %height% - 1, %height%, 0, 0, False
+AddFloor Setback25, Ceiling3B, 0.5, 15, 75, 15.5, 45, %height% - 1, %height%, 0, 0, False
+AddFloor Setback28, Ceiling3B, 0.5, -15.5, 75, -15, 45, %height%, %height% - 1, 0, 0, False
+AddFloor Setback29, Ceiling3B, 0.5, 34.5, 75, 35, 45, %height%, %height% - 1, 0, 0, False
+
+ReverseAxis = false
+
+#Interior Walls
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddWall Wall4, Stucco48, 0.5, -75, 5, -45, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall8A, Stucco48, 0.5, -35, -45, -15, -45, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall7, Stucco48, 0.5, -35, -75, -35, -45, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall8, tile16, 0.5, -75, -75, 75, -75, %height% + Floor(%floor% + 1).FullHeight, %height% + Floor(%floor% + 1).FullHeight, 0, 0, 0, 0, False
+AddWall Wall11, Stucco48, 0.5, -15, -75, -15, -45, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall14, Stucco48, 0.5, -105, 45, -35, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall15, bigmarbwallinvert, 0.5, -15, 45, -15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall18, Stucco48, 0.5, -15, 45, 15, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall19, bigmarbwallinvert, 0.5, 35, 45, 35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall20B, Granite8, 0.5, -75, -35, -75, -5, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall20C, Granite8, 0.5, -75, 5, -75, 35, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall26, Stucco48, 0.5, 35, 45, 45, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall27A, Granite8, 0.5, -15, -75, 15, -75, %height% + Floor(%floor% + 1).FullHeight, %height% + Floor(%floor% + 1).FullHeight, 0, 0, 0, 0, False
+AddWall Wall27B, Stucco48, 0.5, -45, 45, -45, 75, %height% + Floor(%floor% + 1).FullHeight, %height% + Floor(%floor% + 1).FullHeight, 0, 0, 0, 0, False
+AddWall Wall28, bigmarbwall, 0.5, 45, -5, 45, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall29, Stucco48, 0.5, 45, -5, 75, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall32, bigmarbwall, 0.5, 45, -45, 45, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall37, bigmarbwall, 0.5, -35, -35, -35, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall38, Stucco48, 0.5, -35, -35, -15, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall39, Stucco48, 0.5, -5, -45, -5, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall52, Stucco48, 0.5, -75, -35, -45, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall52A, Stucco48, 0.5, -135, 44.95, -105, 44.95, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall Wall12, Granite8, 0.5, -35, 74.5, -15, 74.5, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall16, Granite8, 0.5, 15, 74.5, 35, 74.5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall Wall47, Stucco48, 0.5, 105, -75, 105, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall58, Stucco48, 0.5, -55, -5.05, -75, -5.05, %height%, %height%, 0, 0, 0, 0, False	
+AddWall Wall59, Stucco48, 0.5, -55, 35, -75, 35, %height%, %height%, 0, 0, 0, 0, False	
+AddWall Wall62, Stucco48, 0.5, -55.05, -25, -55.05, -5, %height%, %height%, 0, 0, 0, 0, False	
+AddWall Wall63, Stucco48, 0.5, -55.05, 5, -55.05, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall65, Stucco48, 0.5, 74.95, -45, 74.95, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall64, Stucco48, 0.5, 74.95, -5, 74.95, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall68, Stucco48, 0.5, 60, 15, 75, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall69, Stucco48, 0.5, 55, -15.05, 75, -15.05, %height%, %height%, 0, 0, 0, 0, False
+
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddWall Wall1, bigmarbwall, 0.5, -45, -35, -45, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall2, Stucco48, 0.5, -75, -5, -45, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall3, Stucco48, 0.5, -35, -45, -5, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall5, bigmarbwall, 0.5, -45, 5, -45, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall6, Stucco48, 0.5, -75, 35, -45, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall6A, Granite8, 0.5, 75, -75, 75, -45, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall6B, Granite8, 0.5, 75, -45, 75, -15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall6C, Granite8, 0.5, 75, -5, 75, 35, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall9, Stucco48, 0.5, -35, -75, -35, -45, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall10, Stucco48, 0.5, -45, 75, 45, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall13, bigmarbwallinvert, 0.5, -35, 45, -35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall17, bigmarbwallinvert, 0.5, 15, 45, 15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall27, Stucco48, 0.5, 45, 35, 75, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall31, Stucco48, 0.5, 45, -15, 75, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall33, Stucco48, 0.5, 35, -45, 45, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall34, Concrete2, 0.5, 25, -45, 25, -14.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall35, bigmarbwall, 0.5, 35, -45, 35, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall36, Stucco48, 0.5, -35, 35, 35, 35, %height%, %height%, 0, 0, 0, 0, False
+
+#AddWall Wall48, Stucco48, 0.5, 105, 35, 135, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall50, Stucco48, 0.5, -105, -45, -105, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall51, Stucco48, 0.5, -135, 45, -45, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall Wall55, Stucco48, 0.5, -55, 5.05, -75, 5.05, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall56, Stucco48, 0.5, -55, -25, -75, -25, %height%, %height%, 0, 0, 0, 0, False	
+AddWall Wall60, Stucco48, 0.5, -74.95, -25, -74.95, -5, %height%, %height%, 0, 0, 0, 0, False		
+AddWall Wall61, Stucco48, 0.5, -74.95, 5, -74.95, 35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall Wall66, Stucco48, 0.5, 55, -5.05, 55, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall67, Stucco48, 0.5, 55, -45, 55, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall70, Stucco48, 0.5, 60, -35, 75, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall71, Stucco48, 0.5, 55, -5, 75, -5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall Wall72, WhiteConcrete, 0.5, -15, -75, -15, -45, %height%, %height%, 0, 0, 0, 0, False
+
+
+
+#New Walls
+WallOrientation = center
+DrawWalls = true, true, false, false, false, false
+AddWall Wall108, WhiteConcrete, 0, 74.9, -55, 74.9, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall109, Stucco48, 0, -65, 5, -65, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall110, Stucco48, 0, -15, -35, -15, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall111, Stucco48, 0, -15, -25, 15, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall112, WhiteConcrete, 0, 15, -35, 15, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall114, WhiteConcrete, 0, -15, -54.95, 75, -54.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall115, WhiteConcrete, 0, -15, -65, 15, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall116, WhiteConcrete, 0, -15, -45.05, 75, -45.05, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall120, Stucco48, 0, 55, -44.9, 75, -44.9, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall121, Stucco48, 0, 60, -5, 60, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall122, Stucco48, 0, 55, 25, 75, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall123, Stucco48, 0, 60, -35, 60, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall124, Stucco48, 0, 60, 15, 75, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall125, Stucco48, 0, 60, -35, 75, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall126, tile16, 0, 15, -55, 75, -55, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall127, Stucco48, 0, 74.95, -75, 74.95, -55, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall128, Stucco48, 0, 55, -75, 55, -55, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall129, Stucco48, 0, 35, -75, 35, -55, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall130, Stucco48, 0, 15, -75, 15, -55, %height%, %height%, 0, 0, 0, 0, False
+AddWall CourtWall1, WhiteTiles1, 0, 15, -75, 75, -75, 3.5, 3.5, 0, 0, 0.5, 0.5, false
+AddFloor Bar1Top, bigmarbwall, 0.25, 15, -72.5, 75, -75.5, 3.5, 3.5, 0, 0, False
+
+AddWall EscalatorWall1, Granite8, 0, -30.33, -62, -30.33, -45, 0, 9.5, 0, 0, 0, 0, False
+AddWall EscalatorWall2, Granite8, 0, -19.67, -62, -19.67, -45, 0, 9.5, 0, 0, 0, 0, False
+
+AddWall HeaderWall1, Stucco48, 0, -45, -35, -35, -35, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall2, Stucco48, 0, -45, -45, -35, -45, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall3, Stucco48, 0, -45, -75, -15, -75, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall5, Stucco48, 0, -75, 5, -75, -5, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall6, Stucco48, 0, -45, 5, -45, -5, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall8, Stucco48, 0, -35, 45, -15, 45, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall9, Stucco48, 0, 15, 45, 35, 45, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall11, Stucco48, 0, -45, 45, -35, 45, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall14, Stucco48, 0, 45, -5, 45, -15, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall15, Stucco48, 0, 75, -5, 75, -15, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall16, Stucco48, 0, -45, 35, -35, 35, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall17, Stucco48, 0, 35, 35, 45, 35, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+
+AddWall Wall201, Stucco48, 0, 105, 15, 135, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall202, Stucco48, 0, 105, -5, 135, -5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall Wall204, Stucco48, 0, 105.05, -74.95, 135, -74.95, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall205, Stucco48, 0, 105.05, -74.95, 105.05, 45, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall206, Stucco48, 0, 105.05, 34.95, 135, 34.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall210, Stucco48, 0, 105.05, -35, 135, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall211, Stucco48, 0, 105.05, -55, 135, -55, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall212, Stucco48, 0, -105.05, 5, -135, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall215, Stucco48, 0, -105.05, 45, -105.05, -45, %height%, %height%, 0, 0, 0, 0, False
+
+TextureOverride BlueNeonStrip, StripDrywall, StripDrywall, StripDrywall, StripDrywall, StripDrywall
+AddWall FoodCourtLowerEdge1, BlueNeonStrip, 0, 15, -75, 75, -75, 1, 1, %height% - 2.5, %height% - 2.5, 0, 0, false
+AddWall FoodCourtLowerEdge2, StripDrywall, 0, 15, -75, 75, -75, 2, 2, %height% - 1.5, %height% - 1.5, 0, 0, false
+
+AddWall FoodCourtUpperEdge1, Boarder1, 0, 15, -75, 15, -80, 4, 4, %height% - 1.5, %height% - 1.5, 0, 0, false
+AddWall FoodCourtUpperEdge2, Boarder1, 0, 15, -80, 75, -80, 4, 4, %height% - 1.5, %height% - 1.5, 0, 0, false
+AddWall FoodCourtUpperEdge3, Boarder1, 0, 75, -75, 75, -80, 4, 4, %height% - 1.5, %height% - 1.5, 0, 0, false
+
+#Columns
+CreateWallBox2 external, Column1SE, BrightWhiteDrywall, 45, -95 - 7.5, 4, 4, 25, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column1NW, BrightWhiteDrywall, -45, 95 + 7.5, 4, 4, 25, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column1E, blackmarblecolumn, 95, 35, 2, 2, 25, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column2E, blackmarblecolumn, 95, -5, 2, 2, 25, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3E, blackmarblecolumn, 95, -15, 2, 2, 25, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column4E, blackmarblecolumn, 95, -45, 2, 2, 25, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column5E, blackmarblecolumn, 95, -105, 2, 2, 25, 0, 0, 0, true, true, false, false
+
+CreateWallBox2 external, Column1W, blackmarblecolumn, -95, 35, 2, 2, 25, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column2W, blackmarblecolumn, -95, 5, 2, 2, 25, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column3W, blackmarblecolumn, -95, -5, 2, 2, 25, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column4W, blackmarblecolumn, -95, -35, 2, 2, 25, 0, 0, 0, true, true, false, false
+CreateWallBox2 external, Column5W, blackmarblecolumn, -5, -105, 2, 2, 25, 0, 0, 0, true, true, false, false
+
+#Mulch
+FloorOrientation = bottom
+Drawwalls = true, false, false, false, false, false
+AddFloor m1, mulch, 0.5, -95, -5, -85, -35, 0.001, 0.001, 0, 0, False
+AddFloor m2, mulch, 0.5, 85, -15, 95, -45, 0.001, 0.001, 0, 0, False
+AddFloor m3, mulch, 0.5, 85, -95, 95, -115, 3.001, 3.001, 0, 0, False
+AddFloor m4, mulch, 0.5, -5, -95, 5, -115, 3.001, 3.001, 0, 0, False
+
+#Trees
+Drawwalls = true, true, false, false, false, false
+TextureOverride palm, palm, palm, palm, palm, palm
+AddWall palm1A, palm, 0.5, 90 - 5, -20, 90 + 5, -20, 18, 18, 0, 0, 0, 0, False
+AddWall palm1B, palm, 0.5, 90, -20 + 5, 90, -20 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm1C, palm, 0.5, 90 - 5, -20 + 5, 90 + 5, -20 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm1D, palm, 0.5, 90 - 5, -20 - 5, 90 + 5, -20 + 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm2A, palm, 0.5, 90 - 5, -30, 90 + 5, -30, 18, 18, 0, 0, 0, 0, False
+AddWall palm2B, palm, 0.5, 90, -30 + 5, 90, -30 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm2C, palm, 0.5, 90 - 5, -30 + 5, 90 + 5, -30 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm2D, palm, 0.5, 90 - 5, -30 - 5, 90 + 5, -30 + 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm3A, palm, 0.5, 90 - 5, -40, 90 + 5, -40, 18, 18, 0, 0, 0, 0, False
+AddWall palm3B, palm, 0.5, 90, -40 + 5, 90, -40 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm3C, palm, 0.5, 90 - 5, -40 + 5, 90 + 5, -40 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm3D, palm, 0.5, 90 - 5, -40 - 5, 90 + 5, -40 + 5, 18, 18, 0, 0, 0, 0, False
+
+
+AddWall palm4A, palm, 0.5, -90 - 5, -10, -90 + 5, -10, 18, 18, 0, 0, 0, 0, False
+AddWall palm4B, palm, 0.5, -90, -10 + 5, -90, -10 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm4C, palm, 0.5, -90 - 5, -10 + 5, -90 + 5, -10 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm4D, palm, 0.5, -90 - 5, -10 - 5, -90 + 5, -10 + 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm5A, palm, 0.5, -90 - 5, -20, -90 + 5, -20, 18, 18, 0, 0, 0, 0, False
+AddWall palm5B, palm, 0.5, -90, -20 + 5, -90, -20 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm5C, palm, 0.5, -90 - 5, -20 + 5, -90 + 5, -20 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm5D, palm, 0.5, -90 - 5, -20 - 5, -90 + 5, -20 + 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm6A, palm, 0.5, -90 - 5, -30, -90 + 5, -30, 18, 18, 0, 0, 0, 0, False
+AddWall palm6B, palm, 0.5, -90, -30 + 5, -90, -30 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm6C, palm, 0.5, -90 - 5, -30 + 5, -90 + 5, -30 - 5, 18, 18, 0, 0, 0, 0, False
+AddWall palm6D, palm, 0.5, -90 - 5, -30 - 5, -90 + 5, -30 + 5, 18, 18, 0, 0, 0, 0, False
+
+AddWall palm7A, palm, 0.5, 90 - 5, -100, 90 + 5, -100, 18, 18, 1, 1, 0, 0, False
+AddWall palm7B, palm, 0.5, 90, -100 + 5, 90, -100 -5, 18, 18, 1, 1, 0, 0, False
+AddWall palm7C, palm, 0.5, 90 - 5, -100 + 5, 90 + 5, -100 -5, 18, 18, 1, 1, 0, 0, False
+AddWall palm7D, palm, 0.5, 90 + 5, -100 + 5, 90 - 5, -100 -5, 18, 18, 1, 1, 0, 0, False
+AddWall palm8A, palm, 0.5, 90 - 5, -110, 90 + 5, -110, 18, 18, 1, 1, 0, 0, False
+AddWall palm8B, palm, 0.5, 90, -110 + 5, 90, -110 -5, 18, 18, 1, 1, 0, 0, False
+AddWall palm8C, palm, 0.5, 90 - 5, -110 + 5, 90 + 5, -110 -5, 18, 18, 1, 1, 0, 0, False
+AddWall palm8D, palm, 0.5, 90 + 5, -110 + 5, 90 - 5, -110 -5, 18, 18, 1, 1, 0, 0, False
+
+AddWall palm9A, palm, 0.5, 0 - 5, -100, 0 + 5, -100, 18, 18, 1, 1, 0, 0, False
+AddWall palm9B, palm, 0.5, 0, -100 + 5, 0, -100 -5, 18, 18, 1, 1, 0, 0, False
+AddWall palm9C, palm, 0.5, 0 - 5, -100 + 5, 0 + 5, -100 -5, 18, 18, 1, 1, 0, 0, False
+AddWall palm9D, palm, 0.5, 0 + 5, -100 + 5, 0 - 5, -100 -5, 18, 18, 1, 1, 0, 0, False
+AddWall palm10A, palm, 0.5, 0 - 5, -110, 0 + 5, -110, 18, 18, 1, 1, 0, 0, False
+AddWall palm10B, palm, 0.5, 0, -110 + 5, 0, -110 -5, 18, 18, 1, 1, 0, 0, False
+AddWall palm10C, palm, 0.5, 0 - 5, -110 + 5, 0 + 5, -110 -5, 18, 18, 1, 1, 0, 0, False
+AddWall palm10D, palm, 0.5, 0 + 5, -110 + 5, 0 - 5, -110 -5, 18, 18, 1, 1, 0, 0, False
+
+WallOrientation = center
+Drawwalls = true, true, true, true, true, true
+TextureOverride Water2, Water2, Water2, Water2, Water2, Water2
+
+#Fountain 1
+AddFloor ftn1, Water2, 0.5, 75, -95, 85, -115, 0.6, 0.6, 0, 0, False
+AddWall f1, bigmarbwallinvert, 0.5, 75, -95, 95, -95, 3, 3, 0, 0, 0, 0, False
+AddWall f2, bigmarbwallinvert, 0.5, 75, -115, 95, -115, 3, 3, 0, 0, 0, 0, False
+AddWall f3, bigmarbwallinvert, 0.5, 75, -95, 75, -115, 3, 3, 0, 0, 0, 0, False
+AddWall f4, bigmarbwallinvert, 0.5, 95, -95, 95, -115, 3, 3, 0, 0, 0, 0, False
+AddWall f5, bigmarbwallinvert, 0.5, 85, -95, 85, -115, 8, 8, 0, 0, 0, 0, False
+AddWall fall1, Waterfall, 0, 84.7, -97, 84.7, -113, 6.5, 6.5, 0, 0, 3, 0, False
+
+#Fountain 2
+TextureOverride Water2, Water2, Water2, Water2, Water2, Water2
+AddFloor ftn2, Water2, 0.5, 5, -95, 15, -115, 0.6, 0.6, 0, 0, False
+AddWall f6, bigmarbwallinvert, 0.5, -5, -95, 15, -95, 3, 3, 0, 0, 0, 0, False
+AddWall f7, bigmarbwallinvert, 0.5, -5, -115, 15, -115, 3, 3, 0, 0, 0, 0, False
+AddWall f8, bigmarbwallinvert, 0.5, -5, -95, -5, -115, 3, 3, 0, 0, 0, 0, False
+AddWall f9, bigmarbwallinvert, 0.5, 15, -95, 15, -115, 3, 3, 0, 0, 0, 0, False
+AddWall f10, bigmarbwallinvert, 0.5, 5, -95, 5, -115, 8, 8, 0, 0, 0, 0, False
+AddWall fall2, Waterfall, 0, 5.3, -97, 5.3, -113, 6.5, 6.5, 0, 0, 3, 0, False
+
+#Lighting
+DrawWalls = true, true, true, true, false, false
+TextureOverride bulbtrack1lit, bulbtrack1lit, bulbtrack1lit, bulbtrack1lit, bulbtrack1lit, bulbtrack1lit
+AddWall Track1, bulbtrack1lit, 0, 75, -75, 95, -75, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track2, bulbtrack1lit, 0, 75, -45, 95, -45, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track3, bulbtrack1lit, 0, 95, -45, 95, -15, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track4, bulbtrack1lit, 0, 75, -15, 95, -15, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track5, bulbtrack1lit, 0, 75, -5, 95, -5, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track6, bulbtrack1lit, 0, 95, -5, 95, 35, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track7, bulbtrack1lit, 0, 75, 35, 95, 35, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track8, bulbtrack1lit, 0, 95, -135, 95, -75, 0.5, 0.5, 10, 10, 0, 0, false
+
+AddWall Track10, bulbtrack1lit, 0, -5, -135, -5, -75, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track11, bulbtrack1lit, 0, -95, -35, -75, -35, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track12, bulbtrack1lit, 0, -95, -35, -95, -5, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track14, bulbtrack1lit, 0, -95, -5, -75, -5, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track15, bulbtrack1lit, 0, -95, 5, -75, 5, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track16, bulbtrack1lit, 0, -95, 5, -95, 35, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track17, bulbtrack1lit, 0, -95, 35, -75, 35, 0.5, 0.5, 10, 10, 0, 0, false
+#AddWall Track18, bulbtrack1lit, 0, -135, 75, -85, 75, 0.5, 0.5, 10, 10, 0, 0, false
+
+#Doors
+AddDoor , , False, Servicedoor4, 0, 5, 0, -5 + 1.75, 35, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 8, 0, -5 - 1.75, 35, 3.5, 8, 0, 1, 1
+
+#AddDoor , , False, Servicedoor4, 0, 1, 0, -105, 35 - 1.5, 5, 8, 0, 1, 1
+#AddDoor , , False, Servicedoor4, 0, 4, 0, -105, 35 + 3.5, 5, 8, 0, 1, 1
+
+TextureOverride men, Door9Pull, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, men, 0, 6, 0, 60 - 2.5, -5, 3.5, 8, 0, 1, 1
+TextureOverride Door9Pull, women, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, women, 0, 8, 0, 60 - 2.5, -15, 3.5, 8, 0, 1, 1
+
+TextureOverride women, Door9Pull, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, women, 0, 6, 0, -70, 5, 3.5, 8, 0, 1, 1
+TextureOverride men, Door9Pull, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, men, 0, 6, 0, -60, 5, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 2, 0, 105, -65 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 3, 0, 105, -65 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 2, 0, 105, -45 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 3, 0, 105, -45 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 2, 0, 105, -20 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 3, 0, 105, -20 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 2, 0, 105, 5 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 3, 0, 105, 5 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 2, 0, 105, 25 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 3, 0, 105, 25 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 1, 0, -105, -25 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 4, 0, -105, -25 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 1, 0, -105, -5 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 4, 0, -105, -5 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 1, 0, -105, 15 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 4, 0, -105, 15 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 1, 0, -105, 35 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 4, 0, -105, 35 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 6, 0, -90 + 1.75, 45, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 7, 0, -90 - 1.75, 45, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 6, 0, -80 + 1.75, 45, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 7, 0, -80 - 1.75, 45, 3.5, 8, 0, 1, 1
+
+
+AddDoor , , False, Servicedoor4, 0.5, 1, 0, -35, -1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0.5, 4, 0, -35, 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, 35, -10 - 1.5, 5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, 35, -10 + 3.5, 5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0.125, 5, 0, 40 + 1.75, -45.05, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0.125, 8, 0, 40 - 1.75, -45.05, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0.125, 5, 0, -10 + 1.75, -45.05, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0.125, 8, 0, -10 - 1.75, -45.05, 3.5, 8, 0, 1, 1
+
+#AddDoor , , False, Servicedoor4, 0, 6, 0, -10 + 1.75, -35, 3.5, 8, 0, 1, 1
+#AddDoor , , False, Servicedoor4, 0, 7, 0, -10 - 1.75, -35, 3.5, 8, 0, 1, 1
+
+#AddDoor , , False, Servicedoor4, 0, 5, 0, -125 + 2.5, 45, 5, 8, 0, 1, 1
+#AddDoor , , False, Servicedoor4, 0, 8, 0, -125 - 2.5, 45, 5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0.5, 1, 0, 75, -50 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0.5, 4, 0, 75, -50 + 1.75, 3.5, 8, 0, 1, 1
+
+#External Doors
+AddExternalDoor , , False, Door72, 0.1, 4, 0, 45, 125 + 2.5, 5, 10.5, 2.5, 1, 1
+AddExternalDoor , , False, Door72, 0.1, 1, 0, 45, 125 - 2.5, 5, 10.5, 2.5, 1, 1
+
+AddExternalDoor , , False, Door72, 0.1, 4, 0, 45, 85 + 2.5, 5, 10.5, 2.5, 1, 1
+AddExternalDoor , , False, Door72, 0.1, 1, 0, 45, 85 - 2.5, 5, 10.5, 2.5, 1, 1
+
+AddExternalDoor , , False, Door72, 0.1, 2, 0, -45, -125 - 2.5, 5, 10.5, 2.5, 1, 1
+AddExternalDoor , , False, Door72, 0.1, 3, 0, -45, -125 + 2.5, 5, 10.5, 2.5, 1, 1
+
+AddExternalDoor , , False, Door72, 0.1, 2, 0, -45, -85 - 2.5, 5, 10.5, 2.5, 1, 1
+AddExternalDoor , , False, Door72, 0.1, 3, 0, -45, -85 + 2.5, 5, 10.5, 2.5, 1, 1
+
+AddExternalDoor , , False, Door72, 0.1, 8, 0, -75 - 2.5, -45, 5, 10.5, 2.5, 1, 1
+AddExternalDoor , , False, Door72, 0.1, 5, 0, -75 + 2.5, -45, 5, 10.5, 2.5, 1, 1
+
+AddExternalDoor , , False, Door72, 0.1, 6, 0, 125 + 2.5, 45, 5, 10.5, 2.5, 1, 1
+AddExternalDoor , , False, Door72, 0.1, 7, 0, 125 - 2.5, 45, 5, 10.5, 2.5, 1, 1
+
+AddExternalDoor , , False, Door72, 0.1, 6, 0, 60 + 2.5, 45, 5, 10.5, 2.5, 1, 1
+AddExternalDoor , , False, Door72, 0.1, 7, 0, 60 - 2.5, 45, 5, 10.5, 2.5, 1, 1
+
+#Food Court
+AddDoor , , False, Servicedoor4, 0.1, 5, 0, 72.5, -55, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0.1, 5, 0, 52.5, -55, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0.1, 5, 0, 32.5, -55, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0.1, 5, 0, 12.5, -55, 3.5, 8, 0, 1, 1
+
+#Signs
+WallOrientation = center
+DrawWalls = true, true, true, true, true, true
+AddWall Zone3L, Zone3L_sgn, 0, 44, 35, 45, 35, 1, 1, 8, 8, 1, 1, False
+AddWall Zone3L, Zone3L_sgn, 0, 44, 5, 45, 5, 1, 1, 8, 8, 1, 1, False
+AddWall Zone3I, Zone3I_sgn, 0, -45, 35, -44, 35, 1, 1, 8, 8, 1, 1, False
+AddWall Zone3I, Zone3I_sgn, 0, -45, 5, -44, 5, 1, 1, 8, 8, 1, 1, False
+AddWall Zone3U, Zone3U_sgn, 0, -45, -35, -44, -35, 1, 1, 8, 8, 1, 1, False
+AddWall Zone3U, Zone3U_sgn, 0, -45, -5, -44, -5, 1, 1, 8, 8, 1, 1, False
+AddWall Zones3to6, Zones36_sgn, 0, 35, -15, 36, -15, 1, 1, 8, 8, 1, 1, False
+
+AddWall GroundSign1, Ground_sgn2, 0, -15, 44.95, -5,  44.95, 8, 8, 2, 2, 1, 1, False
+AddWall GroundSign2, Ground_sgn2, 0, 5, 44.95, 15, 44.95, 8, 8, 2, 2, 1, 1, False
+
+AddWall RoomSgn%floor%01E, RoomSgn%floor%01E, 0, 103.5, -65, 105, -65, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%02E, RoomSgn%floor%02E, 0, 103.5, -45, 105, -45, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%03E, RoomSgn%floor%03E, 0, 103.5, -20, 105, -20, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%04E, RoomSgn%floor%04E, 0, 103.5, 5, 105, 5, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%05E, RoomSgn%floor%05E, 0, 103.5, 25, 105, 25, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+
+AddWall RoomSgn%floor%01W, RoomSgn%floor%01W, 0, -103.5, -25, -105, -25, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%02W, RoomSgn%floor%02W, 0, -103.5, -5, -105, -5, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%03W, RoomSgn%floor%03W, 0, -103.5, 15, -105, 15, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%04W, RoomSgn%floor%04W, 0, -103.5, 35, -105, 35, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%05W, RoomSgn%floor%05W, 0, -85, 43.5, -85, 45, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+
+#Lighting
+
+AddWall MedCH1A, SilverChandelier, 0, 70 - 5, -90 - 5, 70 + 5, -90 + 5, 12, 12, 13.5, 13.5, 1, 4, false
+AddWall MedCH1B, SilverChandelier, 0, 70 - 5, -90 + 5, 70 + 5, -90 - 5, 12, 12, 13.5, 13.5, 1, 4, false
+
+AddWall MedCH2A, SilverChandelier, 0, 70 - 5, -120 - 5, 70 + 5, -120 + 5, 12, 12, 13.5, 13.5, 1, 4, false
+AddWall MedCH2B, SilverChandelier, 0, 70 - 5, -120 + 5, 70 + 5, -120 - 5, 12, 12, 13.5, 13.5, 1, 4, false
+
+AddWall MedCH3A, SilverChandelier, 0, 20 - 5, -90 - 5, 20 + 5, -90 + 5, 12, 12, 13.5, 13.5, 1, 4, false
+AddWall MedCH3B, SilverChandelier, 0, 20 - 5, -90 + 5, 20 + 5, -90 - 5, 12, 12, 13.5, 13.5, 1, 4, false
+
+AddWall MedCH4A, SilverChandelier, 0, 20 - 5, -120 - 5, 20 + 5, -120 + 5, 12, 12, 13.5, 13.5, 1, 4, false
+AddWall MedCH4B, SilverChandelier, 0, 20 - 5, -120 + 5, 20 + 5, -120 - 5, 12, 12, 13.5, 13.5, 1, 4, false
+<EndFloor>
+
+#===================================================================================================================================================================================
+#Zone 3 Skylobby Mezzanine Level 81
+#===================================================================================================================================================================================
+
+<Floor 81>
+#Railing
+DrawWalls = true, true, true, true, true, true
+TextureOverride side17, side17, side17, side17, side17, side17
+AddWall side1, side17, 0, -95, 35, -75, 35, 4, 4, 0, 0, 0, 0, false
+AddWall side2, side17, 0, -95, 5, -75, 5, 4, 4, 0, 0, 0, 0, false
+AddWall side3, side17, 0, -95, -5, -75, -5, 4, 4, 0, 0, 0, 0, false
+AddWall side4, side17, 0, -95, 35, -95, 5, 4, 4, 0, 0, 0, 0, false
+AddWall side5, side17, 0, -95, -5, -95, -35, 4, 4, 0, 0, 0, 0, false
+AddWall side6, side17, 0, -95, -35, -85, -35, 4, 4, 0, 0, 0, 0, false
+
+AddWall side7, side17, 0, 75, 35, 95, 35, 4, 4, 0, 0, 0, 0, false
+AddWall side8, side17, 0, 75, -5, 95, -5, 4, 4, 0, 0, 0, 0, false
+AddWall side9, side17, 0, 75, -15, 95, -15, 4, 4, 0, 0, 0, 0, false
+AddWall side10, side17, 0, 95, -5, 95, 35, 4, 4, 0, 0, 0, 0, false
+AddWall side11, side17, 0, 95, -45, 95, -15, 4, 4, 0, 0, 0, 0, false
+AddWall side12, side17, 0, 85, -45, 95, -45, 4, 4, 0, 0, 0, 0, false
+
+AddWall side14, side17, 0, -35, -75, -35, -45, 4, 4, 0, 0, 0, 0, false
+AddWall side15, side17, 0, -30, -45, -20, -45, 4, 4, 0, 0, 0, 0, false
+AddWall side16, side17, 0, -35, -75, -15, -75, 4, 4, 0, 0, 0, 0, false
+AddWall side17, side17, 0, -5, -135, -5, -75, 4, 4, 0, 0, 0, 0, false
+AddWall side18, side17, 0, 95, -135, 95, -75, 4, 4, 0, 0, 0, 0, false
+AddWall side19, side17, 0, 75, -75, 95, -75, 4, 4, 0, 0, 0, 0, false
+
+#Inner Core
+Drawwalls = true, true, true, true, true, true
+TextureOverride WhiteConcrete, WhiteConcrete, WhiteConcrete, WhiteConcrete, WhiteConcrete, WhiteConcrete
+AddWall CoreWall1, WhiteConcrete, 0, 15, 35, 15, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall2, WhiteConcrete, 0, -25, 35, -25, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall3, WhiteConcrete, 0, -15, 15, 15, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall4, WhiteConcrete, 0, -15, 34.95, 15, 34.95, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall CoreWall5, WhiteConcrete, 0, 10, -12, 10, -2.66, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall6, WhiteConcrete, 0, 10, -2.66, 35, -2.66, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall7, WhiteConcrete, 0, 34.95, 15, 34.95, -15.1, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall8, WhiteConcrete, 0, 15, -14.95, 35, -14.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall9, WhiteConcrete, 0, 15, -14.95, 15, -12, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall10, WhiteConcrete, 0, 10, -12, 15, -12, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall11, WhiteConcrete, 0, -15, 35, -15, 15, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall CoreWall12, WhiteConcrete, 0, -25, -15, -25, 15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall14, WhiteConcrete, 0, -34.95, -15, -34.95, 15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall15, WhiteConcrete, 0, -35, -15, -25, -15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall16, WhiteConcrete, 0, -35, 15, -25, 15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+
+
+#External Windows
+SetAutoSize = false, false
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddWall FrontWindows1, WindowsExt, 0, -45, -135, 135, -135, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+AddWall FrontWindows2, WindowsExt, 0, -135, -45,-45,-45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+AddWall LeftWindows1, WindowsExt, 0, -135, 135, -135, -45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+AddWall LeftWindows2, WindowsExt, 0, -45, -135,-45,-45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddWall RightWindows1, WindowsExt, 0, 135, -135, 135, 45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+AddWall RightWindows3, WindowsExt, 0, 45, 45, 45, 135, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+AddWall BackWindows1, WindowsExt, 0, -135, 135, 45, 135, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+AddWall BackWindows3, WindowsExt, 0, 45, 45, 135, 45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+SetAutoSize = true, true
+
+#Internal Windows
+SetAutoSize = false, false
+WallOrientation = left
+DrawWalls = false, true, false, false, false, false
+AddWall FrontWindows1, WindowsInt2, 0, -45, -135, 135, -135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+AddWall FrontWindows2, WindowsInt2, 0, -135, -45,-45,-45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+
+AddWall LeftWindows1, WindowsInt2, 0, -135, 135, -135, -45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+AddWall LeftWindows2, WindowsInt2, 0, -45, -135,-45,-45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+
+WallOrientation = right
+DrawWalls = true, false, false, false, false, false
+AddWall RightWindows1, WindowsInt2, 0, 135, -135, 135, 45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+AddWall RightWindows3, WindowsInt2, 0, 45, 75, 45, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 4, 1, False
+
+AddWall BackWindows1, WindowsInt2, 0, -135, 135, 45, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+AddWall BackWindows3, WindowsInt2, 0, 45, 45, 135, 45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+SetAutoSize = true, true
+
+#Floor
+FloorOrientation = top
+Drawwalls = false, true, false, false, false, false
+AddFloor Floor1, DiamondMarble, 0.5, -45, 45, 45, 75, 0, 0, 0, 0, False
+AddFloor Floor2, DiamondMarble, 0.5, -105, 35, 45, 45, 0, 0, 0, 0, False
+AddFloor Floor3, DiamondMarble, 0.5, -95, -45, -75, -35, 0, 0, 0, 0, False
+AddFloor Floor4, DiamondMarble, 0.5, -55, -35, -35, 35, 0, 0, 0, 0, False
+AddFloor Floor5, DiamondMarble, 0, 45, 35, 85, 45, 0, 0, 0, 0, False
+AddFloor Floor6, DiamondMarble, 0.5, 25, 5, 55, 35, 0, 0, 0, 0, False
+AddFloor Floor7, DiamondMarble, 0.5, 35, -15, 55, 5, 0, 0, 0, 0, False
+AddFloor Floor8, DiamondMarble, 0.5, 55, -15, 75, -5, 0, 0, 0, 0, False
+AddFloor Floor9, DiamondMarble, 0.5, -75, -5, -55, 5, 0, 0, 0, 0, False
+AddFloor Floor10, DiamondMarble, 0.5, 15, -45, 55, -15, 0, 0, 0, 0, False
+AddFloor WestRestroom1, DiamondMarble, 0.5, -75, 5, -55, 35, 0, 0, 0, 0, False
+AddFloor WestRestroom2, DiamondMarble, 0.5, -75, -25, -45, -5, 0, 0, 0, 0, False
+AddFloor EastRestroom1, DiamondMarble, 0.5, 55, -45, 75, -15, 0, 0, 0, 0, False
+AddFloor EastRestroom2, DiamondMarble, 0.5, 55, -5, 75, 25, 0, 0, 0, 0, False
+
+#AddFloor WestService, cement, 0.5, -35, -10, -25 + 0.66, 10, 0, 0, 0, 0, False
+AddFloor NorthService, cement, 0.5, -25, 15, 25, 35, 0, 0, 0, 0, False
+#AddFloor EastService, cement, 0.5, 25 - 0.66, -10, 35, 10, 0, 0, 0, 0, False
+AddFloor SouthService, DiamondMarble, 0.5, -15, -35, 15, -25 + 0.66, 0, 0, 0, 0, False
+
+FloorOrientation = center
+DrawWalls = true, true, false, false, false, false
+AddFloor Floor11, DiamondMarble, 0, 75, -75, 105, -45, 0, 0, 0, 0, False
+AddFloor Floor12, DiamondMarble, 0, 85, 35, 105, 45, 0, 0, 0, 0, False
+AddFloor Floor14, Carpet17, 0, -135, 45, -45, 75, 0, 0, 0, 0, False
+AddFloor Floor15, DiamondMarble, 0, 95, -45, 105, 35, 0, 0, 0, 0, False
+AddFloor Floor16, Carpet17, 0, -135, 75, 45, 135, 0, 0, 0, 0, False
+AddFloor Floor18, DiamondMarble, 0, 75, -15, 95, -5, 0, 0, 0, 0, False
+AddFloor Floor19, DiamondMarble, 0, -105, -45, -95, 35, 0, 0, 0, 0, False
+AddFloor Floor21, DiamondMarble, 0, -95, -5, -75, 5, 0, 0, 0, 0, False
+AddFloor Floor22, DiamondMarble, 0, -75, -45, -5, -35, 0, 0, 0, 0, False
+AddFloor Floor23, DiamondMarble, 0, -15, -75, 75, -45, 0, 0, 0, 0, False
+AddFloor Floor24, DiamondMarble, 0, -45, -75, -35, -45, 0, 0, 0, 0, False
+#AddFloor Floor25, DiamondMarble, 0, -35, -75, -15, -45, 0, 0, 0, 0, False
+AddFloor Floor34, Carpet17, 0, -135, 5, -105, 45, 0, 0, 0, 0, False
+AddFloor Floor35, Carpet17, 0, -135, -45, -105, 5, 0, 0, 0, 0, False
+AddFloor Floor36, Carpet17, 0, 105, -75, 135, 45, 0, 0, 0, 0, False
+AddFloor Floor39, cement, 0, -25, -15, 35, 15, 0, 0, 0, 0, False
+AddFloor Floor47, DiamondMarble, 0, -35, -35, -25, -15, 0, 0, 0, 0, False
+AddFloor Floor48, cement, 0, -35, -15, -25, 15, 0, 0, 0, 0, False
+AddFloor Floor49, DiamondMarble, 0, -35, 15, -25, 35, 0, 0, 0, 0, False
+AddFloor Floor50, DiamondMarble, 0, 95, -135, 135, -75, 0, 0, 0, 0, False
+AddFloor Floor51, DiamondMarble, 0, -45, -135, -5, -75, 0, 0, 0, 0, False
+
+#Ceiling
+FloorOrientation = bottom
+Drawwalls = true, false, false, false, false, false
+AddFloor Ceiling1, SmallCeilingTile, 0.5, -45, 45, 45, 75, %height%, %height%, 90, 30, False
+AddFloor Ceiling2A, CeilingModern, 0.5, -75, 35, 75, 45, %height%, %height%, True, True, 0, 0, False
+AddFloor Ceiling2B, DrywallSq5_10, 0.5, -105, 35, -75, 45, %height%, %height%, 0, 0, False
+AddFloor Ceiling2C, DrywallSq5_10, 0.5, 75, 35, 105, 45, %height%, %height%, 0, 0, False
+AddFloor Ceiling3, CeilingModern, 0.5, -75, -45, -5, -35, %height%, %height%, True, True, 0, 0, False
+AddFloor Ceiling4, SmallCeilingTile, 0.5, -45, -35, -35, 35, %height%, %height%, 10, 70, False
+AddFloor Ceiling5, DrywallSq5_10, 0.5, -45, -75, -35, -45, %height%, %height%, 0, 0, False
+AddFloor Ceiling6, SmallCeilingTile, 0.5, 35, -45, 45, 35, %height%, %height%, 10, 80, False
+AddFloor Ceiling7, Ceiling9, 0.5, 45, -5, 55, 5, %height%, %height%, 0, 0, False
+AddFloor Ceiling9, DrywallSq5_10, 0.5, -45, -135, -5, -75, %height%, %height%, 0, 0, False
+AddFloor Ceiling10, DrywallSq5_10, 0.5, 95, -135, 135, -75, %height%, %height%, 0, 0, False
+
+AddFloor WestRestroom1, Ceiling9, 0.5, -75, 5, -55, 35, %height%, %height%, 0, 0, False
+AddFloor WestRestroom2, Ceiling9, 0.5, -75, -25, -45, -5, %height%, %height%, 0, 0, False
+AddFloor EastRestroom1A, Ceiling9, 0.5, 55, -45, 75, -35, %height%, %height%, 0, 0, False
+AddFloor EastRestroom1B, Ceiling10, 0.5, 55, -35, 75, -15, %height%, %height%, 0, 0, False
+AddFloor EastRestroom2A, Ceiling10, 0.5, 55, -5, 75, 15, %height%, %height%, 0, 0, False
+AddFloor EastRestroom2B, Ceiling9, 0.5, 55, 15, 75, 25, %height%, %height%, 0, 0, False
+
+#AddFloor SouthwestStair, Ceiling9, 0.5, -75, -45, -45, -35, %height%, %height%, 0, 0, False
+AddFloor WestService, Ceiling9, 0.5, -35, -15, -25, 15, %height%, %height%, 0, 0, False
+AddFloor NorthService, Ceiling9, 0.5, -25, 15, 25, 35, %height%, %height%, 0, 0, False
+#AddFloor EastService, Ceiling9, 0.5, 25, -10, 35, 10, %height%, %height%, 0, 0, False
+AddFloor SouthService, Ceiling9, 0.5, -15, -35, 15, -25, %height%, %height%, 0, 0, False
+
+AddFloor Ceiling17E, MirrorCeiling, 0.5, 50, -130, 90, -80, %height% + 1, %height% + 1, 20, 25, False
+AddFloor Ceiling17W, MirrorCeiling, 0.5, 0, -130, 40, -80, %height% + 1, %height% + 1, 20, 25, False
+
+AddFloor Ceiling18, DrywallSq5_10, 0.5, -105, -45, -75, -35, %height%, %height%, 0, 0, False
+AddFloor Ceiling19, Ceiling12, 0.5, -135, 45, -45, 75, %height%, %height%, 0, 0, False
+AddFloor Ceiling21, DrywallSq5_10, 0.5, -105, -35, -95, 35, %height%, %height%, 0, 0, False
+AddFloor Ceiling22, Ceiling9, 0.5, -135, -45, -105, 45, %height%, %height%, 0, 0, False
+AddFloor Ceiling23A, Ceiling9, 0.5, -75, -5, -45, 5, %height%, %height%, 0, 0, False
+AddFloor Ceiling23B, DrywallSq5_10, 0.5, -95, -5, -75, 5, %height%, %height%, 0, 0, False
+AddFloor Ceiling24, DrywallSq5_10, 0.5, 75, -75, 105, -45, %height%, %height%, 0, 0, False
+AddFloor Ceiling25, DrywallSq5_10, 0.5, 95, -45, 105, 35, %height%, %height%, 0, 0, False
+AddFloor Ceiling26A, Ceiling9, 0.5, 45, -15, 75, -5, %height%, %height%, 0, 0, False
+AddFloor Ceiling26B, DrywallSq5_10, 0.5, 75, -15, 95, -5, %height%, %height%, 0, 0, False
+AddFloor Ceiling27, Ceiling9, 0.5, 105, -75, 135, 45, %height%, %height%, 0, 0, False
+AddFloor Ceiling28, Ceiling12, 0.5, -135, 75, 45, 135, %height%, %height%, 0, 0, False
+AddFloor Ceiling29, DrywallSq5_10, 0.5, -15, -65, 75, -45, %height%, %height%, 0, 0, False
+AddFloor Ceiling30, Ceiling10, 0.5, 5, -15, 35, 5, %height%, %height%, 0, 0, False
+
+AddFloor DropCeilingLight1, 2x4Light, 0, 19, -11, 21, -7, %height% - 0.01, %height% - 0.01, 0, 0, False
+AddFloor DropCeilingLight2, 2x4Light, 0, 27, -11, 29, -7, %height% - 0.01, %height% - 0.01, 0, 0, False
+
+#Setback Lights
+AddFloor Setback1, Ceiling3B, 0.5, 35, -45, 45, -44.5, %height% - 1, %height%, 0, 0, False
+
+AddFloor Setback10B, Ceiling3B, 0.5, -35, 45, -15, 45.5, %height% - 1, %height%, 0, 0, False
+AddFloor Setback10C, Ceiling3B, 0.5, 15, 45, 35, 45.5, %height% - 1, %height%, 0, 0, False
+AddFloor Setback11A, Ceiling3B, 0.5, 35, 34.5, 45, 35, %height%, %height% - 1, 0, 0, False
+AddFloor Setback11B, Ceiling3B, 0.5, -45, 34.5, -35, 35, %height%, %height% - 1, 0, 0, False
+AddFloor Setback18, Ceiling3B, 0.5, -45, -35, -35, -34.5, %height% - 1, %height%, 0, 0, False
+AddFloor Setback19B, Ceiling3B, 0.5, -14.5, -65, -15, -45, %height%, %height% - 1, 0, 0, False
+AddFloor Setback20A, Ceiling3B, 0.5, -35, 74, -15, 74.5, %height%, %height% - 1, 0, 0, False
+AddFloor Setback20B, Ceiling3B, 0.5, -35, 74, -45, 74.5, %height%, %height% - 1, 0, 0, False
+AddFloor Setback21, Ceiling3B, 0.5, 15, 74, 35, 74.5, %height%, %height% - 1, 0, 0, False
+
+
+ReverseAxis = true
+
+AddFloor Setback5, Ceiling3B, 0.5, 35, 35, 35.5, -45, %height% - 1, %height%, 0, 0, False
+AddFloor Setback12, Ceiling3B, 0.5, -35.5, 35, -35, -35, %height%, %height% - 1, 0, 0, False
+AddFloor Setback13, Ceiling3B, 0.5, -45, 35, -44.5, -35, %height% - 1, %height%, 0, 0, False
+AddFloor Setback20C, Ceiling3B, 0.5, 45, -45, 44.5, 35, %height% - 1, %height%, 0, 0, False
+AddFloor Setback24, Ceiling3B, 0.5, -35, 75, -34.5, 45, %height% - 1, %height%, 0, 0, False
+AddFloor Setback25, Ceiling3B, 0.5, 15, 75, 15.5, 45, %height% - 1, %height%, 0, 0, False
+AddFloor Setback28, Ceiling3B, 0.5, -15.5, 75, -15, 45, %height%, %height% - 1, 0, 0, False
+AddFloor Setback29, Ceiling3B, 0.5, 34.5, 75, 35, 45, %height%, %height% - 1, 0, 0, False
+
+ReverseAxis = false
+
+#Interior Walls
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddWall Wall4, Stucco48, 0.5, -75, 5, -45, 5, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall8A, Stucco48, 0.5, -35, -45, -15, -45, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall7, Stucco48, 0.5, -35, -75, -35, -45, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall8, tile16, 0.5, -75, -75, 75, -75, %height% + Floor(%floor% + 1).FullHeight, %height% + Floor(%floor% + 1).FullHeight, 0, 0, 0, 0, False
+AddWall Wall11, Stucco48, 0.5, -15, -75, -15, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall14, Stucco48, 0.5, -105, 45, -35, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall15, bigmarbwallinvert, 0.5, -15, 45, -15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall18, Stucco48, 0.5, -15, 45, 15, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall19, bigmarbwallinvert, 0.5, 35, 45, 35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall20B, Granite8, 0.5, -75, -35, -75, -5, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall20C, Granite8, 0.5, -75, 5, -75, 35, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall26, Stucco48, 0.5, 35, 45, 45, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall28, bigmarbwall, 0.5, 45, -5, 45, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall29, Stucco48, 0.5, 45, -5, 75, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall32, bigmarbwall, 0.5, 45, -45, 45, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall37, bigmarbwall, 0.5, -35, -35, -35, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall38, Stucco48, 0.5, -35, -35, -15, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall39, Stucco48, 0.5, -5, -45, -5, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall52, Stucco48, 0.5, -75, -35, -45, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall52A, Stucco48, 0.5, -135, 44.95, -105, 44.95, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall Wall12, Granite8, 0.5, -35, 74.5, -15, 74.5, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall16, Granite8, 0.5, 15, 74.5, 35, 74.5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall Wall47, Stucco48, 0.5, 105, -75, 105, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall58, Stucco48, 0.5, -55, -5.05, -75, -5.05, %height%, %height%, 0, 0, 0, 0, False	
+AddWall Wall59, Stucco48, 0.5, -55, 35, -75, 35, %height%, %height%, 0, 0, 0, 0, False	
+AddWall Wall62, Stucco48, 0.5, -55.05, -25, -55.05, -5, %height%, %height%, 0, 0, 0, 0, False	
+AddWall Wall63, Stucco48, 0.5, -55.05, 5, -55.05, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall65, Stucco48, 0.5, 74.95, -45, 74.95, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall64, Stucco48, 0.5, 74.95, -5, 74.95, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall68, Stucco48, 0.5, 60, 15, 75, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall69, Stucco48, 0.5, 55, -15.05, 75, -15.05, %height%, %height%, 0, 0, 0, 0, False
+
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddWall Wall1, bigmarbwall, 0.5, -45, -35, -45, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall2, Stucco48, 0.5, -75, -5, -45, -5, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall3, Stucco48, 0.5, -35, -45, -5, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall5, bigmarbwall, 0.5, -45, 5, -45, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall6, Stucco48, 0.5, -75, 35, -45, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall6A, Granite8, 0.5, 75, -75, 75, -65, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall6B, Granite8, 0.5, 75, -45, 75, -15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall Wall6C, Granite8, 0.5, 75, -5, 75, 35, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+#AddWall Wall9, Stucco48, 0.5, -35, -75, -35, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall10, Stucco48, 0.5, -45, 75, 45, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall13, bigmarbwallinvert, 0.5, -35, 45, -35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall17, bigmarbwallinvert, 0.5, 15, 45, 15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall27, Stucco48, 0.5, 45, 35, 75, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall31, Stucco48, 0.5, 45, -15, 75, -15, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall33, Stucco48, 0.5, 35, -45, 45, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall34, Concrete2, 0.5, 25, -45, 25, -14.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall35, bigmarbwall, 0.5, 35, -45, 35, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall36, Stucco48, 0.5, -35, 35, 35, 35, %height%, %height%, 0, 0, 0, 0, False
+
+#AddWall Wall48, Stucco48, 0.5, 105, 35, 135, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall50, Stucco48, 0.5, -105, -45, -105, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall51, Stucco48, 0.5, -135, 45, -45, 45, %height%, %height%, 0, 0, 0, 0, False
+	
+AddWall Wall66, Stucco48, 0.5, 55, -5.05, 55, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall67, Stucco48, 0.5, 55, -45, 55, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall70, Stucco48, 0.5, 60, -35, 75, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall71, Stucco48, 0.5, 55, -5, 75, -5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall Wall55, Stucco48, 0.5, -55, 5.05, -75, 5.05, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall56, Stucco48, 0.5, -55, -25, -75, -25, %height%, %height%, 0, 0, 0, 0, False	
+AddWall Wall60, Stucco48, 0.5, -74.95, -25, -74.95, -5, %height%, %height%, 0, 0, 0, 0, False		
+AddWall Wall61, Stucco48, 0.5, -74.95, 5, -74.95, 35, %height%, %height%, 0, 0, 0, 0, False
+
+#New Walls
+WallOrientation = center
+DrawWalls = true, true, false, false, false, false
+#AddWall Wall108, Concrete2, 0, 74.9, -65, 74.9, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall109, Stucco48, 0, -65, 5, -65, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall110, Stucco48, 0, -15, -35, -15, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall111, Stucco48, 0, -15, -25, 15, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall112, Concrete2, 0, 15, -35, 15, -25, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall114, Concrete2, 0, -15, -34.95, 15, -34.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall115, Stucco48, 0, -5, -45, 35, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall116, Stucco48, 0, 45, -45, 75, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall117, Stucco48, 0, -15, -65, 75, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall120, Stucco48, 0, 55, -44.9, 75, -44.9, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall121, Stucco48, 0, 60, -5, 60, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall122, Stucco48, 0, 55, 25, 75, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall123, Stucco48, 0, 60, -35, 60, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall124, Stucco48, 0, 60, 15, 75, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall125, Stucco48, 0, 60, -35, 75, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall126, Stucco48, 0, 15, -75, 75, -75, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall HeaderWall1, Stucco48, 0, -45, -35, -35, -35, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall2, Stucco48, 0, 35, -45, 45, -45, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall5, Stucco48, 0, -75, 5, -75, -5, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall6, Stucco48, 0, -45, 5, -45, -5, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall8, Stucco48, 0, -35, 45, -15, 45, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall9, Stucco48, 0, 15, 45, 35, 45, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall11, Stucco48, 0, -45, 45, -35, 45, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall14, Stucco48, 0, 45, -5, 45, -15, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall15, Stucco48, 0, 75, -5, 75, -15, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall16, Stucco48, 0, -45, 35, -35, 35, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+AddWall HeaderWall17, Stucco48, 0, 35, 35, 45, 35, 1, 1, %height% - 1, %height% - 1, 0, 0, False
+
+AddWall Wall201, Stucco48, 0, 105, 15, 135, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall202, Stucco48, 0, 105, -5, 135, -5, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall203, Stucco48, 0, -45, -75, -15, -75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall204, Stucco48, 0, 105.05, -74.95, 135, -74.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall205, Stucco48, 0, 105.05, -74.95, 105.05, 45, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall206, Stucco48, 0, 105.05, 34.95, 135, 34.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall207, Stucco48, 0, -15, -65, -15, -45, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall208, Stucco48, 0, 105.05, 15, 119, 15, %height%, %height%, 0, 0, 0, 0, False
+#AddWall Wall209, Stucco48, 0, 15, -75, 105, -75, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall210, Stucco48, 0, 105.05, -35, 135, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall211, Stucco48, 0, 105.05, -55, 135, -55, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall212, Stucco48, 0, -105.05, 5, -135, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall Wall215, Stucco48, 0, -105.05, 45, -105.05, -45, %height%, %height%, 0, 0, 0, 0, False
+
+#New Ceilings
+DrawWalls = true, true, true, true, true, true
+AddWall CeilingEdge5, GrayDrywall, 0, 77.5, 32.5, 92.5, 32.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge6, GrayDrywall, 0, 77.5, -2.5, 92.5, -2.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge7, GrayDrywall, 0, 77.5, 32.5, 77.5, -2.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge8, GrayDrywall, 0, 92.5, 32.5, 92.5, -2.5, 1, 1, %height%, %height%, 0, 0, False
+
+AddWall CeilingEdge9, GrayDrywall, 0, 77.5, -17.5, 92.5, -17.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge10, GrayDrywall, 0, 77.5, -42.5, 92.5, -42.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge11, GrayDrywall, 0, 77.5, -17.5, 77.5, -42.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge12, GrayDrywall, 0, 92.5, -17.5, 92.5, -42.5, 1, 1, %height%, %height%, 0, 0, False
+
+AddWall CeilingEdge12, GrayDrywall, 0, -77.5, 32.5, -92.5, 32.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge14, GrayDrywall, 0, -77.5, 7.5, -92.5, 7.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge15, GrayDrywall, 0, -77.5, 32.5, -77.5, 7.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge16, GrayDrywall, 0, -92.5, 32.5, -92.5, 7.5, 1, 1, %height%, %height%, 0, 0, False
+
+AddWall CeilingEdge17, GrayDrywall, 0, -77.5, -7.5, -92.5, -7.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge18, GrayDrywall, 0, -77.5, -32.5, -92.5, -32.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge19, GrayDrywall, 0, -77.5, -7.5, -77.5, -32.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge20, GrayDrywall, 0, -92.5, -7.5, -92.5, -32.5, 1, 1, %height%, %height%, 0, 0, False
+
+AddWall CeilingEdge21, GrayDrywall, 0, 50, -80, 90, -80, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge22, GrayDrywall, 0, 50, -130, 90, -130, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge23, GrayDrywall, 0, 50, -80, 50, -130, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge24, GrayDrywall, 0, 90, -80, 90, -130, 1, 1, %height%, %height%, 0, 0, False
+
+AddWall CeilingEdge25, GrayDrywall, 0, 0, -80, 40, -80, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge26, GrayDrywall, 0, 0, -130, 40, -130, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge27, GrayDrywall, 0, 0, -80, 0, -130, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge28, GrayDrywall, 0, 40, -80, 40, -130, 1, 1, %height%, %height%, 0, 0, False
+
+AddWall CeilingEdge29, GrayDrywall, 0, -32.5, -47.5, -17.5, -47.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge30, GrayDrywall, 0, -32.5, -72.5, -17.5, -72.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge31, GrayDrywall, 0, -32.5, -47.5, -32.5, -75.5, 1, 1, %height%, %height%, 0, 0, False
+AddWall CeilingEdge32, GrayDrywall, 0, -17.5, -47.5, -17.5, -75.5, 1, 1, %height%, %height%, 0, 0, False
+
+
+AddFloor Ceiling63, BrightWhiteDrywall, 0, 75, 35, 77.5, -5, %height%, %height%, 0, 0, False
+AddFloor Ceiling64, BrightWhiteDrywall, 0, 92.5, 35, 95, -5, %height%, %height%, 0, 0, False
+AddFloor Ceiling65, BrightWhiteDrywall, 0, 77.5, 35, 92.5, 32.5, %height%, %height%, 0, 0, False
+AddFloor Ceiling66, BrightWhiteDrywall, 0, 77.5, -2.5, 92.5, -5, %height%, %height%, 0, 0, False
+AddFloor Ceiling67, SmallCeilingTile, 0, 77.5, 32.5, 92.5, -2.5, %height% + 1, %height% + 1, 15, 35, False
+
+AddFloor Ceiling68, BrightWhiteDrywall, 0, 75, -15, 77.5, -45, %height%, %height%, 0, 0, False
+AddFloor Ceiling69, BrightWhiteDrywall, 0, 92.5, -15, 95, -45, %height%, %height%, 0, 0, False
+AddFloor Ceiling70, BrightWhiteDrywall, 0, 77.5, -15, 92.5, -17.5, %height%, %height%, 0, 0, False
+AddFloor Ceiling71, BrightWhiteDrywall, 0, 77.5, -42.5, 92.5, -45, %height%, %height%, 0, 0, False
+AddFloor Ceiling72, SmallCeilingTile, 0, 77.5, -17.5, 92.5, -42.5, %height% + 1, %height% + 1, 15, 25, False
+
+AddFloor Ceiling73, BrightWhiteDrywall, 0, -75, -5, -77.5, -35, %height%, %height%, 0, 0, False
+AddFloor Ceiling74, BrightWhiteDrywall, 0, -92.5, -5, -95, -35, %height%, %height%, 0, 0, False
+AddFloor Ceiling75, BrightWhiteDrywall, 0, -77.5, -5, -92.5, -7.5, %height%, %height%, 0, 0, False
+AddFloor Ceiling76, BrightWhiteDrywall, 0, -77.5, -32.5, -92.5, -35, %height%, %height%, 0, 0, False
+AddFloor Ceiling77, SmallCeilingTile, 0, -77.5, -7.5, -92.5, -32.5, %height% + 1, %height% + 1, 15, 25, False
+
+AddFloor Ceiling78, BrightWhiteDrywall, 0, -75, 35, -77.5, 5, %height%, %height%, 0, 0, False
+AddFloor Ceiling79, BrightWhiteDrywall, 0, -77.5, 5, -92.5, 7.5, %height%, %height%, 0, 0, False
+AddFloor Ceiling80, BrightWhiteDrywall, 0, -77.5, 35, -92.5, 32.5, %height%, %height%, 0, 0, False
+AddFloor Ceiling81, BrightWhiteDrywall, 0, -92.5, 35, -95, 5, %height%, %height%, 0, 0, False
+AddFloor Ceiling82, SmallCeilingTile, 0, -77.5, 32.5, -92.5, 7.5, %height% + 1, %height% + 1, 15, 25, False
+
+AddFloor Ceiling83, BrightWhiteDrywall, 0, 45, -75, 95, -80, %height%, %height%, 0, 0, False
+AddFloor Ceiling84, BrightWhiteDrywall, 0, 45, -130, 95, -135, %height%, %height%, 0, 0, False
+AddFloor Ceiling85, BrightWhiteDrywall, 0, 45, -80, 50, -130, %height%, %height%, 0, 0, False
+AddFloor Ceiling86, BrightWhiteDrywall, 0, 90, -80, 95, -130, %height%, %height%, 0, 0, False
+AddFloor Ceiling87, BrightWhiteDrywall, 0, -5, -75, 45, -80, %height%, %height%, 0, 0, False
+AddFloor Ceiling88, BrightWhiteDrywall, 0, -5, -130, 45, -135, %height%, %height%, 0, 0, False
+AddFloor Ceiling89, BrightWhiteDrywall, 0, -5, -80, 0, -130, %height%, %height%, 0, 0, False
+AddFloor Ceiling90, BrightWhiteDrywall, 0, 40, -80, 45, -130, %height%, %height%, 0, 0, False
+
+AddFloor Ceiling91, BrightWhiteDrywall, 0, -35, -45, -32.5, -75, %height%, %height%, 0, 0, False
+AddFloor Ceiling92, BrightWhiteDrywall, 0, -17.5, -45, -15, -75, %height%, %height%, 0, 0, False
+AddFloor Ceiling93, BrightWhiteDrywall, 0, -32.5, -45, -17.5, -47.5, %height%, %height%, 0, 0, False
+AddFloor Ceiling94, BrightWhiteDrywall, 0, -32.5, -72.5, -17.5, -75, %height%, %height%, 0, 0, False
+AddFloor Ceiling95, SmallCeilingTile, 0, -32.5, -47.5, -17.5, -72.5, %height% + 1, %height% + 1, 15, 25, False
+
+#Lighting
+DrawWalls = true, true, true, true, false, false
+TextureOverride bulbtrack1lit, bulbtrack1lit, bulbtrack1lit, bulbtrack1lit, bulbtrack1lit, bulbtrack1lit
+AddWall Track1, bulbtrack1lit, 0, 75, -75, 95, -75, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track2, bulbtrack1lit, 0, 75, -45, 95, -45, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track3, bulbtrack1lit, 0, 95, -45, 95, -15, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track4, bulbtrack1lit, 0, 75, -15, 95, -15, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track5, bulbtrack1lit, 0, 75, -5, 95, -5, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track6, bulbtrack1lit, 0, 95, -5, 95, 35, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track7, bulbtrack1lit, 0, 75, 35, 95, 35, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track8A, bulbtrack1lit, 0, 49, -134, 49, -76, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track8B, bulbtrack1lit, 0, 41, -134, 41, -76, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track8C, bulbtrack1lit, 0, 95, -135, 95, -75, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track9A, bulbtrack1lit, 0, 41, -134, 49, -134, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track9B, bulbtrack1lit, 0, 41, -76, 49, -76, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track10, bulbtrack1lit, 0, -5, -135, -5, -75, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track11, bulbtrack1lit, 0, -95, -35, -75, -35, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track12, bulbtrack1lit, 0, -95, -35, -95, -5, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track14, bulbtrack1lit, 0, -95, -5, -75, -5, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track15, bulbtrack1lit, 0, -95, 5, -75, 5, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track16, bulbtrack1lit, 0, -95, 5, -95, 35, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track17, bulbtrack1lit, 0, -95, 35, -75, 35, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track18, bulbtrack1lit, 0, -35, -75, -15, -75, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track19, bulbtrack1lit, 0, -35, -75, -35, -45, 0.5, 0.5, 10, 10, 0, 0, false
+AddWall Track20, bulbtrack1lit, 0, -35, -45, -15, -45, 0.5, 0.5, 10, 10, 0, 0, false
+
+#Doors
+AddDoor , , False, Servicedoor4, 0, 5, 0, -5 + 1.75, 35, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 8, 0, -5 - 1.75, 35, 3.5, 8, 0, 1, 1
+
+#AddDoor , , False, Servicedoor4, 0, 1, 0, -105, 35 - 1.5, 5, 8, 0, 1, 1
+#AddDoor , , False, Servicedoor4, 0, 4, 0, -105, 35 + 3.5, 5, 8, 0, 1, 1
+
+TextureOverride men, Door9Pull, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, men, 0, 6, 0, 60 - 2.5, -5, 3.5, 8, 0, 1, 1
+TextureOverride Door9Pull, women, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, women, 0, 8, 0, 60 - 2.5, -15, 3.5, 8, 0, 1, 1
+
+TextureOverride women, Door9Pull, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, women, 0, 6, 0, -70, 5, 3.5, 8, 0, 1, 1
+TextureOverride men, Door9Pull, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, men, 0, 6, 0, -60, 5, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 2, 0, 105, -65 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 3, 0, 105, -65 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 2, 0, 105, -45 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 3, 0, 105, -45 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 2, 0, 105, -20 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 3, 0, 105, -20 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 2, 0, 105, 5 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 3, 0, 105, 5 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 2, 0, 105, 25 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 3, 0, 105, 25 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 1, 0, -105, -25 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 4, 0, -105, -25 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 1, 0, -105, -5 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 4, 0, -105, -5 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 1, 0, -105, 15 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 4, 0, -105, 15 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 1, 0, -105, 35 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 4, 0, -105, 35 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 6, 0, -90 + 1.75, 45, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 7, 0, -90 - 1.75, 45, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Door14, 0, 6, 0, -80 + 1.75, 45, 3.5, 8, 0, 1, 1
+AddDoor , , False, Door14, 0, 7, 0, -80 - 1.75, 45, 3.5, 8, 0, 1, 1
+
+
+AddDoor , , False, Servicedoor4, 0.5, 1, 0, -35, -1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0.5, 4, 0, -35, 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, 35, -10 - 1.5, 5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, 35, -10 + 3.5, 5, 8, 0, 1, 1
+
+#AddDoor , , False, Servicedoor4, 0, 5, 0, -125 + 2.5, 45, 5, 8, 0, 1, 1
+#AddDoor , , False, Servicedoor4, 0, 8, 0, -125 - 2.5, 45, 5, 8, 0, 1, 1
+
+#Signs
+WallOrientation = center
+DrawWalls = true, true, true, true, true, true
+AddWall Zone3L, Zone3L_sgn, 0, 44, 35, 45, 35, 1, 1, 8, 8, 1, 1, False
+AddWall Zone3L, Zone3L_sgn, 0, 44, 5, 45, 5, 1, 1, 8, 8, 1, 1, False
+AddWall Zone3I, Zone3I_sgn, 0, -45, 35, -44, 35, 1, 1, 8, 8, 1, 1, False
+AddWall Zone3I, Zone3I_sgn, 0, -45, 5, -44, 5, 1, 1, 8, 8, 1, 1, False
+AddWall Zone3U, Zone3U_sgn, 0, -45, -35, -44, -35, 1, 1, 8, 8, 1, 1, False
+AddWall Zone3U, Zone3U_sgn, 0, -45, -5, -44, -5, 1, 1, 8, 8, 1, 1, False
+AddWall MezzanineSign1, Mezzanine_sgn2, 0, -15, 44.95, -5,  44.95, 8, 8, 2, 2, 1, 1, False
+AddWall MezzanineSign2, Mezzanine_sgn2, 0, 5, 44.95, 15, 44.95, 8, 8, 2, 2, 1, 1, False
+
+AddWall RoomSgn%floor%01E, RoomSgn%floor%01E, 0, 103.5, -65, 105, -65, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%02E, RoomSgn%floor%02E, 0, 103.5, -45, 105, -45, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%03E, RoomSgn%floor%03E, 0, 103.5, -20, 105, -20, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%04E, RoomSgn%floor%04E, 0, 103.5, 5, 105, 5, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%05E, RoomSgn%floor%05E, 0, 103.5, 25, 105, 25, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+
+AddWall RoomSgn%floor%01W, RoomSgn%floor%01W, 0, -103.5, -25, -105, -25, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%02W, RoomSgn%floor%02W, 0, -103.5, -5, -105, -5, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%03W, RoomSgn%floor%03W, 0, -103.5, 15, -105, 15, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%04W, RoomSgn%floor%04W, 0, -103.5, 35, -105, 35, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+AddWall RoomSgn%floor%05W, RoomSgn%floor%05W, 0, -85, 43.5, -85, 45, 1.25, 1.25, 8.5, 8.5, 1, 1, False
+
+
+AddWall Zones3to6, Zones36Upper_sgn, 0, 35, -45, 36, -45, 1, 1, 8, 8, 1, 1, False
+AddWall Zones3to6, Zones36Upper_sgn, 0, 35, -15, 36, -15, 1, 1, 8, 8, 1, 1, False
+<EndFloor>
+
+#===================================================================================================================================================================================
+#Zone 3 Office Levels 82 to 117
+#===================================================================================================================================================================================
+
+<Floors 82 to 117>
+#Inner Core
+Drawwalls = true, true, true, true, true, true
+TextureOverride WhiteConcrete, WhiteConcrete, WhiteConcrete, WhiteConcrete, WhiteConcrete, WhiteConcrete
+AddWall CoreWall1, WhiteConcrete, 0, -15, 15, 15, 15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall2, WhiteConcrete, 0, -15, 34.95, 15, 34.95, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall3, WhiteConcrete, 0, -15, 15, -15, 35, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall4, WhiteConcrete, 0, 15, 15, 15, 35, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+
+AddWall CoreWall5, WhiteConcrete, 0, -25, -15, -25, 15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall6, WhiteConcrete, 0, -34.95, -15, -34.95, 15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall7, WhiteConcrete, 0, -35, -15, -25, -15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall8, WhiteConcrete, 0, -35, 15, -25, 15, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+
+AddWall CoreWall9, WhiteConcrete, 0, -15, -25, 15, -25, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall10, WhiteConcrete, 0, -15, -34.95, 15, -34.95, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall11, WhiteConcrete, 0, -15, -35, -15, -25, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall12, WhiteConcrete, 0, -5, -35, -5, -25, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+
+AddWall CoreWall14, WhiteConcrete, 0, 10, -2.66, 35, -2.66, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall15, WhiteConcrete, 0, 10, -2.66, 10, -12, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall16, WhiteConcrete, 0, 10, -12, 15, -12, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall17, WhiteConcrete, 0, 15, -12, 15, -14.95, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall18, WhiteConcrete, 0, 15, -14.95, 35, -14.95, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+AddWall CoreWall19, WhiteConcrete, 0, 34.95, -14.95, 34.95, -2.66, %fullheight%, %fullheight%, 0, 0, 0, 0, False
+
+ #External Windows
+    SetAutoSize = false, false
+    WallOrientation = left
+    DrawWalls = true, false, false, false, false, false
+    AddWall FrontWindows1, WindowsExt, 0, -45, -135, 135, -135, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+    AddWall FrontWindows2, WindowsExt, 0, -135, -45, -45, -45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+    AddWall LeftWindows1, WindowsExt, 0, -135, 135, -135, -45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+    AddWall LeftWindows2, WindowsExt, 0, -45, -135, -45, -45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+    WallOrientation = right
+    DrawWalls = false, true, false, false, false, false
+    AddWall RightWindows1, WindowsExt, 0, 135, -135, 135, 45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+    AddWall RightWindows3, WindowsExt, 0, 45, 45, 45, 135, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+    AddWall BackWindows1, WindowsExt, 0, -135, 135, 45, 135, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+    AddWall BackWindows3, WindowsExt, 0, 45, 45, 135, 45, %fullheight%, %fullheight%, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+    SetAutoSize = true, true
+
+    #Internal Windows
+    SetAutoSize = false, false
+    WallOrientation = left
+    DrawWalls = false, true, false, false, false, false
+    AddWall FrontWindows1, WindowsInt2, 0, -45, -135, 135, -135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+    AddWall FrontWindows2, WindowsInt2, 0, -135, -45, -45, -45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+
+    AddWall LeftWindows1, WindowsInt2, 0, -135, 135, -135, -45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+    AddWall LeftWindows2, WindowsInt2, 0, -45, -135, -45, -45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+
+    WallOrientation = right
+    DrawWalls = true, false, false, false, false, false
+    AddWall RightWindows1, WindowsInt2, 0, 135, -135, 135, 45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+    AddWall RightWindows3, WindowsInt2, 0, 45, 75, 45, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 4, 1, False
+
+    AddWall BackWindows1, WindowsInt2, 0, -135, 135, 45, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+    AddWall BackWindows3, WindowsInt2, 0, 45, 45, 135, 45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+    SetAutoSize = true, true
+
+#Floor
+FloorOrientation = top
+Drawwalls = false, true, false, false, false, false
+#AddFloor Floor1, Carpet18, 0.5, -45, -135, -75, 135, 0, 0, 0, 0, False
+AddFloor Floor2, Carpet18, 0.5, -75, 45, 45, 135, 0, 0, 0, 0, False
+#AddFloor Floor3, Carpet18, 0.5, 75, -135, 45, 135, 0, 0, 0, 0, False
+AddFloor Floor4, Carpet18, 0.5, -45, -135, 75, -45, 0, 0, 0, 0, False
+AddFloor Floor5, Terrazo2, 0.5, -45, -35, -35, 35, 0, 0, 0, 0, False
+AddFloor Floor6, Terrazo2, 0.5, -75, -45, -15, -35, 0, 0, 0, 0, False
+AddFloor Floor7, Terrazo2, 0.5, 25 - 0.66, -45, 45, -15, 0, 0, 0, 0, False
+AddFloor Floor8, Terrazo2, 0.5, 35, 5, 45, 35, 0, 0, 0, 0, False
+AddFloor Floor9, Terrazo2, 0.5, -75, 35, 75, 45, 0, 0, 0, 0, False
+AddFloor Floor10, Terrazo2, 0.5, -75, -5, -45, 5, 0, 0, 0, 0, False
+AddFloor Floor11, Terrazo2, 0.5, 55, -15, 75, -5, 0, 0, 0, 0, False
+AddFloor Floor12, Terrazo2, 0.5, 35, -15, 55, 5, 0, 0, 0, 0, False
+AddFloor Floor13, Carpet18, 0.5, -40, -15, -35, -35, 0, 0, 0, 0, False
+AddFloor Floor14, Carpet18, 0.5, -135, -45, -75, 135, 0, 0, 0, 0, False
+AddFloor Floor15, Carpet18, 0.5, 75, -135, 135, 45, 0, 0, 0, 0, False
+AddFloor Floor16, Terrazo2, 0.5, -55, -35, -45, -5, 0, 0, 0, 0, False
+AddFloor Floor17, Terrazo2, 0.5, -35, -35, -25, -15, 0, 0, 0, 0, False
+AddFloor WestService, cement, 0.5, -35, -15, -25 + 0.66, 15, 0, 0, 0, 0, False
+AddFloor NorthService, cement, 0.5, -25, 15, 25, 35, 0, 0, 0, 0, False
+AddFloor EastService, cement, 0.5, 10, -15, 35, 15, 0, 0, 0, 0, False
+AddFloor SouthService1, cement, 0.5, -15, -35, 15, -25 + 0.66, 0, 0, 0, 0, False
+AddFloor SouthService2, Terrazo2, 0.5, -15, -45, -5, -35, 0, 0, 0, 0, False
+AddFloor WestRestroom1, Slate1, 0.5, -75, 5, -55, 35, 0, 0, 0, 0, False
+AddFloor WestRestroom2, Terrazo2, 0.5, -75, -25, -55, -5, 0, 0, 0, 0, False
+AddFloor EastRestroom1, Slate1, 0.5, 55, -45, 75, -15, 0, 0, 0, 0, False
+AddFloor EastRestroom2, Slate1, 0.5, 55, -5, 75, 25, 0, 0, 0, 0, False
+AddFloor 21-30Filler1, Terrazo2, 0.5, 35 - 0.66, 15, 35, 35, 0, 0, 0, 0, False
+AddFloor 21-30Filler2, Terrazo2, 0.5, 45, 5, 45 + 0.66, 35, 0, 0, 0, 0, False
+AddFloor 30-37Filler1, Terrazo2, 0.5, -35, 15, -35 + 0.66, 35, 0, 0, 0, 0, False
+AddFloor 30-37Filler2, Terrazo2, 0.5, -45 - 0.66, 5, -45, 35, 0, 0, 0, 0, False
+
+#Ceiling
+FloorOrientation = bottom
+Drawwalls = true, false, false, false, false, false
+#AddFloor Floor1, Ceiling9, 0.5, -45, -135, -75, 135, %height%, %height%, 0, 0, False
+AddFloor Floor2, Ceiling12, 0.5, -75, 45, 45, 135, %height%, %height%, 0, 0, False
+#AddFloor Floor3, Ceiling9, 0.5, 75, -135, 45, 135, %height%, %height%, 0, 0, False
+AddFloor Floor4, Ceiling12, 0.5, -45, -135, 75, -45, %height%, %height%, 0, 0, False
+AddFloor Floor5, Ceiling9, 0.5, -45, -35, -35, 35, %height%, %height%, 0, 0, False
+AddFloor Floor6, Ceiling9, 0.5, -75, -45, -15, -35, %height%, %height%, 0, 0, False
+AddFloor Floor7, Ceiling9, 0.5, 25 - 0.66, -45, 45, -15, %height%, %height%, 0, 0, False
+AddFloor Floor8, Ceiling9, 0.5, 35, 5, 45, 35, %height%, %height%, 0, 0, False
+AddFloor Floor9, Ceiling9, 0.5, -75, 35, 75, 45, %height%, %height%, 0, 0, False
+AddFloor Floor10, Ceiling9, 0.5, -75, -5, -45, 5, %height%, %height%, 0, 0, False
+AddFloor Floor11, Ceiling9, 0.5, 55, -15, 75, -5, %height%, %height%, 0, 0, False
+AddFloor Floor12, Ceiling9, 0.5, 35, -15, 55, 5, %height%, %height%, 0, 0, False
+AddFloor Floor13, Ceiling9, 0.5, -40, -15, -35, -35, %height%, %height%, 0, 0, False
+AddFloor Floor14, Ceiling12, 0.5, -135, -45, -75, 135, %height%, %height%, 0, 0, False
+AddFloor Floor15, Ceiling12, 0.5, 75, -135, 135, 45, %height%, %height%, 0, 0, False
+AddFloor WestService, Ceiling9, 0.5, -35, -15, -25 + 0.66, 15, %height%, %height%, 0, 0, False
+AddFloor NorthService, Ceiling9, 0.5, -25, 15, 25, 35, %height%, %height%, 0, 0, False
+AddFloor EastService, Ceiling10, 0.5, 10, -15, 35, -2, %height%, %height%, 0, 0, False
+AddFloor SouthService1, Ceiling9, 0.5, -15, -35, 15, -25 + 0.66, %height%, %height%, 0, 0, False
+AddFloor SouthService2, Ceiling9, 0.5, -15, -45, -5, -35, %height%, %height%, 0, 0, False
+AddFloor WestRestroom1, Ceiling9, 0.5, -75, 5, -55, 35, %height%, %height%, 0, 0, False
+AddFloor WestRestroom2, Ceiling9, 0.5, -75, -25, -45, -5, %height%, %height%, 0, 0, False
+AddFloor EastRestroom1, Ceiling9, 0.5, 55, -45, 75, -15, %height%, %height%, 0, 0, False
+AddFloor EastRestroom2, Ceiling9, 0.5, 55, -5, 75, 25, %height%, %height%, 0, 0, False
+
+AddFloor DropCeilingLight1, 2x4Light, 0, 19, -10, 21, -6, %height% - 0.01, %height% - 0.01, 0, 0, False
+AddFloor DropCeilingLight2, 2x4Light, 0, 27, -10, 29, -6, %height% - 0.01, %height% - 0.01, 0, 0, False
+
+#Interior Walls
+Drawwalls = true, true, true, true, true, true
+TextureOverride Stucco48, Stucco48, Stucco48, Stucco48, Stucco48, Stucco48
+AddWall IntWall1, Stucco48, 0, -15, -75, 15, -75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall2, Stucco48, 0, -15, -65, 15, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall3, Stucco48, 0, 15, -75, 15, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall4, Stucco48, 0, -15, -75, -15, -65, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall5, Stucco48, 0, -35, -35, -5, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall6, Stucco48, 0, -5, -35, -5, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall7, Stucco48, 0, -5, -45, 35, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall8, Stucco48, 0, 35, -45, 35, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall9, Stucco48, 0, 25, -15, 35, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall10, Stucco48, 0, 35, -15, 35, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall11, Stucco48, 0, -35, 35, 35, 35, %height%, %height%, 0, 0, 0, 0, False
+
+if[%floor% < 84] AddWall IntWall12, Stucco48, 0, -45, 45, -45, 75, %height%, %height%, 0, 0, 0, 0, False
+if[%floor% < 84] AddWall IntWall14, Stucco48, 0, -35, 45, -35, 75, %height%, %height%, 0, 0, 0, 0, False
+if[%floor% < 84] AddWall IntWall15, Stucco48, 0, -35, 75, -45, 75, %height%, %height%, 0, 0, 0, 0, False
+if[%floor% < 84] AddWall IntWall16, Stucco48, 0, -35, 45, -45, 45, %height%, %height%, 0, 0, 0, 0, False
+
+#if[%floor% < 84] AddWall IntWall17A, Stucco48, 0, -55, 45, -55, 75, %height%, %height%, 0, 0, 0, 0, False
+#if[%floor% < 84] AddWall IntWall18B, Stucco48, 0, -35, 45, -35, 75, %height%, %height%, 0, 0, 0, 0, False
+#if[%floor% < 84] AddWall IntWall19C, Stucco48, 0, -35, 75, -55, 75, %height%, %height%, 0, 0, 0, 0, False
+#if[%floor% < 84] AddWall IntWall20D, Stucco48, 0, -35, 45, -55, 45, %height%, %height%, 0, 0, 0, 0, False
+
+if[%floor% > 83] AddWall IntWall17A, Stucco48, 0, -5, 45, -5, 75, %height%, %height%, 0, 0, 0, 0, False
+if[%floor% > 83] AddWall IntWall18B, Stucco48, 0, 15, 45, 15, 75, %height%, %height%, 0, 0, 0, 0, False
+if[%floor% > 83] AddWall IntWall19C, Stucco48, 0, 15, 75, -5, 75, %height%, %height%, 0, 0, 0, 0, False
+if[%floor% > 83] AddWall IntWall20D, Stucco48, 0, 15, 45, -5, 45, %height%, %height%, 0, 0, 0, 0, False
+
+
+if[%floor% < 84] AddWall IntWall21, Stucco48, 0, -15, 45, -15, 75, %height%, %height%, 0, 0, 0, 0, False
+if[%floor% < 84] AddWall IntWall22, Stucco48, 0, 15, 45, 15, 75, %height%, %height%, 0, 0, 0, 0, False
+if[%floor% < 84] AddWall IntWall23, Stucco48, 0, 15, 75, -15, 75, %height%, %height%, 0, 0, 0, 0, False
+if[%floor% < 84] AddWall IntWall24, Stucco48, 0, 15, 45, -15, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall25, Stucco48, 0, 35, 45, 35, 75, %height%, %height%, 0, 0, 0, 0, False
+#AddWall IntWall26, Stucco48, 0, 45, 45, 45, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall27, Stucco48, 0, 45, 75, 35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall28, Stucco48, 0, 45, 45, 35, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall37, Stucco48, 0, 55, 25, 75, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall38A, Stucco48, 0, 45, -5, 75, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall38B, Stucco48, 0, 45, 15, 75, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall39, Stucco48, 0, 55, -5, 55, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall40, Stucco48, 0, 75, 35, 75, -5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall41A, Stucco48, 0, 45, -15, 75, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall41B, Stucco48, 0, 45, -35, 75, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall42, Stucco48, 0, 45, -45, 75, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall43, Stucco48, 0, 55, -15, 55, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall44, Stucco48, 0, 75, -15, 75, -45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall45, Stucco48, 0, -75, 35, -75, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall46, Stucco48, 0, -55, 35, -55, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall47, Stucco48, 0, -75, 35, -45, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall48, Stucco48, 0, -75, 5, -45, 5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall49, Stucco48, 0, -75, -5, -45, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall50, Stucco48, 0, -75, -25, -45, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall51, Stucco48, 0, -75, -5, -75, -25, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall53, Stucco48, 0, -35, 15, -35, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall54, Stucco48, 0, -75, -35, -45, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall55, Stucco48, 0, -75, -25, -75, -35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall56, Stucco48, 0, 45, -15, 45, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall57, Stucco48, 0, 45, 35, 75, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall58, Stucco48, 0, 45, -5, 45, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall59, Stucco48, 0, -65, 5, -65, 35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall ElevHall1, Stucco48, 0, -35, 35, -35, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall ElevHall2, Stucco48, 0, -45, 35, -45, 5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall ElevHall3, Stucco48, 0, 45, 35, 45, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall ElevHall4, Stucco48, 0, 35, 35, 35, 15, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall ElevHall5, Stucco48, 0, -45, -5, -45, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall ElevHall6, Stucco48, 0, -35, -35, -35, -15, %height%, %height%, 0, 0, 0, 0, False
+
+
+ColumnWallBox2 Column1SE, Stucco48, 45, -95 - 7.5, 4, 4, %height%, 2.5, 0, 0, true, true, false, false
+ColumnWallBox2 Column2SE, Stucco48, 95, -45, 4, 4, %height%, 2.5, 0, 0, true, true, false, false
+ColumnWallBox2 Column1NW, Stucco48, -45, 95 + 7.5, 4, 4, %height%, 2.5, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column4S, Stucco48, -15, -45, 2, 2, %height%, 2.5, 0, 0, true, true, false, false
+#ColumnWallBox2 Column5S, Stucco48, 105, -45, 2, 2, %height%, 2.5, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column10S, Stucco48, 45, -75, 2, 2, %height%, 2.5, 0, 0, true, true, false, false
+ColumnWallBox2 Column11S, Stucco48, 75, -75, 2, 2, %height%, 2.5, 0, 0, true, true, false, false
+ColumnWallBox2 Column12S, Stucco48, 105, -75, 2, 2, %height%, 2.5, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column1N, Stucco48, -105, 45, 2, 2, %height%, 2.5, 0, 0, true, true, false, false
+if[%floor% > 83] ColumnWallBox2 Column2N, Stucco48, -45, 45, 2, 2, %height%, 2.5, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column5N, Stucco48, -105, 75, 2, 2, %height%, 2.5, 0, 0, true, true, false, false
+if[%floor% > 83] ColumnWallBox2 Column6N, Stucco48, -45, 75, 2, 2, %height%, 2.5, 0, 0, true, true, false, false
+
+#Doors
+AddDoor , , False, Servicedoor4, 0, 5, 0, -5 + 1.75, 35, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 8, 0, -5 - 1.75, 35, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, 35, -10 - 1.5, 5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, 35, -10 + 3.5, 5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, -35, -1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, -35, 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 5, 0, -10 + 1.75, -35, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 8, 0, -10 - 1.75, -35, 3.5, 8, 0, 1, 1
+
+TextureOverride Door9Pull, men, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, men, 0, 4, 0, 75, -37.5, 3.5, 8, 0, 1, 1
+TextureOverride Door9Pull, women, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, women, 0, 4, 0, 75, 22.5, 3.5, 8, 0, 1, 1
+
+TextureOverride men, Door9Pull, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, men, 0, 6, 0, -60, 5, 3.5, 8, 0, 1, 1
+TextureOverride women, Door9Pull, Door9Side, Door9Side, Door9Side, Door9Side
+AddDoor , , False, women, 0, 6, 0, -70, 5, 3.5, 8, 0, 1, 1
+   
+<EndFloors>
+
+#===================================================================================================================================================================================
+#Zone 3 Mechanical Levels 118 and 119
+#===================================================================================================================================================================================
+
+<Floor 118>
+    #External Windows
+    SetAutoSize = false, false
+    WallOrientation = left
+    DrawWalls = true, false, false, false, false, false
+    AddWall FrontVents1, VentsExt, 0, -45, -135, 135, -135, %fullheight% + Floor(%floor% + 1).FullHeight, %fullheight% + Floor(%floor% + 1).FullHeight, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+    AddWall FrontVents2, VentsExt, 0, -135, -45, -45, -45, %fullheight% + Floor(%floor% + 1).FullHeight, %fullheight% + Floor(%floor% + 1).FullHeight, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+    AddWall LeftVents1, VentsExt, 0, -135, -45, -135, 135, %fullheight% + Floor(%floor% + 1).FullHeight, %fullheight% + Floor(%floor% + 1).FullHeight, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+    AddWall LeftVents2, VentsExt, 0, -45, -135, -45, -45, %fullheight% + Floor(%floor% + 1).FullHeight, %fullheight% + Floor(%floor% + 1).FullHeight, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+    WallOrientation = right
+    DrawWalls = false, true, false, false, false, false
+    AddWall RightVents1, VentsExt, 0, 135, -135, 135, 45, %fullheight% + Floor(%floor% + 1).FullHeight, %fullheight% + Floor(%floor% + 1).FullHeight, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+    AddWall RightVents3, VentsExt, 0, 45, 45, 45, 135, %fullheight% + Floor(%floor% + 1).FullHeight, %fullheight% + Floor(%floor% + 1).FullHeight, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+
+    AddWall BackVents1, VentsExt, 0, -135, 135, 45, 135, %fullheight% + Floor(%floor% + 1).FullHeight, %fullheight% + Floor(%floor% + 1).FullHeight, %interfloorheight% / 2, %interfloorheight% / 2, 12, 1, True
+    AddWall BackVents3, VentsExt, 0, 45, 45, 135, 45, %fullheight% + Floor(%floor% + 1).FullHeight, %fullheight% + Floor(%floor% + 1).FullHeight, %interfloorheight% / 2, %interfloorheight% / 2, 6, 1, True
+    SetAutoSize = true, true
+	
+	#Internal Windows
+    SetAutoSize = false, false
+    WallOrientation = left
+    DrawWalls = false, true, false, false, false, false
+    AddWall FrontVents1, VentsInt, 0, -45, -135, 135, -135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+    AddWall FrontVents2, VentsInt, 0, -135, -45, -45, -45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+
+    AddWall LeftVents1, VentsInt, 0, -135, -45, -135, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+    AddWall LeftVents2, VentsInt, 0, -45, -135, -45, -45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+
+    WallOrientation = right
+    DrawWalls = true, false, false, false, false, false
+    AddWall RightVents1, VentsInt, 0, 135, -135, 135, 45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+    AddWall RightVents3, VentsInt, 0, 45, 45, 45, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+
+    AddWall BackVents1, VentsInt, 0, -135, 135, 45, 135, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 12, 1, False
+    AddWall BackVents3, VentsInt, 0, 45, 45, 135, 45, %fullheight%, %fullheight%, -%interfloorheight% / 2, -%interfloorheight% / 2, 6, 1, False
+    SetAutoSize = true, true
+
+#Floor
+FloorOrientation = top
+Drawwalls = false, true, false, false, false, false
+AddFloor Floor1, cement, 0.5, -45, -45, 45, 45, 0, 0, 0, 0, False
+AddFloor Floor2, cement, 0.5, -135, -45, -45, 135, 0, 0, 0, 0, False
+AddFloor Floor3, cement, 0.5, -45, 45, 45, 135, 0, 0, 0, 0, False
+AddFloor Floor4, cement, 0.5, 45, -135, 135, 45, 0, 0, 0, 0, False
+AddFloor Floor5, cement, 0.5, -45, -135, 45, -45, 0, 0, 0, 0, False
+
+#Ceiling
+FloorOrientation = bottom
+Drawwalls = true, false, false, false, false, false
+AddFloor Floor1, cement, 0.5, -45, -45, 45, 45, %height%, %height%, 0, 0, False
+AddFloor Floor2, cement, 0.5, -135, -45, -45, 135, %height%, %height%, 0, 0, False
+AddFloor Floor3, cement, 0.5, -45, 45, 45, 135, %height%, %height%, 0, 0, False
+AddFloor Floor4, cement, 0.5, 45, -135, 135, 45, %height%, %height%, 0, 0, False
+AddFloor Floor5, cement, 0.5, -45, -135, 45, -45, %height%, %height%, 0, 0, False
+
+#Inner Core
+Drawwalls = true, true, true, true, true, true
+TextureOverride Concrete2, Concrete2, Concrete2, Concrete2, Concrete2, Concrete2
+AddWall CoreWall1, Concrete2, 0, -15, 25, 15, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall2, Concrete2, 0, -15, 34.95, 15, 34.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall3, Concrete2, 0, -15, 25, -15, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall4, Concrete2, 0, 15, 25, 15, 35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall CoreWall5, Concrete2, 0, -25, -15, -25, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall6, Concrete2, 0, -34.95, -15, -34.95, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall7, Concrete2, 0, -35, -15, -25, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall8, Concrete2, 0, -35, 15, -25, 15, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall CoreWall9, Concrete2, 0, -15, -25, 15, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall10, Concrete2, 0, -5, -34.95, 15, -34.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall11, Concrete2, 0, -15, -35, -15, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall12, Concrete2, 0, 15, -35, 15, -25, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall CoreWall14, Concrete2, 0, 10, -2.66, 35, -2.66, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall15, Concrete2, 0, 10, -2.66, 10, -12, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall16, Concrete2, 0, 10, -12, 15, -12, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall17, Concrete2, 0, 15, -12, 15, -14.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall18, Concrete2, 0, 15, -14.95, 35, -14.95, %height%, %height%, 0, 0, 0, 0, False
+AddWall CoreWall19, Concrete2, 0, 34.95, -14.95, 34.95, -2.66, %height%, %height%, 0, 0, 0, 0, False
+
+#Interior Walls
+Drawwalls = true, true, true, true, true, true
+AddWall IntWall1, Concrete2, 0, -15, -75, 15, -75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall2, Concrete2, 0, -15, -65, 15, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall3, Concrete2, 0, 15, -75, 15, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall4, Concrete2, 0, -15, -75, -15, -65, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall5, Concrete2, 0, -35, -35, -15, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall6, Concrete2, 0, -5, -25, -5, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall7, Concrete2, 0, -5, -45, 35, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall8, Concrete2, 0, 35, -45, 35, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall9, Concrete2, 0, 25, -15, 35, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall10, Concrete2, 0, 35, -15, 35, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall11, Concrete2, 0, -35, 35, 35, 35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall12, Concrete2, 0, -85, 45, -85, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall14, Concrete2, 0, -75, 45, -75, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall15, Concrete2, 0, -75, 75, -85, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall16, Concrete2, 0, -75, 45, -85, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall17, Concrete2, 0, -55, 45, -55, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall18, Concrete2, 0, -35, 45, -35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall19, Concrete2, 0, -35, 75, -55, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall20, Concrete2, 0, -35, 45, -55, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall21, Concrete2, 0, -15, 45, -15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall22, Concrete2, 0, 15, 45, 15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall23, Concrete2, 0, 15, 75, -15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall24, Concrete2, 0, 15, 45, -15, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall25, Concrete2, 0, 35, 45, 35, 75, %height%, %height%, 0, 0, 0, 0, False
+#AddWall IntWall26, Concrete2, 0, 45, 45, 45, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall27, Concrete2, 0, 45, 75, 35, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall28, Concrete2, 0, 45, 45, 35, 45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall29, Concrete2, 0, -114, 25, -114, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall30, Concrete2, 0, -114, 25, -135, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall31, Concrete2, 0, -114, 5, -135, 5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall33, Concrete2, 0, 108.36, 18.37, 125, 18.37, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall34, Concrete2, 0, 108.36, -18.37, 125, -18.37, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall35, Concrete2, 0, 108.36, 18.37, 108.36, -18.37, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall36, Concrete2, 0, 125, 18.37, 125, -18.37, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall37, Concrete2, 0, 55, 25, 75, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall38, Concrete2, 0, 45, -5, 75, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall39, Concrete2, 0, 55, -5, 55, 25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall40, Concrete2, 0, 75, 35, 75, -5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall41, Concrete2, 0, 45, -15, 75, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall42, Concrete2, 0, 45, -45, 75, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall43, Concrete2, 0, 55, -15, 55, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall44, Concrete2, 0, 75, -15, 75, -45, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall45, Concrete2, 0, -75, 35, -75, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall46, Concrete2, 0, -55, 35, -55, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall47, Concrete2, 0, -75, 35, -45, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall48, Concrete2, 0, -75, 5, -45, 5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall49, Concrete2, 0, -75, -5, -45, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall50, Concrete2, 0, -75, -25, -45, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall51, Concrete2, 0, -75, -5, -75, -25, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall52, Concrete2, 0, -45, -5, -45, -35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall53, Concrete2, 0, -35, 15, -35, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall54, Concrete2, 0, -75, -35, -45, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall55, Concrete2, 0, -75, -25, -75, -35, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall56, Concrete2, 0, 45, -15, 45, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall57, Concrete2, 0, 45, 35, 75, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall58, Concrete2, 0, 45, -5, 45, 5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall IntWall59, Concrete2, 0, -114, 25, -114, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall60, Concrete2, 0, -114, 35, -75, 35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall61, Concrete2, 0, -135, 45, -85, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall62, Concrete2, 0, -75, -5, -75, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall63, Concrete2, 0, -45, -45, -15, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall64, Concrete2, 0, -75, -45, -75, -35, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall65, Concrete2, 0, -15, -65, -15, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall66, Concrete2, 0, 15, -65, 45, -65, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall67, Concrete2, 0, 45, -65, 45, -45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall68, Concrete2, 0, -75, 75, -55, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall69, Concrete2, 0, -35, 75, -15, 75, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall70, Concrete2, 0, 15, 75, 35, 75, %height%, %height%, 0, 0, 0, 0, False
+#AddWall IntWall71, Concrete2, 0, 45, 45, 65, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall72, Concrete2, 0, 65, 35, 65, 45, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall73, Concrete2, 0, 75, -15, 108.36, -15, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall74, Concrete2, 0, 75, -5, 100, -5, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall75, Concrete2, 0, 100, -5, 100, 18.37, %height%, %height%, 0, 0, 0, 0, False
+AddWall IntWall76, Concrete2, 0, 100, 18.37, 108.36, 18.37, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall ElevHall1, Concrete2, 0, -35, 35, -35, 15, %height%, %height%, 0, 0, 0, 0, False
+AddWall ElevHall2, Concrete2, 0, -45, 35, -45, 5, %height%, %height%, 0, 0, 0, 0, False
+
+AddWall ElevHall3, Concrete2, 0, 45, 35, 45, 5, %height%, %height%, 0, 0, 0, 0, False
+AddWall ElevHall4, Concrete2, 0, 35, 35, 35, 15, %height%, %height%, 0, 0, 0, 0, False
+
+ColumnWallBox2 Column1SE, cement, 45, -95 - 7.5, 4, 4, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column1NW, cement, -45, 95 + 7.5, 4, 4, %fullheight%, 0, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column5S, cement, 105, -45, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column10S, cement, 45, -75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column11S, cement, 75, -75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+ColumnWallBox2 Column12S, cement, 105, -75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+
+ColumnWallBox2 Column4N, cement, -105, 75, 2, 2, %fullheight%, 0, 0, 0, true, true, false, false
+
+#Doors
+AddDoor , , False, Servicedoor4, 0, 5, 0, -5 + 1.75, 35, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 8, 0, -5 - 1.75, 35, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, 35, -10 - 1.5, 5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, 35, -10 + 3.5, 5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, -35, -1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, -35, 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 7, 0, 105, 18.37, 3.5, 8, 0, 1, 1
+
+#AddDoor , , False, Servicedoor4, 0, 6, 0, 60, -5, 3.5, 8, 0, 1, 1
+#AddDoor , , False, Servicedoor4, 0, 8, 0, 60, -15, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 6, 0, -60, 5, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, -75, -1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, -75, 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 2, 0, 65, 40 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 3, 0, 65, 40 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 2, 0, 45, -60 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 3, 0, 45, -60 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, -75, -40 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, -75, -40 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 1, 0, -15, -60 - 1.75, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 4, 0, -15, -60 + 1.75, 3.5, 8, 0, 1, 1
+
+AddDoor , , False, Servicedoor4, 0, 5, 0, -120 + 1.75, 45, 3.5, 8, 0, 1, 1
+AddDoor , , False, Servicedoor4, 0, 8, 0, -120 - 1.75, 45, 3.5, 8, 0, 1, 1
+<EndFloor>
+

@@ -1,0 +1,64 @@
+Mn10 IP - Copyright Information and Credits (as of 17 July 2023)
+*Extra note: Thanks to EG881 once again for the fixed ObjectPlus functions. The moving escalators in my buildings now look more realistic than before.
+
+A. Copyrights
+-When using contents in my IP, you are advised to directly or indirectly give a credit as appropriate.
+	*However, please always be reminded that the contents are made by me. Do not claim the contents as your own
+	*And DO NOT release any content in my IP alone without having it used in your building.
+-It is OK to post photos and videos of my buildings, unless posting them can damage me or my buildings in any way.
+	*Please directly or indirectly give me credit either in the description or the videos/photos themselves.
+	*Please always keep yourself reminded that the buildings are made by me. Do not claim that you made the buildings.
+	*Please do not use my screenshots as a cover for your content (such as your YouTube channel's cover).
+-DO NOT post my buildings or contents as your own without editing. However, when editing such things, credits shall be given as appropriate.
+	*Please always be reminded that the buildings and contents are made by me. Do not claim the buildings and contents as your own.
+-DO NOT re-release this IP without my explicit permission. However, releasing my script with your buildings is fine IF the script is left intact, and it is used in at least one building.
+-Continue to Sections B-D for more information...
+
+B. Credits (1)
+To each content owner: If you do not want any of your content to be included, please PM me only in this forum.
+
+-Credit is given to eventhorizon for Skyscraper Simulator.
+-Credit is given to Test Tower for the Otis Luxury chimes.
+-Credit is given to Windows446, Vector, gooper1, and other people for content in the "Other People's Fixtures" folder.
+-Credit is given to escalatorgeek881 for Escalator2011, SROC, ObjectPlus and some textures and sounds.
+	*Such content includes, but not limited to, windows, doors, elevator doors, road markings, fire alarms, concrete, and trees.
+	*I do not own the said materials. The files owned by EG881 are included with my IP only for convenience.
+	*As far as I know, the ObjectPlus script can be released with the buildings if it is used in any of them.
+-Credit is given to epco_rules for "brushed metal door.tga" and "light muntz door.tga" textures (modified for elevator panels).
+-Credit is given to otis67 for "OTIS67_Darkaluminium.jpg" texture (modified for a better look when used in elevators).
+-Credit is given to ElevatorFace and epco_rules for the MT lanterns.
+-Credit is given to Test Tower for the Hitachi font.
+*Credit is given to Test Tower for both Mitsubishi fonts, as well as the arrows and lanterns.
+-Credit is given to Michael for automatic door textures.
+-Continue reading for more credits...
+
+C. Credits (2)
+Once again: If you own any files and do not want them to be included, please PM me only in this forum.
+
+-Credit is given to Vector for Green EPL Kone fixtures (modified into Thailand EPL Kone fixtures), fixtures in Vector's Fixtures folder, some contents I requested, and the Montgomery font.
+-Credit is given to Nick0222212 for some floor indicator textures.
+-Credit is given to Samuel (sumosoftinc) for the Kone Thailand chimes.
+-Credit is given to SchindlerLift1874 for the elevator service fence texture (modified for use with parking payment machines).
+-Credit is given to elevatorman191 for the ticket machine texture (modified as parking payment machines).
+-And other users not listed here as well...
+	*Contents not owned by me are included only for convenience.
+	*There could be some missing files, but at least my buildings can be run without downloading anything else.
+-And more users listed below...
+
+D. Credits for formerly used contents
+	D1. Details
+	-These contents were used in older releases of my buildings, but no longer used in newer ones.
+	-However, sometimes in 2021-2022, I was concerned that some users might suddenly pop up from their inactivity and ask me to remove any file.
+	-Therefore, I opted to use some textures in SVN instead. Unused materials, such as some elevator fixtures, were also removed.
+	-Read more in Section D2 below.
+
+	D2. Credits
+	(All of these details are provided for people who may have older version of my buildings that rely on these contents.)
+	(Also, if I change my mind and decide to use those contents again, I will move the content owners' names to section B or C above.)
+
+	-Credit is given to maalit72 and Test Tower for the Schindler Led Large font.
+	-Credit is given to Samuel (sumosoftinc) for the Sigma Palladium call buttons.
+	-Credit is given to Test Tower for the Kone Ecodisc font, as well as other textues and sounds.
+	-Credit is given to Chris (thyssenelevator95) and EscalatorsDotCo for Otis voice.
+	-Credit is given to ethan2226 and NewEnglandElevators for some textures in EG881Mod folder.
+	-And many other people as well...

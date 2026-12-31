@@ -1,0 +1,3854 @@
+#Palace Grand Elevators
+#(c) 2025, Skyscraper Simulator Showcase
+
+#--------------------------------------------------------------------------------------
+
+#Copyright Information
+	#Please do not redistrubute the building file without my prior permission.
+	#If you want to record a video of the building, please give me credit.
+
+<Globals>
+    Name = Palace Grand Elevators
+    Designer = Skyscraper Simulator Showcase
+    Location = Undefined
+    Description =
+    Version = Milestone 2
+    HorizScale = 1
+    CameraFloor = 1
+    CameraPosition = 1015, -45
+    CameraRotation = 0, 0, 0
+    Sky = Night
+<EndGlobals>
+
+<Textures>
+#Elevators
+#Decor, Call Buttons, and Control Buttons
+Load data/otis4_weaveceiling_2x3.jpg, ElevCeiling, 1, 1 #epco_rules
+Load data/otis4_weaveceiling_3x2.jpg, ElevCeiling2, 1, 1 #epco_rules
+Load data/otis4_weaveceiling_5x4.jpg, ElevCeiling3, 1, 1 #epco_rules
+Load data/Otis_Series_4_and_5/B_ElevCeiling2.png, ElevCeilingB, 1, 1 #epco_rules
+Load data/Otis_Series_4_and_5/BigElevCeiling.png, ElevCeilingB3, 1, 1, force
+Load data/floor065.jpg, ElevFloor, 1, 1
+Load data/marb148.jpg, ElevWall, 1, 1
+Load data/EG881/grndroad1black.jpg, BlackShaft, 0.1, 0.1
+
+Load data/callbutton2.gif, ButtonUp, 1, 1 #epco_rules
+Load data/callbutton3.gif, BrassButtonUp, 1, 1 #epco_rules
+Load data/callbutton2_litgreen.gif, ButtonUp_Lit, 1, 1 #epco_rules
+Load data/callbutton2.gif, ButtonDown, 1, -1 #epco_rules
+Load data/callbutton3.gif, BrassButtonDown, 1, -1 #epco_rules
+Load data/callbutton2_litred.gif, ButtonDown_Lit, 1, -1 #epco_rules
+Load data/callbutton2_litred.gif, ButtonUp_LitRed, 1, 1 #epco_rules
+Load data/callbutton2_litred.gif, ButtonDown_LitRed, 1, -1 #epco_rules
+Load data/callbutton3_litred.gif, BrassButtonUp_LitRed, 1, 1 #epco_rules
+Load data/callbutton3_litred.gif, BrassButtonDown_LitRed, 1, -1 #epco_rules
+Load data/Otis_Series_4_and_5/S4-S5_Unlit.gif, ButtonBlank, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_LitRed.gif, ButtonBlank_Lit, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_LitRed.gif, ButtonBlank_LitRed, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_Alarm.gif, ButtonAlarm, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_Alarm.gif, ButtonAlarmLit, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_Open.gif, ButtonOpen, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_Close.gif, ButtonClose, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_Call.gif, ButtonCall, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_Unlit.gif, BlankButton, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_StopRun.gif, ButtonStopRun, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_StopRun.gif, ButtonStopStop, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_CallCancel.gif, ButtonCancel, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_FireRecallOff.gif, FiremanSwitch, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_FireRecallHold.gif, FiremanSwitchHold, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_FireRecallOn.gif, FiremanSwitchFireService, 1, 1
+Load data/EG881/stainlesssteel2grid.gif, ElevWallGrid, 1, 1
+Load data/Otis_Series_4_and_5/S4-S5_CallIndicator.gif, CallIndicator, 1, 1
+Load data/otis-touch.gif, OldButtonUp, 1, 1
+Load data/otis-touchlit.gif, OldButtonUp_Lit, 1, 1
+Load data/otis-touch.gif, OldButtonDown, 1, -1
+Load data/otis-touchlit.gif, OldButtonDown_Lit, 1, -1
+Load data/dcircle_unlit.gif, IndCircle, 1, 1
+Load data/dcircle_lit.gif, IndCircleLit, 1, 1
+Load data/EG881/grndroad1black.jpg, BlackShaft, 0.1, 0.1
+
+
+#Series 4 Elevator Buttons
+AddTextRange 1, 3, ButtonBlank, Button%number%, nimbus_sans_bold_condensed.ttf, 21, %number%, 2, 36, 71, 78, center, center, 255, 255, 255
+AddTextRange 1, 3, ButtonBlank_Lit, ButtonLit%number%, nimbus_sans_bold_condensed.ttf, 21, %number%, 2, 36, 71, 78, center, center, 255, 255, 255
+AddTextRange 1, 3, ButtonBlank_LitRed, ButtonLitRed%number%, nimbus_sans_bold_condensed.ttf, 21, %number%, 2, 36, 71, 78, center, center, 255, 255, 255
+AddText ButtonBlank_Lit, ButtonLitL, nimbus_sans_bold_condensed.ttf, 21, L, 2, 36, 71, 78, center, center, 255, 255, 255
+AddText ButtonBlank_LitRed, ButtonLitRedL, nimbus_sans_bold_condensed.ttf, 21, L, 2, 36, 71, 78, center, center, 255, 255, 255
+
+#Standard Floor Indicator Display
+Load data/EG881/black2.jpg, Ind_ButtonBlank, 1, 1
+Load data/S3/Series4/indicator.png, Series4Ind_, 1, 1
+
+AddTextRange 1, 3, Series4Ind_, Series4Ind_%number%, acme_led.ttf, 80, %number%, -1, 38, -1, -1, center, top, 255, 0, 0
+
+    #Directional Indicators
+    Load data/dcircle_unlit.gif, S4ArrowUp, 1, 1 #epco_rules
+    Load data/dcircle_lit.gif, S4ArrowUp_Lit, 1, 1 #epco_rules
+    Load data/dcircle_unlit.gif, S4ArrowDown, 1, 1 #epco_rules
+    Load data/dcircle_lit.gif, S4ArrowDown_Lit, 1, 1 #epco_rules
+    Load data/darrow_single.jpg, S4ArrowSingle, 1, 1
+    Load data/darrow_single_otis_upred.jpg, S4ArrowUp3, 1, 1
+    Load data/darrow_single_otis_downred.jpg, S4ArrowDown3, 1, 1
+    Load data/TV3_Signs/TVIndUp.jpg, S4ArrowUp2, 1, 1
+    Load data/TV3_Signs/TVIndDown.jpg, S4ArrowDown2, 1, 1
+    Load data/EG881/diamondfloorindicator.png, DiamondInd, 1, 1
+    Load data/EG881/diamondfloorindicatorup.png, DiamondIndUp, 1, 1
+    Load data/EG881/diamondfloorindicatordown.png, DiamondIndDown, 1, 1
+
+#Service Elevators
+    Load data/Threadplate0055_2_S.jpg, ServiceElevFloor, 0.5, 0.5
+    Load data/Otis_Series_4_and_5/B_ElevCeiling.png, ServiceElevCeilingX, 1, 1, false
+    Load data/Otis_Series_4_and_5/B_ElevCeiling2.png, ServiceElevCeilingZ, 1, 1, false
+    Load data/MetalBare0085_3_S.jpg, ServiceElevWall, 0.25, 0.25
+    Load data/metal080.jpg, ServiceElevPanelMain, 0.5, 0.5
+	Load data/S3/lightstainlesssteel.jpg, OtisSteel1, 1, 1, force
+
+#Silver Doors
+Load data/aluminumdoor.jpg, SilverElevDoorsL, -1, 1, false
+Load data/aluminumdoor.jpg, SilverElevDoorsR, 1, 1, false
+
+#Other Elevator Textures
+    Load data/Otis_Series_4_and_5/blank.gif, ElevPanel, 1, 1
+    Load data/metal1.jpg, ElevExt, 0.25, 0.25
+    Load data/EG881/stainlesssteeldoor6.jpg, ElevDoorsL, -1, 1
+    Load data/EG881/stainlesssteeldoor6.jpg, ElevDoorsR, 1, 1
+    Load data/EG881/stainlesssteeldoor6.jpg, ElevDoorsL2, 1, 1
+    Load data/EG881/stainlesssteeldoor6.jpg, ElevDoorsR2, -1, 1
+
+    Load data/EG881/stainlesssteeldoor3.jpg, ElevDoors2L, -1, 1
+    Load data/EG881/stainlesssteeldoor3.jpg, ElevDoors2R, 1, 1
+    Load data/EG881/stainlesssteeldoor3.jpg, ElevDoors2L2, 1, 1
+    Load data/EG881/stainlesssteeldoor3.jpg, ElevDoors2R2, -1, 1
+
+    Load data/EG881/elevdoorleft_white.jpg, WhiteElevDoorsL, 1, 1
+    Load data/EG881/elevdoorright_white.jpg, WhiteElevDoorsR, 1, 1
+    Load data/EG881/elevdoorright_white.jpg, WhiteElevDoorsL2, 1, 1
+    Load data/EG881/elevdoorleft_white.jpg, WhiteElevDoorsR2, 1, 1
+    Load data/EG881/elevdoorright_white.jpg, WhiteElevDoorsR3, -1, 1
+    Load data/EG881/elevdoortrim_white.jpg, WhiteElevDoorTrim, 1, 1, false
+
+    Load data/S3/brassdoor.jpg, ElevDoors3L, -1, 1
+    Load data/S3/brassdoor.jpg, ElevDoors3R, 1, 1
+    Load data/EG881/lightaluminumdoor3.jpg, ElevDoors4L, -1, 1
+    Load data/EG881/lightaluminumdoor3.jpg, ElevDoors4R, 1, 1
+    Load data/EG881/lightaluminumdoor3.jpg, ElevDoors4L2, 1, 1
+    Load data/EG881/lightaluminumdoor3.jpg, ElevDoors4R2, -1, 1
+    Load data/panel-back3.jpg, ElevExtPanels, 1, 1 #epco_rules
+    Load data/panel-back3.jpg, ElevExtPanels2, 1, 1 #epco_rules
+    Load data/EG881/otis4_weavepanelmain.jpg, ElevPanelMain, 1, 1
+    Load data/EG881/diamondpanel.gif, DiamondElevPanel, 1, 1, false
+
+    AddText DiamondElevPanel, DiamondElevPanel-10, nimbus_sans.ttf, 47, LL10, -1, -1, -1, -1, center, center, 0, 0, 0
+
+    Load data/EG881/diamonddarrow_unlit.png, DiamondDInd, 1, 1, false
+    Load data/EG881/diamonddarrow_litup.png, DiamondDIndUp, 1, 1, false
+    Load data/EG881/diamonddarrow_litdown.png, DiamondDIndDown, 1, 1, false
+    Load data/EG881/diamonddarrowsingle_unlit.png, DiamondDIndSingle, 1, 1, false
+    Load data/EG881/diamonddarrowsingle_litup.png, DiamondDIndSingleUp, 1, 1, false
+    Load data/EG881/diamonddarrowsingle_litdown.png, DiamondDIndSingleDown, 1, 1, false
+	Load data/EG881/stainlesssteel4.jpg, StainlessSteel3, 1, 1, false
+	Load data/Impulse/Controls_and_Floor_Buttons/buttonpanelsilver_full.jpg, Impulse_Panel, 1, 1, false
+
+#Gray Doors
+Load data/S3/ElevDoors_LowRes/grayR.jpg, GrayElevDoorsR, 1, 1
+Load data/S3/ElevDoors_LowRes/grayL.jpg, GrayElevDoorsL, 1, 1
+Load data/S3/ElevDoors_LowRes/grayT1.jpg, GrayElevDoorTrim, 1, 1, false
+
+#Vertical Doors
+Load data/S3/ElevDoors/grayupper.png, ElevDoors6Top, 1, 1
+Load data/S3/ElevDoors/grayupper.png, ElevDoors6Top2, -1, 1
+Load data/S3/ElevDoors/graylower.png, ElevDoors6Bottom, 1, 1
+Load data/S3/ElevDoors/graylower.png, ElevDoors6Bottom2, -1, 1
+Load data/S3/ElevDoors/grayupperbig.png, ElevDoors7Top, 1, 1
+Load data/S3/ElevDoors/grayupperbig.png, ElevDoors7Top2, -1, 1
+Load data/S3/ElevDoors/graylowerbig.png, ElevDoors7Bottom, 1, 1
+Load data/S3/ElevDoors/graylowerbig.png, ElevDoors7Bottom2, -1, 1
+Load data/EG881/stainlesssteel2grid.gif, ElevDoors6Mesh, 70, 40
+Load data/EG881/stainlesssteel2grid.gif, ElevDoors6Mesh2, 7, 2
+Load data/EG881/woodelevdoor1schindler.jpg, WoodElevDoorsL, 1, 1
+
+Load data/EG881_Otis/Series1/S1_callbuttonpanel1brass256.png, S1_BrassCBPanel, 1, 1, false #brass call button panel
+
+Load data/S3/ElevDoors/goldensteeldoor6.jpg, S1_BrassDoorL, -1, 1, false #brass elevator door
+Load data/S3/ElevDoors/goldensteeldoor6.jpg, S1_BrassDoorR, 1, 1, false #brass elevator door
+Load data/S3/ElevDoors/goldensteeldoor6.jpg, S1_BrassDoorL2, -1, 1, false #brass elevator door
+Load data/S3/ElevDoors/goldensteeldoor6.jpg, S1_BrassDoorR2, 1, 1, false #brass elevator door
+
+Load data/panel-back4.jpg, S1_BrassPanel, 1, 1, false #brass front elevator panel
+
+#KSS 220 Elevator Buttons 
+Load data/KSS220/256x128/buttonunlit.png, KSS220Blank, 1, 1
+Load data/KSS220/256x128/buttonlit.png, KSS220BlankLit, 1, 1
+
+AddTextRange 1, 2, KSS220Blank, KSS220%number%, nimbus_sans_bold_condensed.ttf, 35, %number%, -1, -1, 84, -1, center, center, 255, 255, 255
+AddTextRange 1, 2, KSS220BlankLit, KSS220Lit%number%, nimbus_sans_bold_condensed.ttf, 35, %number%, -1, -1, 84, -1, center, center, 255, 255, 255
+Load data/KSS220/256x128/dooropen.png, KSS220Open, 1, 1
+Load data/KSS220/256x128/doorclose.png, KSS220Close, 1, 1
+Load data/KSS220/256x128/alarm.png, KSS220Alarm, 1, 1
+Load data/KSS220/upunlit.png, KS220Up, 1, 1
+Load data/KSS220/uplit.png, KS220UpLit, 1, 1
+Load data/KSS220/dnunlit.png, KS220Dn, 1, 1
+Load data/KSS220/dnlit.png, KS220DnLit, 1, 1
+
+#AddText Black, KSS220Ind, kone_ecodisc.ttf, 47, R, -1, -1, -1, -1, center, center, 255, 0, 0
+AddTextRange 1, 2, Black, KSS220Ind%number%, kone_ecodisc.ttf, 47, %number%, -1, -1, -1, -1, center, center, 255, 0, 0
+
+#Sears Elevator
+Load data/EG881/elevint1_back.jpg, ElevInt1_BackWall, 1, 1, false #back wall
+Load data/EG881/elevint1_side.jpg, ElevInt1_SideWall, 1, 1, false #side walls
+Load data/EG881/elevint1_floorz.jpg, ElevInt1_FloorZ, 1, 1, false #floor
+Load data/metal1.jpg, ElevExt, 0.25, 0.25
+
+#Saks Fifth Avenue Elevator
+Load data/otis4_woodwall.jpg, ElevWoodWallBack, 1, 1, false
+Load data/otis4_woodwalldouble.jpg, ElevWoodWallSide, 1, 1, false
+Load data/otis4_weavebackdouble.jpg, ElevWeaveWallSide, 1, 1, false
+
+Load data/EG881_Otis/Walls_and_Panels/otisstainlesssteel2.jpg, OtisElevDoorTrim, 1, 1, false
+Load data/EG881_Otis/Doors/otisstainlesssteel2doorleft.jpg, StainlessSteelDoorL, 1, 1
+Load data/EG881_Otis/Doors/otisstainlesssteel2doorright.jpg, StainlessSteelDoorR, 1, 1
+
+#Dillards Elevator
+#Elevator Buttons (Dover Impulse)
+Load data/Impulse/Controls_and_Floor_Buttons/button128x128unlit.gif, Impulse, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/button128x128lit.gif, ImpulseLit, 1, 1
+
+#Unlit Buttons (Dover Impulse)
+AddText Impulse, Impulse_ButtonLL, Helvetica.ttf, 30, LL, 2, 36, 71, 78, center, center, 255, 255, 255
+AddTextRange 1, 3, Impulse, Impulse_Button%number%, Helvetica.ttf, 30, %number%, 2, 36, 71, 78, center, center, 255, 255, 255
+AddText Impulse, Impulse_ButtonLL, Helvetica.ttf, 30, LL, 2, 36, 71, 78, center, center, 255, 255, 255
+
+#Lit Buttons (Dover Impulse)
+AddText ImpulseLit, Impulse_ButtonLitLL, Helvetica.ttf, 30, LL, 2, 36, 71, 78, center, center, 255, 255, 255
+AddTextRange 1, 3, ImpulseLit, Impulse_ButtonLit%number%, Helvetica.ttf, 30, %number%, 2, 36, 71, 78, center, center, 255, 255, 255
+
+#Control Buttons (Dover Impulse)
+Load data/Impulse/Controls_and_Floor_Buttons/blankbutton.gif, Impulse_ButtonBlank, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/alarmbutton2.gif, Impulse_ButtonAlarm, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/alarmbutton.gif, Impulse_ButtonAlarmLit, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/openbuttonblack.gif, Impulse_ButtonOpen, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/closebuttonblack.gif, Impulse_ButtonClose, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/openbuttonblackrear.gif, Impulse_ButtonOpenR, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/closebuttonblackrear.gif, Impulse_ButtonCloseR, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/openbuttonblackfreight.gif, Impulse_ButtonOpenF, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/closebuttonblackfreight.gif, Impulse_ButtonCloseF, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/openbuttonblackfreightrear.gif, Impulse_ButtonOpenFR, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/closebuttonblackfreightrear.gif, Impulse_ButtonCloseFR, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/doorstopblack.gif, Impulse_DoorStopBlack, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/HELP.gif, Impulse_ButtonHelp, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/HELPN.gif, Impulse_ButtonHelpBlank, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/phoneboxsilver.jpg, Impulse_PhoneBoxSilver, 1, 1, false
+Load data/Impulse/Controls_and_Floor_Buttons/stopswitchrun.gif, Impulse_ButtonStopRun, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/stopswitchstop.gif, Impulse_ButtonStopStop, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/stopswitchrun2.gif, Impulse_ButtonStopRun2, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/stopswitchstop2.gif, Impulse_ButtonStopStop2, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/callcancelbutton.gif, Impulse_ButtonCancel, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/fireswitchoff.gif, Impulse_FiremanSwitch, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/fireswitchhold.gif, Impulse_FiremanSwitchHold, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/fireswitchon.gif, Impulse_FiremanSwitchFireService, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/fireserviceinfo1.gif, Impulse_FireInfo1, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/fireserviceinfo2.gif, Impulse_FireInfo2, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/lightswitchhigh.gif, Impulse_LightSwitchHigh, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/independentserviceon.gif, Impulse_IndServiceOn, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/independentserviceoff.gif, Impulse_IndServiceOff, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/CALL.gif, Call_Button1, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/CALL2.gif, Call_Button2, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/PHONEIndicator.gif, PhoneInd1, 1, 1
+Load data/Impulse/Controls_and_Floor_Buttons/PHONEIndicator2.png, PhoneInd2, 1, 1
+
+#Lanterns, Panels, and Call Buttons (Dover Impulse)
+Load data/Impulse/Controls_and_Floor_Buttons/buttonpanelsilver_full.jpg, Impulse_PanelSilver, 1, 1, false
+Load data/Impulse/Call_Buttons/darkcallbuttonuplit_horizontal.gif, Impulse_ButtonUp_Lit, 1, 1
+Load data/Impulse/Call_Buttons/darkcallbuttondownlit_horizontal.gif, Impulse_ButtonDown_Lit, 1, 1
+Load data/Impulse/Call_Buttons/darkcallbuttonup_horizontal.gif, Impulse_ButtonUp, 1, 1
+Load data/Impulse/Call_Buttons/darkcallbuttondown_horizontal.gif, Impulse_ButtonDown, 1, 1
+Load data/Impulse/Call_Buttons/darkcallbuttonuplit_vertical.gif, Impulse_ButtonUp_LitVert, 1, 1
+Load data/Impulse/Call_Buttons/darkcallbuttondownlit_vertical.gif, Impulse_ButtonDown_LitVert, 1, 1
+Load data/Impulse/Call_Buttons/darkcallbuttonup_vertical.gif, Impulse_ButtonUpVert, 1, 1
+Load data/Impulse/Call_Buttons/darkcallbuttondown_vertical.gif, Impulse_ButtonDownVert, 1, 1
+
+Load data/Impulse/Indicators/darrowunlit.gif, Impulse_ArrowUp, 1, 1
+Load data/Impulse/Indicators/darrowunlit.gif, Impulse_ArrowDown, 1, -1
+Load data/Impulse/Indicators/darrowlit.gif, Impulse_ArrowUpLit, 1, 1
+Load data/Impulse/Indicators/darrowlit.gif, Impulse_ArrowDownLit, 1, -1
+Load data/Impulse/Indicators/darrowpanelsilver.jpg, Impulse_IndPanel, 1, 1
+Load data/Impulse/Indicators/darrowhorizontalpanelsilver.jpg, Impulse_IndPanel2, 1, 1
+Load data/Impulse/Indicators/darrowpanelsilver.jpg, Impulse_SilverIndPanel, 1, 1
+Load data/Impulse/Indicators/ComboIndSilver.jpg, ComboIndSilver, 1, 1
+Load data/Impulse/Call_Buttons/callbuttonpanelsilver.jpg, CallSilver, 1, 1
+
+#Floor Indicator (Dover Impulse)
+Load data/black.jpg, ind_display, 1, 1, false
+AddTextRange 1, 3, ind_display, ind_display%number%, 11x7_matrix.ttf, 72, %number%, -1, -1, -1, -1, center, center, 255, 0, 0
+AddText ind_display, ind_displayB, 11x7_matrix.ttf, 72, LL, -1, -1, -1, -1, center, center, 255, 0, 0
+Load data/Impulse/Indicators/LowRes/Dover3500.png, Dover3500_, 1, 1, false
+AddTextRange 1, 3, Dover3500_, Dover3500_%number%, 11x7_matrix.ttf, 55, , -1, -1, -1, -1, center, top, 255, 0, 0
+AddText Dover3500_, Dover3500_LL, 11x7_matrix.ttf, 55, , -1, -1, -1, -1, center, top, 255, 0, 0
+
+
+#Elevator Components (Dover Impulse)
+Load data/Impulse/Walls_and_Panels/silver.jpg, Impulse_StainlessSteel, 1, 1, false
+Load data/Impulse/Doors/doubledoorsilverright.jpg, DoverSilverElevDoorsL, -1, 1, false
+Load data/Impulse/Doors/doubledoorsilverleft.jpg, DoverSilverElevDoorsR, 1, 1, false
+Load data/Impulse/Doors/doubledoorsilverleft.jpg, DoverSilverElevDoorsR2, -1, 1, false
+Load data/Impulse/Doors/singledoorsilver.jpg, DoverSilverElevDoorSingleL, -1, 1, false
+Load data/Impulse/Doors/singledoorsilver.jpg, DoverSilverElevDoorSingleR, 1, 1, false
+
+Load data/Impulse/Walls_and_Panels/brass.jpg, Impulse_Brass, 1, 1, false
+Load data/Impulse/Doors/doubledoorbrassleft.jpg, DoverBrassElevDoorsL, -1, 1, false
+Load data/Impulse/Doors/doubledoorbrassleft.jpg, DoverBrassElevDoorsR, 1, 1, false
+Load data/S3/TallGlassElevatorWall_Silver.gif, SilverGlassFrame, 1, 1, force
+
+Load data/EG881/elevint1_ceilingtile.jpg, ElevInt1_Ceiling, 1, 1, false 
+Load data/EG881/elevint1_floorz.jpg, ElevInt1_FloorZ, 1, 1, force 
+Load data/EG881/elevint1_floorx.jpg, ElevInt1_FloorX, 1, 1, force 
+
+#Shaft
+Load data/dcircle_lit.gif, ShaftLight, 1, 1, false
+Load data/counterweight.png, Counterweight, 1, 1
+Load data/counterweight_frame.png, CounterweightFrame, 1, 1
+Load data/ropes.png, Ropes, 1, 1
+Load data/metal080.jpg, Rails, 1, 1
+Load data/metal1.jpg, RailsEdge, 1, 1
+
+
+#MT Floor Buttons
+Load data/mt/MT.gif, MTButton, 1, 1
+Load data/mt/MTlit.gif, MTButtonLit, 1, 1
+
+#Control Buttons (Schindler MT)
+Load data/mt/Alarm.gif, MTAlarmButton, 1, 1
+Load data/mt/AlarmLit.gif, MTAlarmButtonLit, 1, 1
+Load data/mt/open.gif, MTOpenButton, 1, 1
+Load data/mt/close.gif, MTCloseButton, 1, 1
+Load data/mt/Stop.gif, MTStopButton, 1, 1
+
+Load data/mt/CallCancel.gif, MTCancelButton, 1, 1
+Load data/mt/fireswitchhold.gif, MTFireHold, 1, 1
+Load data/mt/FireSwitch.gif, MTFireSwitch, 1, 1
+Load data/mt/FireSwitchFireService.gif, MTFireService, 1, 1
+Load data/mt/FireLamp.gif, MTFireLamp, 1, 1
+
+#Lanterns, Panels, and Call Buttons (Schindler MT)
+Load data/mt/CallButton.gif, MTCallUp, 1, 1
+Load data/mt/callbutton_lit.gif, MTCallUpLit, 1, 1
+Load data/mt/downbutton.gif, MTCallDown, 1, 1
+Load data/mt/downbutton_lit.gif, MTCallDownLit, 1, 1
+
+Load data/mt/LanternUnlit.gif, MTArrowUp, 1, 1
+Load data/mt/lanternlit.gif, MTArrowLitUp, 1, 1
+Load data/mt/LanternUnlit.gif, MTArrowDown, 1, -1
+Load data/mt/lanternlit.gif, MTArrowLitDown, 1, -1
+Load data/HT_Vandal_Resistant_V2/Clear.gif, MTClear, 1, 1
+
+#Panels (Schindler MT)
+Load data/mt/blank.gif, MTBlank, 1, 1
+Load data/panel-back3.jpg, MTsilverpanel, 1, 1, false 
+Load data/Impulse/Walls_and_Panels/silver.jpg, MTSilverCall, 0.25, 0.25
+Load data/panel-back4.jpg, MTbrasspanel, 1, 1, false 
+Load data/Impulse/Walls_and_Panels/brass.jpg, MTBrassCall, 0.25, 0.25
+Load data/Impulse/Walls_and_Panels/silver.jpg, HTVRSilverPanel, 1, 1, force
+Load data/Impulse/Doors/doubledoorsilverleft.jpg, SilverDoor, 1, 1, force
+
+
+#Floor Indicator (Schindler MT)
+Load data/mt/MTIndicator.jpg, MTIndicator, 1, 1
+AddTextRange 0, 6, MTIndicator, MTIndicator%number%, schindler_mt_led.ttf, 200, %number%, -1, -1, -1, -1, center, center, 255, 0, 0
+AddText MTIndicator, MTIndicatorL, schindler_mt_led.ttf, 200, L, -1, -1, -1, -1, center, center, 255, 0, 0
+
+#Custom Floor Labels
+AddTextRange 0, 6, MTButton, MTButton%number%, nimbus_sans_bold_condensed.ttf, 59, %number%, 4, 73, 143, 156, center, center, 255, 255, 255
+AddTextRange 0, 6, MTButtonLit, MTButtonLit%number%, nimbus_sans_bold_condensed.ttf, 59, %number%, 4, 73, 143, 156, center, center, 255, 255, 255
+
+AddText MTButton, MTButtonLL, nimbus_sans_bold_condensed.ttf, 59, LL, 4, 73, 143, 156, center, center, 255, 255, 255
+AddText MTButtonLit, MTButtonLitLL, nimbus_sans_bold_condensed.ttf, 59, LL, 4, 73, 143, 156, center, center, 255, 255, 255
+AddText MTIndicator, MTIndicatorLL, schindler_mt_led.ttf, 200, LL, -1, -1, -1, -1, center, center, 255, 0, 0
+
+AddText MTButton, MTButtonIL, nimbus_sans_bold_condensed.ttf, 59, IL, 4, 73, 143, 156, center, center, 255, 255, 255
+AddText MTButtonLit, MTButtonLitIL, nimbus_sans_bold_condensed.ttf, 59, IL, 4, 73, 143, 156, center, center, 255, 255, 255
+AddText MTIndicator, MTIndicatorIL, schindler_mt_led.ttf, 200, IL, -1, -1, -1, -1, center, center, 255, 0, 0
+
+AddText MTButton, MTButtonUL, nimbus_sans_bold_condensed.ttf, 59, UL, 4, 73, 143, 156, center, center, 255, 255, 255
+AddText MTButtonLit, MTButtonLitUL, nimbus_sans_bold_condensed.ttf, 59, UL, 4, 73, 143, 156, center, center, 255, 255, 255
+AddText MTIndicator, MTIndicatorUL, schindler_mt_led.ttf, 200, UL, -1, -1, -1, -1, center, center, 255, 0, 0
+
+#Door Track
+Load data/EG881/elevatordoortrackz.jpg, ElevDoorTrackZ, 1, 1, false
+Load data/EG881/elevatordoortrackx.jpg, ElevDoorTrackX, 1, 1, false
+
+#Style = Style 2
+Load data/EG881/elevint1_floorz.jpg, Impulse2_Floor, 1, 1, false
+Load data/Otis_Series_4_and_5/B_ElevCeiling.png, Impulse2_Ceiling, 1, 1, false
+Load data/EG881/elevint1_back.jpg, Impulse2_BackWall, 1, 1, false
+Load data/panel-back4.jpg, impbrasspanel, 1, 1, False 
+
+
+#Elevators (Otis Series 1)
+#Call Buttons
+Load data/EG881_Otis/Series1/S1_ButtonUp.png, S1_ButtonUp, 1, 1, false #unlit up button
+Load data/EG881_Otis/Series1/S1_ButtonDown.png, S1_ButtonDown, 1, 1, false #unlit down button
+Load data/EG881_Otis/Series1/S1_ButtonUpLit.png, S1_ButtonUpLit, 1, 1, false #lit up button
+Load data/EG881_Otis/Series1/S1_ButtonDownLit.png, S1_ButtonDownLit, 1, 1, false #lit down button
+
+#Floor Buttons
+Load data/EG881_Otis/Series1/S1_Button.png, S1_Button, 1, 1, false #unlit floor button
+Load data/EG881_Otis/Series1/S1_ButtonLit.png, S1_ButtonLit, 1, 1, false #lit floor button
+AddText S1_Button, S1_ButtonB, nimbus_sans_bold_condensed.ttf, 64, B, 0, 0, 191, 103, center, center, 255, 255, 255
+AddText S1_ButtonLit, S1_ButtonLitB, nimbus_sans_bold_condensed.ttf, 64, B, 0, 0, 191, 103, center, center, 255, 255, 255
+AddTextRange 1, 3, S1_Button, S1_Button%number%, nimbus_sans_bold_condensed.ttf, 64, %number%, 0, 0, 191, 103, center, center, 255, 255, 255
+AddTextRange 1, 3, S1_ButtonLit, S1_ButtonLit%number%, nimbus_sans_bold_condensed.ttf, 64, %number%, 0, 0, 191, 103, center, center, 255, 255, 255
+
+#Control Buttons
+Load data/EG881_Otis/Series1/S1_ButtonOpen.png, S1_ButtonOpen, 1, 1, false #door open button
+Load data/EG881_Otis/Series1/S1_ButtonClose.png, S1_ButtonClose, 1, 1, false #door close button
+Load data/EG881_Otis/Series1/S1_ButtonAlarm.png, S1_ButtonAlarm, 1, 1, false #alarm button
+Load data/EG881_Otis/Series1/S1_ButtonCancel.png, S1_ButtonCancel, 1, 1, false #call cancel button
+Load data/EG881_Otis/Series1/S1_ButtonPhone.png, S1_ButtonPhone, 1, 1, false #phone button
+
+#Switches
+#Fire Service Phase I
+Load data/EG881_Otis/Series1/S1_FireModeOff.png, S1_Fire1Off, 1, 1, false #fire service phase 1 off
+Load data/EG881_Otis/Series1/S1_FireModeOn.png, S1_Fire1On, 1, 1, false #fire service phase 1 on
+Load data/EG881_Otis/Series1/S1_FireModeBypass.png, S1_Fire1Bypass, 1, 1, false #fire service phase 1 bypass
+
+#Fire Service Phase II
+Load data/EG881_Otis/Series1/S1_FireSwitchOff.png, S1_Fire2Off, 1, 1, false #fire service phase 2 off
+Load data/EG881_Otis/Series1/S1_FireSwitchOn.png, S1_Fire2On, 1, 1, false #fire service phase 2 on
+Load data/EG881_Otis/Series1/S1_FireSwitchHold.png, S1_Fire2Hold, 1, 1, false #fire service phase 2 hold
+
+#Cartop Access (Inspection Service)
+Load data/EG881_Otis/Series1/S1_AccessOff.png, S1_AccessOff, 1, 1, false #car top access off
+Load data/EG881_Otis/Series1/S1_AccessOn.png, S1_AccessOn, 1, 1, false #car top access on
+
+#Independent Service Mode
+Load data/EG881_Otis/Series1/S1_IndServiceOff.png, S1_IndServiceOff, 1, 1, false #independent service off
+Load data/EG881_Otis/Series1/S1_IndServiceOn.png, S1_IndServiceOn, 1, 1, false #independent service on
+
+#Emergency Stop
+Load data/EG881_Otis/Series1/S1_StopSwitchRun.png, S1_StopSwitchRun, 1, 1, false #emergency stop off
+Load data/EG881_Otis/Series1/S1_StopSwitchStop.png, S1_StopSwitchStop, 1, 1, false #emergency stop on
+
+#Control Panel Indicators
+Load data/EG881_Otis/Series1/S1_PhoneLight.png, S1_PhoneLight, 1, 1, false #phone light
+Load data/EG881_Otis/Series1/S1_SmallIndicator.png, S1_Indicator, 1, 1, false #small indicator
+Load data/EG881_Otis/Series1/S1_SmallIndicator.png, S1_ExitIndicator, 1, 1, false #please exit indicator off
+Load data/EG881_Otis/Series1/S1_SmallIndicatorExit.png, S1_ExitIndicatorOn, 1, 1, false #please exit indicator on
+Load data/EG881_Otis/Series1/S1_SmallIndicator.png, S1_FireHatOff, 1, 1, false #fire service indicator off
+Load data/EG881_Otis/Series1/S1_SmallIndicatorFirehat.png, S1_FireHatOn, 1, 1, false #fire service indicator on
+
+#Miscellaneous Control Panel Accessories
+Load data/EG881_Otis/Series1/S1_PhoneJack.png, S1_PhoneJack, 1, 1, false #fireman's phone jack
+
+Load data/EG881_Otis/Series1/S1_Speaker.png, S1_Speaker, 1, 1, false #speaker
+Load data/EG881_Otis/Series1/S1_FireSign.jpg, S1_FireSign, 1, 1, false #fire service instructions
+Load data/EG881_Otis/Series1/S1_Blank.png, S1_Blank, 1, 1, false #blank hole filler
+
+#Panels
+Load data/EG881_Otis/Series1/S1_ControlPanelStainlessSteel.png, S1_SilverFloorPanel, 1, 1, false #Silver floor panel
+Load data/EG881_Otis/Series1/S1_ControlPanelStainlessSteel.png, S1_StnlSteelFloorPanel, 1, 1, false #stainless steel floor panel
+Load data/EG881_Otis/Series1/S1_ControlPanelSide.jpg, S1_FloorPanelSide, 1, 1, false #floor panel side
+Load data/panel-back3.jpg, S1_SilverPanel, 1, 1, false #Silver front elevator panel
+Load data/EG881_Otis/Series1/S1_callbuttonpanel1ss256.png, S1_SilverCBPanel, 1, 1, false #Silver call button panel
+
+#Directional Indicators
+Load data/EG881_Otis/Series1/S1_dindicator.png, S1_DArrow, 1, 1, false #unlit directional indicator
+Load data/EG881_Otis/Series1/S1_dindicatorlitup.png, S1_DArrowUp, 1, 1, false #up lit indicator
+Load data/EG881_Otis/Series1/S1_dindicatorlitdown.png, S1_DArrowDown, 1, 1, false #down lit indicator
+
+#Floor Indicators
+#Green LED
+#LoadRange 1, 31, data/EG881/LEDGreen/LED%number%.png, LEDGreen_%number%, 1, 1, false #LED green indicator
+Load data/EG881/LEDGreen/LED3.png, LEDGreen_3, 1, 1, false #LED green indicator
+Load data/EG881/LEDGreen/LED2.png, LEDGreen_2, 1, 1, false #LED green indicator
+Load data/EG881/LEDGreen/LED1.png, LEDGreen_1, 1, 1, false #LED green indicator
+Load data/EG881/LEDGreen/LEDB.png, LEDGreen_B, 1, 1, false #LED green indicator
+
+AddText Black, Ind4_B, acme_led.ttf, 47, LL, -1, -1, -1, -1, center, center, 255, 0, 0
+AddText Black, Ind4_1, acme_led.ttf, 47, 1, -1, -1, -1, -1, center, center, 255, 0, 0
+AddText Black, Ind4_2, acme_led.ttf, 47, 2, -1, -1, -1, -1, center, center, 255, 0, 0
+AddText Black, Ind4_3, acme_led.ttf, 47, 3, -1, -1, -1, -1, center, center, 255, 0, 0
+
+<EndTextures>
+
+
+#Floor Assignments
+<Floor -1>
+    ID = B
+    Name = Basement
+    Type = Lobby
+    Height = 12.5
+    InterfloorHeight = 2.5
+ #  Altitude = -12.4
+ 	Group = 0
+    Group = 1
+	Group = 2
+	Group = 3
+	Group = 4
+<EndFloor>
+
+<Floor 0>
+    ID = 1
+    Name = 1
+    Type = Lobby
+    Height = 12.5
+    InterfloorHeight = 2.5
+    Altitude = -2.4
+	Group = -1
+    Group = 1
+	Group = 2
+	Group = 3
+	Group = 4
+<EndFloor>
+
+<Floor 1>
+    ID = 2
+    Name = 2
+    Type = Lobby
+	Height = 12.5
+    InterfloorHeight = 2.5
+	Group = -1
+    Group = 0
+	Group = 2
+	Group = 3
+	Group = 4
+<EndFloor>
+
+<Floor 2>
+    ID = 3
+    Name = 3
+    Type = Lobby
+	Height = 12.5
+    InterfloorHeight = 2.5
+	Group = -1
+    Group = 0
+	Group = 1
+	Group = 3
+	Group = 4
+<EndFloor>
+
+<Floor 3>
+    ID = 4
+    Name = 4
+    Type = Lobby
+	Height = 12.5
+    InterfloorHeight = 2.5
+	Group = -1
+    Group = 0
+	Group = 1
+	Group = 2
+	Group = 4
+<EndFloor>
+
+<Floor 4>
+    ID = 5
+    Name = 5
+    Type = Lobby
+	Height = 12.5
+    InterfloorHeight = 2.5
+	Group = -1
+    Group = 0
+	Group = 1
+	Group = 2
+	Group = 3
+<EndFloor>
+
+<EndFloors>
+
+AddShaft 1, 2, 1185, -35, 0, 1
+ShaftCut 1, -4.67, -4.67 + 0.33, 4.67, 4.67 - 0.33, 0, 5
+
+<Floors 0 to 1>
+    Set 6 = 1185 #shaft x
+    Set 7 = -35 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 4.67 #shaftcut z
+    Set 10 = 1 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 1
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 2, 2, 885, -20, 0, 1
+ShaftCut 2, -4.67 + 0.33, -4.67, 4.67 - 0.33, 4.67, 0, 5
+ShaftShowFloors 2 = 0 - 1
+ShaftShowOutside 2  = 0 - 1
+
+<Floors 0 to 1>
+    Set 6 = 885 #shaft x
+    Set 7 = -20 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 4.67 #shaftcut z
+    Set 10 = 2 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 2
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, BlackShaft, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, BlackShaft, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, BlackShaft, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    if[%floor% = 0]AddShaftWall %10%, Shaft%10%Right, BlackShaft, 0.33, %8%, -%9%, %8%, %9%, 2.5, 2.5, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 3, 2, 815, -20, 0, 1
+ShaftCut 3, -4.67 + 0.33, -4.67, 4.67 - 0.33, 4.67, 0, 5
+ShaftShowFloors 3 = 0 - 1
+ShaftShowOutside 3  = 0 - 1
+
+<Floors 0 to 1>
+    Set 6 = 815 #shaft x
+    Set 7 = -20 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 4.67 #shaftcut z
+    Set 10 = 3 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 3
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, BlackShaft, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    if[%floor% = 0]AddShaftWall %10%, Shaft%10%Left, BlackShaft, 0.33, -%8%, -%9%, -%8%, %9%, 2.5, 2.5, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, BlackShaft, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, BlackShaft, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 4, 2, 405, 0, 0, 1
+ShaftCut 4, -4.67 + 0.33, -4.67, 4.67 - 0.33, 4.67, 0, 5
+ShaftShowFloors 4 = 0 - 1
+ShaftShowOutside 4  = 0 - 1
+
+<Floors 0 to 1>
+    Set 6 = 405 #shaft x
+    Set 7 = 0 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 4.67 #shaftcut z
+    Set 10 = 4 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 4
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, BlackShaft, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, BlackShaft, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, BlackShaft, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    if[%floor% = 0]AddShaftWall %10%, Shaft%10%Right, BlackShaft, 0.33, %8%, -%9%, %8%, %9%, 2.5, 2.5, 0, 0, 0, 0
+<EndFloors>
+
+#Service Elevators
+
+AddShaft 5, 2, 1150, 80, 0, 1
+ShaftCut 5, -9.67, -9.67 + 0.33, 9.67, 9.67 - 0.33, 0, 5
+ShaftShowFloors 5 = 0 - 1
+ShaftShowOutside 5  = 0 - 1
+
+<Floors 0 to 1>
+    Set 6 = 1150 #shaft x
+    Set 7 = 80 #shaft z
+    Set 8 = 9.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 5 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 5
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 6, 2, 1245, -110, 0, 1
+ShaftCut 6, -4.67, -9.67 + 0.33, 4.67, 9.67 - 0.33, 0, 5
+
+<Floors 0 to 1>
+    Set 6 = 1245 #shaft x
+    Set 7 = -110 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 6 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 6
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 7, 2, 1135, 80, 0, 1
+ShaftCut 7, -4.67, -9.67 + 0.33, 4.67, 9.67 - 0.33, 0, 5
+
+<Floors 0 to 1>
+    Set 6 = 1135 #shaft x
+    Set 7 = 80 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 7 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 7
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 8, 2, 965, -110, 0, 1
+ShaftCut 8, -4.67, -9.67 + 0.33, 4.67, 9.67 - 0.33, 0, 5
+
+<Floors 0 to 1>
+    Set 6 = 965 #shaft x
+    Set 7 = -110 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 8 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 8
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 9, 2, 635, -100, 0, 1
+ShaftCut 9, -4.67, -9.67 + 0.33, 4.67, 9.67 - 0.33, 0, 5
+
+<Floors 0 to 1>
+    Set 6 = 635 #shaft x
+    Set 7 = -100 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 9 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 9
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 10, 2, 390, -100, 0, 1
+ShaftCut 10, -19.67, -9.67 + 0.33, 19.67, 9.67 - 0.33, 0, 5
+ShaftShowFloors 10 = 0 - 1
+ShaftShowOutside 10  = 0 - 1
+
+<Floors 0 to 1>
+    Set 6 = 390 #shaft x
+    Set 7 = -100 #shaft z
+    Set 8 = 19.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 10 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 10
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 11, 2, 725, 100, 0, 1
+ShaftCut 11, -4.67, -9.67 + 0.33, 4.67, 9.67 - 0.33, 0, 5
+ShaftShowFloors 11 = 0 - 1
+ShaftShowOutside 11  = 0 - 1
+
+<Floors 0 to 1>
+    Set 6 = 725 #shaft x
+    Set 7 = 100 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 11 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 11
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 12, 2, 510, 80, 0, 1
+ShaftCut 12, -9.67, -9.67 + 0.33, 9.67, 9.67 - 0.33, 0, 5
+ShaftShowFloors 12 = 0 - 1
+ShaftShowOutside 12  = 0 - 1
+
+<Floors 0 to 1>
+    Set 6 = 510 #shaft x
+    Set 7 = 80 #shaft z
+    Set 8 = 9.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 12 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 12
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 13, 2, 510, 80, 0, 1
+
+#Sears Elevators
+AddShaft 14, 2, 1300, -55, -1, 2
+ShaftCut 14, -9.67, -4.67 + 0.33, 9.67, 4.67 - 0.33, 0, 5
+
+<Floors -1 to 2>
+    Set 6 = 1300 #shaft x
+    Set 7 = -55 #shaft z
+    Set 8 = 9.67 #shaftcut x
+    Set 9 = 4.67 #shaftcut z
+    Set 10 = 14 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 14
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = -1] AddShaftFloor %10%, Shaft%10%Base, Concrete2, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight%, %interfloorheight%, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 2] AddShaftFloor %10%, Shaft%10%Top, Concrete2, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks2, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks2, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks2, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks2, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 15, 2, 1550, 110, 0, 2
+ShaftCut 15, -9.67 + 0.35, -19.67, 9.67, 19.67, 0, 5
+ShaftShowFloors 15 = 0 - 2
+ShaftShowOutside 15  = 0 - 2
+
+<Floors 0 to 2>
+    Set 6 = 1550 #shaft x
+    Set 7 = 110 #shaft z
+    Set 8 = 9.67 #shaftcut x
+    Set 9 = 19.67 #shaftcut z
+    Set 10 = 15 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 15
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 2] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+#Saks Fifth Avenue Elevators
+
+AddShaft 16, 2, 945, -305, 0, 1
+ShaftCut 16, -4.67, -4.67, 4.67 - 0.33, 4.67, 0, 5
+
+<Floors 0 to 1>
+    Set 6 = 945 #shaft x
+    Set 7 = -305 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 4.67 #shaftcut z
+    Set 10 = 16 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 16
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 17, 2, 760, -320, 0, 1
+ShaftCut 17, -9.67, -9.67 + 0.36, 9.67, 9.67, 0, 5
+ShaftShowFloors 17 = 0 - 1
+ShaftShowOutside 17  = 0 - 1
+
+<Floors 0 to 1>
+    Set 6 = 760 #shaft x
+    Set 7 = -320 #shaft z
+    Set 8 = 9.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 17 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 17
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 1] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+#Dillards Elevators
+
+AddShaft 18, 2, 850, 205, -1, 3
+ShaftCut 18, -9.67, -4.67 + 0.33, 9.67, 4.67, 0, 5
+ShaftShowFloors 18 = -1 - 3
+ShaftShowOutside 18 = -1 - 3
+
+<Floors -1 to 3>
+    Set 6 = 850 #shaft x
+    Set 7 = 205 #shaft z
+    Set 8 = 9.67 #shaftcut x
+    Set 9 = 4.67 #shaftcut z
+    Set 10 = 18 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 18
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = -1] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 3] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, BlackShaft, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, BlackShaft, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    if[%floor% = 3]AddShaftWall %10%, Shaft%10%Back, BlackShaft, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, BlackShaft, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 19, 2, 790, 100, -1, 3
+ShaftCut 19, -19.67, -9.67, 19.67, 9.67 - 0.35, 0, 5
+ShaftShowFloors 19 = -1 - 3
+ShaftShowOutside 19  = -1 - 3
+
+<Floors -1 to 3>
+    Set 6 = 790 #shaft x
+    Set 7 = 100 #shaft z
+    Set 8 = 19.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 19 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 19
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = -1] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 3]AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+#Neiman Marcus Elevators
+
+AddShaft 20, 2, 370, 245, 0, 3
+ShaftCut 20, -4.67, -4.67 + 0.33, 4.67, 4.67 - 0.33, 0, 5
+ShaftShowFloors 20 = 0 - 2
+ShaftShowOutside 20  = 0 - 2
+
+<Floors 0 to 3>
+    Set 6 = 370 #shaft x
+    Set 7 = 245 #shaft z
+    Set 8 = 4.67 #shaftcut x
+    Set 9 = 4.67 #shaftcut z
+    Set 10 = 20 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 20
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 3] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+	if[%floor% = 0]AddShaftWall %10%, Shaft%10%Front, BlackShaft, 0.33, -%8%, -%9%, %8%, -%9%, 2.5, 2.5, 0, 0, 0, 0
+    if[%floor% = 3]AddShaftWall %10%, Shaft%10%Front, BlackShaft, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, BlackShaft, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, BlackShaft, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, BlackShaft, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+AddShaft 21, 2, 450, 330, 0, 2
+ShaftCut 21, -9.67, -9.67, 9.67, 9.67 - 0.35, 0, 5
+ShaftShowFloors 21 = 0 - 2
+ShaftShowOutside 21  = 0 - 2
+
+<Floors 0 to 2>
+    Set 6 = 450 #shaft x
+    Set 7 = 330 #shaft z
+    Set 8 = 9.67 #shaftcut x
+    Set 9 = 9.67 #shaftcut z
+    Set 10 = 21 #shaft number
+    SetAutoSize = true, true
+	
+    #shaft 21
+    FloorOrientation = top
+    DrawWalls = false, true, false, false, false, false
+    if[%floor% = 0] AddShaftFloor %10%, Shaft%10%Base, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %interfloorheight% - 2.5, %interfloorheight% - 2.5, 0, 0
+    FloorOrientation = bottom
+    DrawWalls = true, false, false, false, false, false
+    if[%floor% = 2] AddShaftFloor %10%, Shaft%10%Top, Concrete1, 0.5, -%8%, -%9%, %8%, %9%, %fullheight% - 0.1, %fullheight% - 0.1, 0, 0
+    DrawWalls = true, true, false, false, false, false
+    WallOrientation = left
+    AddShaftWall %10%, Shaft%10%Front, Cinderblocks1, 0.33, -%8%, -%9%, %8%, -%9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Left, Cinderblocks1, 0.33, -%8%, -%9%, -%8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    WallOrientation = right
+    AddShaftWall %10%, Shaft%10%Back, Cinderblocks1, 0.33, -%8%, %9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+    AddShaftWall %10%, Shaft%10%Right, Cinderblocks1, 0.33, %8%, -%9%, %8%, %9%, %fullheight%, %fullheight%, 0, 0, 0, 0
+<EndFloors>
+
+
+<Elevator 1>
+    Doors = 1
+    Speed = 6
+    Acceleration = 0.2
+    Deceleration = 0.2
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = East Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 1
+    LevelingOffset = 0
+    LevelingOpen = 0
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = S3/Palace_sounds/fan.wav
+    FloorSound = S3/PalaceGrandSounds/floor*.wav
+    CreateElevator true, 0, -0.718, 0
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+
+ #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ElevFloor, 0.2, -3.75, -3.125, 3.75, 4.561, 0, 0, 3, 3
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeiling2, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeiling2, 0.2, -3.75, -3.125, 3.75, 4.561, 10.5, 10.5, 1, 1
+
+    #front and left walls
+    WallOrientation = left
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride ElevExt, Granite8B, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, Granite8B, 0.2, -3.75, -3.125, 3.75, -3.125, 10.5, 10.5, 0, 0, 3, 5
+    AddWall Front, ElevWallGrid, 0.2, -3.75, -3.124, 3.75, -3.124, 10.5, 10.5, 0, 0, 3, 5
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride ElevExt, Granite8B, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, Granite8B, 0.2, -3.75, -3.125, -3.75, 4.561, 10.5, 10.5, 0, 0, 3, 5
+    AddWall Front, ElevWallGrid, 0.2, -3.749, -3.125, -3.749, 4.561, 10.5, 10.5, 0, 0, 3, 5
+
+    #back and right walls
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride Granite8B, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Right, Granite8B, 0.2, 3.75, -3.125, 3.75, 4.561, 10.5, 10.5, 0, 0, 3, 5
+    AddWall Right, ElevWallGrid, 0.2, 3.749, -3.125, 3.749, 4.561, 10.5, 10.5, 0, 0, 3, 5
+
+    #back panel
+    SetAutoSize = false, false
+    WallOrientation = right
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevPanelMain, ElevExt, ElevPanelMain, ElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ElevPanelMain, 0.2, -3.75, 4.561, -1.75, 4.561, 10.5, 10.5, 0, 0, 1, 1
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevPanelMain, ElevExt, ElevPanelMain, ElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ElevPanelMain, 0.2, 1.75, 4.561, 3.75, 4.561, 10.5, 10.5, 0, 0, 1, 1
+	#AddWall Directory, EastDirectory, 0, -3.25, 2.9 + 1.45, -2.25, 2.9 + 1.45, 1.2, 1.2, 4.5, 4.5, 1, 1
+    DrawWalls = true, true, true, false, false, true
+    TextureOverride ElevPanelMain, ElevExt, ElevPanelMain, ElevPanelMain, ElevExt, ElevPanelMain
+    AddWall Top Panel, ElevPanelMain, 0.2, -1.75, 4.561, 1.75, 4.561, 2.5, 2.5, 8, 8, 1, 0.25
+    SetAutoSize = true, true
+
+    WallOrientation = left
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, left, ElevDoors2L, Black, 0.2, left, 0.9, -1.75, 4.562, 0, 4.562, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, right, ElevDoors2R, Black, 0.2, right, 0.9, 0, 4.562, 1.75, 4.562, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 0, 4.562
+    SetShaftDoors 1, 0.2, 0, 4.862 #shaft doors
+
+    #panel
+    CreatePanel ElevPanel, 12, 5, front, 1.75 + 1 - 0.1, 3.125 - 0.2 - 0.02 + 1.45, 0.15, 0.15, 0.3, -0.2, 4, 0, 0
+
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+    AddFloorIndicator Series4Ind_, front, 1.75 + 1 - 0.1, 3.125 - 0.2 - 0.02 + 1.45, 0.5, 0.8, 5.95
+    SetAutoSize = true, true
+<EndElevator>
+
+<Floors 0 to 1>
+    CallButtonElevators = 1
+    CreateCallButtons StainlessSteel, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 1188, -29.95, 4, back, 0.5, 1, true, 0, 0
+
+ #Shaft Doors
+    WallOrientation = left
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 1, 1, left, ElevDoorsL, Black, 0.2, left, 0.9, -1.75, 4.862, 0, 4.862, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 1, 1, right, ElevDoorsR, Black, 0.2, right, 0.9, 0, 4.862, 1.75, 4.862, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 1, 1, 0, 4.862
+
+#Door Trim
+AddTrim(1, back, true, false, StainlessSteel, 0.66, 1185, -30, 3.5, 8, 0, 0.5)
+
+AddDirectionalIndicator 1, false, true, true, DiamondDIndSingle, DiamondDIndSingle, DiamondDIndSingleUp, DiamondDIndSingle, DiamondDIndSingleDown, 1188, -29.95, 6.5, back, 1.2, 1, false, 0, 0
+
+<EndFloors>
+
+<Elevator 2>
+    Doors = 1
+    Speed = 6
+    Acceleration = 0.2
+    Deceleration = 0.2
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = East Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 2
+    LevelingOffset = 0
+    LevelingOpen = 0
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = S3/Palace_sounds/fan.wav
+    FloorSound = S3/PalaceGrandSounds/floor*.wav
+    CreateElevator true, -0.33, 0, 0
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+
+ #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ElevFloor, 0.2, -3.75, -3.75, 3.75, 3.75, 0, 0, 3, 3
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeiling2, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeiling2, 0.2, -3.75, -3.75, 3.75, 3.75, 10.5, 10.5, 1, 1
+
+    #front and left walls
+    WallOrientation = left
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride ElevExt, Granite8B, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, Granite8B, 0.2, -3.75, -3.75, 3.75, -3.75, 10.5, 10.5, 0, 0, 3, 5
+    AddWall Front, ElevWallGrid, 0.2, -3.75, -3.74, 3.75, -3.74, 10.5, 10.5, 0, 0, 3, 5
+
+    #back and right walls
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    AddWall Window, SilverGlassFrame, 0, 3.75, -3.75, 3.75, 3.75, 10.5, 10.5, 0, 0, 1, 1
+    TextureOverride Granite8B, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, Granite8B, 0.2, -3.75, 3.75, 3.75, 3.75, 10.5, 10.5, 0, 0, 3, 5
+    AddWall Back, ElevWallGrid, 0.2, -3.75, 3.74, 3.75, 3.74, 10.5, 10.5, 0, 0, 3, 5
+	
+	#Rope
+    #RopePosition = 0, 10.5, 0
+    #RopeTexture = Ropes
+
+    #Counterweight
+    #CreateCounterweight CounterweightFrame, Counterweight, 0, -3.535 - 0.5, 0.4, 2, 6, 0.5
+
+    #Rails
+    #AddRails Rails, RailsEdge, 0, 0, true, 3.75 + 0.5, 0.1
+    #AddRails Rails, RailsEdge, 1, 0, true, -3.85, 0.1
+	#AddRails Rails, RailsEdge, 1, 0, true, 3.85, 0.1
+	
+    #back panel
+    SetAutoSize = false, false
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevExt, ElevPanelMain, ElevPanelMain, ElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ElevPanelMain, 0.2, -3.75, -3.75, -3.75, -1.75, 10.5, 10.5, 0, 0, 1, 1
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevExt, ElevPanelMain, ElevPanelMain, ElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ElevPanelMain, 0.2, -3.75, 1.75, -3.75, 3.75, 10.5, 10.5, 0, 0, 1, 1
+	#AddWall Directory, EastDirectory, 0, -3.25, 2.9 + 1.45, -2.25, 2.9 + 1.45, 1.2, 1.2, 4.5, 4.5, 1, 1
+    DrawWalls = true, true, true, false, false, true
+    TextureOverride ElevExt, ElevPanelMain, ElevPanelMain, ElevPanelMain, ElevExt, ElevPanelMain
+    AddWall Top Panel, ElevPanelMain, 0.2, -3.75, -1.75, -3.75, 1.75, 2.5, 2.5, 8, 8, 1, 0.25
+    SetAutoSize = true, true
+
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, left, ElevDoors2L, Black, 0.2, left, 0.9, -3.75, -1.75, -3.75, 0, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, right, ElevDoors2R, Black, 0.2, right, 0.9, -3.75, 0, -3.75, 1.75, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, -3.75, 0
+    SetShaftDoors 1, 0.2, -4, 0 #shaft doors
+
+    #panel
+    CreatePanel ElevPanel, 12, 5, right, -3.75 + 0.2 + 0.02, 1.75 + 1 - 0.1, 0.15, 0.15, 0.3, -0.2, 4, 0, 0
+
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+    AddFloorIndicator Series4Ind_, right, -3.75 + 0.2 + 0.02, 1.75 + 1 - 0.1, 0.5, 0.8, 5.95
+    SetAutoSize = true, true
+<EndElevator>
+
+<Elevator 3>
+    Doors = 1
+    Speed = 6
+    Acceleration = 0.2
+    Deceleration = 0.2
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = East Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 3
+    LevelingOffset = 0
+    LevelingOpen = 0
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = S3/Palace_sounds/fan.wav
+    FloorSound = S3/PalaceGrandSounds/floor*.wav
+    CreateElevator true, 0.33, 0, 1
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+
+ #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ElevFloor, 0.2, -3.75, -3.75, 3.75, 3.75, 0, 0, 3, 3
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeiling2, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeiling2, 0.2, -3.75, -3.75, 3.75, 3.75, 10.5, 10.5, 1, 1
+
+    #front and left walls
+    WallOrientation = left
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride ElevExt, Granite8B, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, Granite8B, 0.2, -3.75, -3.75, 3.75, -3.75, 10.5, 10.5, 0, 0, 3, 5
+    AddWall Front, ElevWallGrid, 0.2, -3.75, -3.74, 3.75, -3.74, 10.5, 10.5, 0, 0, 3, 5
+
+    #back and right walls
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+	   AddWall Window, SilverGlassFrame, 0, -3.75, -3.75, -3.75, 3.75, 10.5, 10.5, 0, 0, 1, 1
+    TextureOverride Granite8B, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, Granite8B, 0.2, -3.75, 3.75, 3.75, 3.75, 10.5, 10.5, 0, 0, 3, 5
+    AddWall Back, ElevWallGrid, 0.2, -3.75, 3.74, 3.75, 3.74, 10.5, 10.5, 0, 0, 3, 5
+	
+    #back panel
+    SetAutoSize = false, false
+    WallOrientation = right
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevPanelMain, ElevExt, ElevPanelMain, ElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ElevPanelMain, 0.2, 3.75, -3.75, 3.75, -1.75, 10.5, 10.5, 0, 0, 1, 1
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevPanelMain, ElevExt, ElevPanelMain, ElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ElevPanelMain, 0.2, 3.75, 1.75, 3.75, 3.75, 10.5, 10.5, 0, 0, 1, 1
+	#AddWall Directory, EastDirectory, 0, 3.25, 2.9 + 1.45, -2.25, 2.9 + 1.45, 1.2, 1.2, 4.5, 4.5, 1, 1
+    DrawWalls = true, true, true, false, false, true
+    TextureOverride ElevPanelMain, ElevExt, ElevPanelMain, ElevPanelMain, ElevExt, ElevPanelMain
+    AddWall Top Panel, ElevPanelMain, 0.2, 3.75, -1.75, 3.75, 1.75, 2.5, 2.5, 8, 8, 1, 0.25
+    SetAutoSize = true, true
+
+    WallOrientation = left
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, left, ElevDoors2L, Black, 0.2, left, 0.9, 3.75, -1.75, 3.75, 0, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, right, ElevDoors2R, Black, 0.2, right, 0.9, 3.75, 0, 3.75, 1.75, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 3.75, 0
+    SetShaftDoors 1, 0.2, 4, 0 #shaft doors
+
+    #panel
+    CreatePanel ElevPanel, 12, 5, left, 3.75 - 0.2 - 0.02, -1.75 - 1 + 0.1, 0.15, 0.15, 0.3, -0.2, 4, 0, 0
+
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+    AddFloorIndicator Series4Ind_, left, 3.75 - 0.2 - 0.02, -1.75 - 1 + 0.1, 0.5, 0.8, 5.95
+    SetAutoSize = true, true
+<EndElevator>
+
+<Floors 0 to 1>
+    CallButtonElevators = 2, 3
+	CreateCallButtons StainlessSteel, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 879.95, -23, 4, left, 0.5, 1, true, 0, 0
+    CreateCallButtons StainlessSteel, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 820.05, -17, 4, right, 0.5, 1, true, 0, 0
+
+ #Shaft Doors
+    WallOrientation = left
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 2, 1, left, ElevDoorsL, Black, 0.2, left, 0.9, -4, -1.75, -4, 0, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 2, 1, right, ElevDoorsR, Black, 0.2, right, 0.9, -4, 0, -4, 1.75, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 2, 1, -4, 0
+
+ #Shaft Doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 3, 1, left, ElevDoorsR, Black, 0.2, left, 0.9, 4, -1.75, 4, 0, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 3, 1, right, ElevDoorsL, Black, 0.2, right, 0.9, 4, 0, 4, 1.75, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 3, 1, 4, 0
+
+#Door Trim
+AddTrim(1, right, true, false, StainlessSteel, 0.66, 820, -20, 3.5, 8, 0, 0.5)
+AddTrim(1, left, true, false, StainlessSteel, 0.66, 880, -20, 3.5, 8, 0, 0.5)
+
+AddDirectionalIndicator 2, false, true, true, DiamondDIndSingle, DiamondDIndSingle, DiamondDIndSingleUp, DiamondDIndSingle, DiamondDIndSingleDown, 879.95, -23, 6.5, left, 1.2, 1, false, 0, 0
+AddDirectionalIndicator 3, false, true, true, DiamondDIndSingle, DiamondDIndSingle, DiamondDIndSingleUp, DiamondDIndSingle, DiamondDIndSingleDown, 820.05, -17, 6.5, right, 1.2, 1, false, 0, 0
+
+<EndFloors>
+
+<Elevator 4>
+    Doors = 1
+    Speed = 6
+    Acceleration = 0.2
+    Deceleration = 0.2
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = East Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 4
+    LevelingOffset = 0
+    LevelingOpen = 0
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = S3/Palace_sounds/fan.wav
+    FloorSound = S3/PalaceGrandSounds/floor*.wav
+    CreateElevator true, -0.33, 0, 0
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+
+ #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ElevFloor, 0.2, -3.75, -3.75, 3.75, 3.75, 0, 0, 3, 3
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeiling2, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeiling2, 0.2, -3.75, -3.75, 3.75, 3.75, 10.5, 10.5, 1, 1
+
+    #front and left walls
+    WallOrientation = left
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride ElevExt, Granite8B, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, Granite8B, 0.2, -3.75, -3.75, 3.75, -3.75, 10.5, 10.5, 0, 0, 3, 5
+    AddWall Front, ElevWallGrid, 0.2, -3.75, -3.74, 3.75, -3.74, 10.5, 10.5, 0, 0, 3, 5
+
+    #back and right walls
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+	AddWall Window, SilverGlassFrame, 0, 3.75, -3.75, 3.75, 3.75, 10.5, 10.5, 0, 0, 1, 1
+    TextureOverride Granite8B, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, Granite8B, 0.2, -3.75, 3.75, 3.75, 3.75, 10.5, 10.5, 0, 0, 3, 5
+    AddWall Back, ElevWallGrid, 0.2, -3.75, 3.74, 3.75, 3.74, 10.5, 10.5, 0, 0, 3, 5
+	
+    #back panel
+    SetAutoSize = false, false
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevExt, ElevPanelMain, ElevPanelMain, ElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ElevPanelMain, 0.2, -3.75, -3.75, -3.75, -1.75, 10.5, 10.5, 0, 0, 1, 1
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevExt, ElevPanelMain, ElevPanelMain, ElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ElevPanelMain, 0.2, -3.75, 1.75, -3.75, 3.75, 10.5, 10.5, 0, 0, 1, 1
+	#AddWall Directory, EastDirectory, 0, -3.25, 2.9 + 1.45, -2.25, 2.9 + 1.45, 1.2, 1.2, 4.5, 4.5, 1, 1
+    DrawWalls = true, true, true, false, false, true
+    TextureOverride ElevExt, ElevPanelMain, ElevPanelMain, ElevPanelMain, ElevExt, ElevPanelMain
+    AddWall Top Panel, ElevPanelMain, 0.2, -3.75, -1.75, -3.75, 1.75, 2.5, 2.5, 8, 8, 1, 0.25
+    SetAutoSize = true, true
+
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, left, ElevDoors2L, Black, 0.2, left, 0.9, -3.75, -1.75, -3.75, 0, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, right, ElevDoors2R, Black, 0.2, right, 0.9, -3.75, 0, -3.75, 1.75, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, -3.75, 0
+    SetShaftDoors 1, 0.2, -4, 0 #shaft doors
+
+    #panel
+    CreatePanel ElevPanel, 12, 5, right, -3.75 + 0.2 + 0.02, 1.75 + 1 - 0.1, 0.15, 0.15, 0.3, -0.2, 4, 0, 0
+
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+    AddFloorIndicator Series4Ind_, right, -3.75 + 0.2 + 0.02, 1.75 + 1 - 0.1, 0.5, 0.8, 5.95
+    SetAutoSize = true, true
+<EndElevator>
+
+<Floors 0 to 1>
+    CallButtonElevators = 4
+	CreateCallButtons StainlessSteel, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 399.95, -3, 4, left, 0.5, 1, true, 0, 0
+
+ #Shaft Doors
+    WallOrientation = left
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 4, 1, left, ElevDoorsL, Black, 0.2, left, 0.9, -4, -1.75, -4, 0, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 4, 1, right, ElevDoorsR, Black, 0.2, right, 0.9, -4, 0, -4, 1.75, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 4, 1, -4, 0
+
+#Door Trim
+AddTrim(1, left, true, false, StainlessSteel, 0.66, 400, 0, 3.5, 8, 0, 0.5)
+AddDirectionalIndicator 4, false, true, true, DiamondDIndSingle, DiamondDIndSingle, DiamondDIndSingleUp, DiamondDIndSingle, DiamondDIndSingleDown, 399.95, -3, 6.5, left, 1.2, 1, false, 0, 0
+<EndFloors>
+
+<Elevator 5>
+	Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = NE Freight Elevator 1
+    ServicedFloors = 0 - 1
+    AssignedShaft = 5
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+	IdleSound = silence.wav
+    CreateElevator true, 0, 2.5, 1
+	OpenSound 1 = EG881Sounds/clamshelldooropen1.wav
+	CloseSound 1 = EG881Sounds/clamshelldoorclose1b.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+    MotorStartSound = EG881Sounds/motor_start4.wav
+    MotorRunSound = EG881Sounds/motor_running4.wav
+    MotorStopSound = EG881Sounds/motor_stop4.wav
+    CarStartSound = EG881Sounds/motor_start4.wav
+    CarMoveSound = EG881Sounds/motor_running4.wav
+    CarStopSound = EG881Sounds/motor_stop4.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+	DoorTimer 1 = 20000
+	QuickClose 1 = 3000
+	NudgeTimer 1 = 120
+	SlowSpeed 1 = 0.6
+
+    #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -7.5, -6.25, 7.5, 6.25, 0, 0, 6, 6
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeilingB3, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeilingB3, 0.2, -7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 1, 1 #ceiling
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Right, StainlessSteel, 0.2, 7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #right wall
+
+    #front and left walls
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -7.5, -6.25, -7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #left wall
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -7.5, -6.25, 7.5, -6.25, 10.5, 10.5, 0, 0, 1, 1
+	
+    #panels
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ServiceElevPanelMain, ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ServiceElevPanelMain, 0.5, -7.5, 6.25, -7, 6.25, 10.5, 10.5, 0, 0, 1, 1 #left panel
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ServiceElevPanelMain, ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, 7, 6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #right panel
+    DrawWalls = true, true, false, false, false, true
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, -7, 6.25, 7, 6.25, 2.5, 2.5, 8, 8, 1, 1 #right panel
+    SetAutoSize = true, true
+    #doors
+    WallOrientation = left
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh, Black, 0.199, up, 0.2, -7, 6.2515, 7, 6.2515, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh2, Black, 0.2, up, 0.2, -7, 6.251, 7, 6.251, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 0, 6.251
+    SetShaftDoors 1, 0.2, 0, 6.551 #shaft doors
+    WallOrientation = right
+
+  #panels
+    SetAutoSize = false, false
+    CreatePanel Clear, 12, 5, left, 7.25, 5.421 - 0.2 - 0.001, 0.2, 0.2, 0, -0.2, 4, 1, 1
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+	AddFloorIndicator Series4Ind_, left, 7.25, 5.421 - 0.2 - 0.001, 0.5, 0.8, 5.95
+
+    SetAutoSize = true, true
+	
+<EndElevator>
+
+<Elevator 6>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = SE Service Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 6
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = otis4_elevidle.wav
+    CreateElevator true, 2, -3, 0
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+
+    #floor
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -4.75, -5.721, 2.25, 5.425, 0, 0, 0, 0
+
+    #ceiling
+    SetAutoSize = false, false
+    FloorOrientation = bottom
+    TextureOverride ServiceElevCeilingX, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ServiceElevCeilingX, 0.2, -4.75, -5.721, 2.25, 5.125, 10.5, 10.5, 1, 1
+    SetAutoSize = true, true
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, StainlessSteel, 0.2, 2.25, -5.721, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #left wall
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -4.75, -5.721, -4.75, 5.125, 10.5, 10.5, 0, 0, 0, 0
+	TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -4.75, 5.125, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #panels 1
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevExt, OtisSteel1, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Left Panel, OtisSteel1, 0.5, -4.75, -5.721, -4.5, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, true, true, true, true
+    AddWall Door Gap Cover, OtisSteel1, 0.2, -4.77, -5.921, -4.5, -5.921, 8.9, 8.9, -0.2, -0.2, 0, 0
+
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevExt, OtisSteel1, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Right Panel, OtisSteel1, 0.5, 0, -5.721, 2.25, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, false, false, false, true
+    TextureOverride ElevExt, OtisSteel1, ElevExt, ElevExt, ElevExt, OtisSteel1
+    AddWall Top Panel, OtisSteel1, 0.5, -4.5, -5.721, 0, -5.721, 2.5, 2.5, 8, 8, 0, 0.25
+
+    #doors 1
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, half, OtisSteel1, Black, 0.1, right, 0.51, -2.25, -5.722, 0, -5.722, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, full, OtisSteel1, Black, 0.1, right, 1.02, -4.5, -5.822, -2.25, -5.822, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, -5.722, 0
+	
+    #panels
+    SetAutoSize = false, false
+    CreatePanel Clear, 12, 5, back, 1.125, -5.421 + 0.2 + 0.001, 0.2, 0.2, 0, -0.2, 4, 1, 1
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+	AddFloorIndicator Series4Ind_, back, 1.125, -5.421 + 0.2 + 0.001, 0.5, 0.8, 5.95
+    SetAutoSize = true, true
+	
+<EndElevator>
+
+<Floors 0 to 1>
+    CallButtonElevators = 6
+    CreateCallButtons GrayElevDoorTrim, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 1241, -120.05, 4, front, 0.5, 1, true, 0, 0
+	
+    #shaft doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 6, 1, half, GrayElevDoorsR, Black, 0.1, right, 0.51, -2.25, -6.122, 0, -6.122, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 6, 1, full, GrayElevDoorsL, Black, 0.1, right, 1.02, -4.5, -6.022, -2.25, -6.022, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 6, 1, -6.022, 0
+
+    #Gap Filler for Two-Speed Doors
+    #WallOrientation = left
+    #SetAutoSize = false, false
+    #DrawWalls = true, true, true, true, true, true
+    #TextureOverride GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, ElevExt, ElevExt
+    #AddShaftWall 6, ElevDoorGapFiller, ElevExt, 0.2, -6.75 - 4.75, -6.17 + 0.33, -6.75 - 4.5, -6.17 + 0.33, 10, 10, %interfloorheight% - 1, %interfloorheight% - 1, 1, 1
+
+#Door Trim
+AddTrim(1, front, true, false, GrayElevDoorTrim, 0.75, 1244.75, -120, 4.5, 8, 0, 0.5)
+
+AddDirectionalIndicator 6, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 1241, -120.05, 6.5, front, 0.5, 1, true, 0, 0
+<EndFloors>
+
+<Elevator 7>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = NE Service Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 7
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = otis4_elevidle.wav
+    CreateElevator true, 2, 3.25, 0
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+
+    #floor
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -4.75, -5.721, 2.25, 5.425, 0, 0, 0, 0
+
+    #ceiling
+    SetAutoSize = false, false
+    FloorOrientation = bottom
+    TextureOverride ServiceElevCeilingX, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ServiceElevCeilingX, 0.2, -4.75, -5.721, 2.25, 5.125, 10.5, 10.5, 1, 1
+    SetAutoSize = true, true
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, StainlessSteel, 0.2, 2.25, -5.721, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+	TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -4.75, -5.721, 2.25, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    #left wall
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -4.75, -5.721, -4.75, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #panels 1
+    WallOrientation = right
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride OtisSteel1, ElevExt, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Left Panel, OtisSteel1, 0.5, -4.75, 5.425, -4.5, 5.425, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, true, true, true, true
+    AddWall Door Gap Cover, OtisSteel1, 0.2, -4.77, 5.625, -4.5, 5.625, 8.9, 8.9, -0.2, -0.2, 0, 0
+
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride OtisSteel1, ElevExt, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Right Panel, OtisSteel1, 0.5, 0, 5.425, 2.25, 5.425, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, false, false, false, true
+    TextureOverride OtisSteel1, ElevExt, ElevExt, ElevExt, ElevExt, OtisSteel1
+    AddWall Top Panel, OtisSteel1, 0.5, -4.5, 5.425, 0, 5.425, 2.5, 2.5, 8, 8, 0, 0.25
+
+    #doors 1
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, half, OtisSteel1, Black, 0.1, right, 0.51, -2.25, 5.426, 0, 5.426, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, full, OtisSteel1, Black, 0.1, right, 1.02, -4.5, 5.526, -2.25, 5.526, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 5.626, 0
+	
+    #panels
+    SetAutoSize = false, false
+    CreatePanel Clear, 12, 5, front, 1.125, 5.021 - 0.1 - 0.001, 0.2, 0.2, 0, -0.2, 4, 1, 1
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+	AddFloorIndicator Series4Ind_, front, 1.125, 5.021 - 0.1 - 0.001, 0.5, 0.8, 5.95
+    SetAutoSize = true, true
+	
+<EndElevator>
+
+<Floors 0 to 1>
+    CallButtonElevators = 5
+    CreateCallButtons GrayElevDoorTrim, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 1158, 90.05, 4, back, 0.5, 1, true, 0, 0
+
+    CallButtonElevators = 7
+    CreateCallButtons GrayElevDoorTrim, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 1131, 90.05, 4, back, 0.5, 1, true, 0, 0
+	
+    #shaft doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 7, 1, half, GrayElevDoorsR, Black, 0.1, right, 0.51, -2.25, 6.122, 0, 6.122, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 7, 1, full, GrayElevDoorsL, Black, 0.1, right, 1.02, -4.5, 6.022, -2.25, 6.022, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 7, 1, -6.022, 0
+
+    #Gap Filler for Two-Speed Doors
+    #WallOrientation = left
+    #SetAutoSize = false, false
+    #DrawWalls = true, true, true, true, true, true
+    #TextureOverride GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, ElevExt, ElevExt
+    #AddShaftWall 7, ElevDoorGapFiller, ElevExt, 0.2, -6.75 - 4.75, -6.17 + 0.33, -6.75 - 4.5, -6.17 + 0.33, 10, 10, %interfloorheight% - 1, %interfloorheight% - 1, 1, 1
+
+#Shaft Doors
+WallOrientation = left
+DrawWalls = true, true, true, true, true, true
+TextureOverride ElevDoors6Top, ElevDoors6Top2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 5, 1, top, ElevDoors6Top, GrayElevDoorTrim, 0.2, up, 0.6, -7, 6.551, 7, 6.551, 4, 4, 0, 0, 0, 0
+TextureOverride ElevDoors6Bottom, ElevDoors6Bottom2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 5, 1, bottom, ElevDoors6Bottom, GrayElevDoorTrim, 0.2, down, 0.6, -7, 6.551, 7, 6.551, 4, 0, 0, 0, 0, 0
+FinishShaftDoor 5, 1, 6.551, 0
+
+
+#Door Trim
+AddTrim(1, back, true, false, GrayElevDoorTrim, 0.75, 1134.75, 90, 4.5, 8, 0, 0.5)
+AddTrim(1, back, true, false, GrayElevDoorTrim, 0.75, 1150, 90, 14, 8, 0, 0.5)
+
+AddDirectionalIndicator 5, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 1158, 90.05, 6.5, back, 0.5, 1, true, 0, 0
+AddDirectionalIndicator 7, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 1131, 90.05, 6.5, back, 0.5, 1, true, 0, 0
+<EndFloors>
+
+<Elevator 8>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = SE Service Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 8
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = otis4_elevidle.wav
+    CreateElevator true, 2, -3, 1
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+
+    #floor
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -4.75, -5.721, 2.25, 5.425, 0, 0, 0, 0
+
+    #ceiling
+    SetAutoSize = false, false
+    FloorOrientation = bottom
+    TextureOverride ServiceElevCeilingX, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ServiceElevCeilingX, 0.2, -4.75, -5.721, 2.25, 5.125, 10.5, 10.5, 1, 1
+    SetAutoSize = true, true
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, StainlessSteel, 0.2, 2.25, -5.721, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #left wall
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -4.75, -5.721, -4.75, 5.125, 10.5, 10.5, 0, 0, 0, 0
+	TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -4.75, 5.125, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #panels 1
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevExt, OtisSteel1, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Left Panel, OtisSteel1, 0.5, -4.75, -5.721, -4.5, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, true, true, true, true
+    AddWall Door Gap Cover, OtisSteel1, 0.2, -4.77, -5.921, -4.5, -5.921, 8.9, 8.9, -0.2, -0.2, 0, 0
+
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevExt, OtisSteel1, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Right Panel, OtisSteel1, 0.5, 0, -5.721, 2.25, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, false, false, false, true
+    TextureOverride ElevExt, OtisSteel1, ElevExt, ElevExt, ElevExt, OtisSteel1
+    AddWall Top Panel, OtisSteel1, 0.5, -4.5, -5.721, 0, -5.721, 2.5, 2.5, 8, 8, 0, 0.25
+
+    #doors 1
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, half, OtisSteel1, Black, 0.1, right, 0.51, -2.25, -5.722, 0, -5.722, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, full, OtisSteel1, Black, 0.1, right, 1.02, -4.5, -5.822, -2.25, -5.822, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, -5.722, 0
+	
+    #panels
+    SetAutoSize = false, false
+    CreatePanel Clear, 12, 5, back, 1.125, -5.421 + 0.2 + 0.001, 0.2, 0.2, 0, -0.2, 4, 1, 1
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+	AddFloorIndicator Series4Ind_, back, 1.125, -5.421 + 0.2 + 0.001, 0.5, 0.8, 5.95
+    SetAutoSize = true, true
+	
+<EndElevator>
+
+<Floors 0 to 1>
+    CallButtonElevators = 8
+    CreateCallButtons GrayElevDoorTrim, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 961, -120.05, 4, front, 0.5, 1, true, 0, 0
+	
+    #shaft doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 8, 1, half, GrayElevDoorsR, Black, 0.1, right, 0.51, -2.25, -6.122, 0, -6.122, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 8, 1, full, GrayElevDoorsL, Black, 0.1, right, 1.02, -4.5, -6.022, -2.25, -6.022, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 8, 1, -6.022, 0
+
+    #Gap Filler for Two-Speed Doors
+    #WallOrientation = left
+    #SetAutoSize = false, false
+    #DrawWalls = true, true, true, true, true, true
+    #TextureOverride GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, ElevExt, ElevExt
+    #AddShaftWall 8, ElevDoorGapFiller, ElevExt, 0.2, -6.75 - 4.75, -6.17 + 0.33, -6.75 - 4.5, -6.17 + 0.33, 10, 10, %interfloorheight% - 1, %interfloorheight% - 1, 1, 1
+
+#Door Trim
+AddTrim(1, front, true, false, GrayElevDoorTrim, 0.75, 964.75, -120, 4.5, 8, 0, 0.5)
+
+AddDirectionalIndicator 8, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 961, -120.05, 6.5, front, 0.5, 1, true, 0, 0
+<EndFloors>
+
+<Elevator 9>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = SE Service Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 9
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = otis4_elevidle.wav
+    CreateElevator true, 2, -3, 1
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+
+    #floor
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -4.75, -5.721, 2.25, 5.425, 0, 0, 0, 0
+
+    #ceiling
+    SetAutoSize = false, false
+    FloorOrientation = bottom
+    TextureOverride ServiceElevCeilingX, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ServiceElevCeilingX, 0.2, -4.75, -5.721, 2.25, 5.125, 10.5, 10.5, 1, 1
+    SetAutoSize = true, true
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, StainlessSteel, 0.2, 2.25, -5.721, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #left wall
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -4.75, -5.721, -4.75, 5.125, 10.5, 10.5, 0, 0, 0, 0
+	TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -4.75, 5.125, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #panels 1
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevExt, OtisSteel1, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Left Panel, OtisSteel1, 0.5, -4.75, -5.721, -4.5, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, true, true, true, true
+    AddWall Door Gap Cover, OtisSteel1, 0.2, -4.77, -5.921, -4.5, -5.921, 8.9, 8.9, -0.2, -0.2, 0, 0
+
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevExt, OtisSteel1, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Right Panel, OtisSteel1, 0.5, 0, -5.721, 2.25, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, false, false, false, true
+    TextureOverride ElevExt, OtisSteel1, ElevExt, ElevExt, ElevExt, OtisSteel1
+    AddWall Top Panel, OtisSteel1, 0.5, -4.5, -5.721, 0, -5.721, 2.5, 2.5, 8, 8, 0, 0.25
+
+    #doors 1
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, half, OtisSteel1, Black, 0.1, right, 0.51, -2.25, -5.722, 0, -5.722, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, full, OtisSteel1, Black, 0.1, right, 1.02, -4.5, -5.822, -2.25, -5.822, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, -5.722, 0
+	
+    #panels
+    SetAutoSize = false, false
+    CreatePanel Clear, 12, 5, back, 1.125, -5.421 + 0.2 + 0.001, 0.2, 0.2, 0, -0.2, 4, 1, 1
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+	AddFloorIndicator Series4Ind_, back, 1.125, -5.421 + 0.2 + 0.001, 0.5, 0.8, 5.95
+    SetAutoSize = true, true
+	
+<EndElevator>
+
+<Floors 0 to 1>
+    CallButtonElevators = 9
+    CreateCallButtons GrayElevDoorTrim, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 631, -110.05, 4, front, 0.5, 1, true, 0, 0
+	
+    #shaft doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 9, 1, half, GrayElevDoorsR, Black, 0.1, right, 0.51, -2.25, -6.122, 0, -6.122, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 9, 1, full, GrayElevDoorsL, Black, 0.1, right, 1.02, -4.5, -6.022, -2.25, -6.022, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 9, 1, -6.022, 0
+
+    #Gap Filler for Two-Speed Doors
+    #WallOrientation = left
+    #SetAutoSize = false, false
+    #DrawWalls = true, true, true, true, true, true
+    #TextureOverride GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, ElevExt, ElevExt
+    #AddShaftWall 9, ElevDoorGapFiller, ElevExt, 0.2, -6.75 - 4.75, -6.17 + 0.33, -6.75 - 4.5, -6.17 + 0.33, 10, 10, %interfloorheight% - 1, %interfloorheight% - 1, 1, 1
+
+#Door Trim
+AddTrim(1, front, true, false, GrayElevDoorTrim, 0.75, 634.75, -110, 4.5, 8, 0, 0.5)
+
+AddDirectionalIndicator 9, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 631, -110.05, 6.5, front, 0.5, 1, true, 0, 0
+<EndFloors>
+
+<Elevator 10>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = SE Freight Elevator 1
+    ServicedFloors = 0 - 1
+    AssignedShaft = 10
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+	IdleSound = silence.wav
+    CreateElevator true, 10, -2.5, 0
+	OpenSound 1 = EG881Sounds/clamshelldooropen1.wav
+	CloseSound 1 = EG881Sounds/clamshelldoorclose1b.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+    MotorStartSound = EG881Sounds/motor_start4.wav
+    MotorRunSound = EG881Sounds/motor_running4.wav
+    MotorStopSound = EG881Sounds/motor_stop4.wav
+    CarStartSound = EG881Sounds/motor_start4.wav
+    CarMoveSound = EG881Sounds/motor_running4.wav
+    CarStopSound = EG881Sounds/motor_stop4.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+	DoorTimer 1 = 20000
+	QuickClose 1 = 3000
+	NudgeTimer 1 = 120
+	SlowSpeed 1 = 0.6
+
+    #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -7.5, -6.25, 7.5, 6.25, 0, 0, 6, 6
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeilingB3, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeilingB3, 0.2, -7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 1, 1 #ceiling
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, StainlessSteel, 0.2, -7.5, 6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #front wall
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Right, StainlessSteel, 0.2, 7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #right wall
+
+    #front and left walls
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -7.5, -6.25, -7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #left wall
+
+    #panels
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ServiceElevPanelMain, 0.5, -7.5, -6.25, -7, -6.25, 10.5, 10.5, 0, 0, 1, 1 #left panel
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, 7, -6.25, 7.5, -6.25, 10.5, 10.5, 0, 0, 1, 1 #right panel
+    DrawWalls = true, true, false, false, false, true
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, -7, -6.25, 7, -6.25, 2.5, 2.5, 8, 8, 1, 1 #right panel
+    SetAutoSize = true, true
+    #doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh, Black, 0.199, up, 0.2, -7, -6.2515, 7, -6.2515, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh2, Black, 0.2, up, 0.2, -7, -6.251, 7, -6.251, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 0, -6.251
+    SetShaftDoors 1, 0.2, 0, -6.551 #shaft doors
+    WallOrientation = right
+
+  #panels
+    SetAutoSize = false, false
+    CreatePanel Clear, 12, 5, left, 7.25, -5.421 + 0.2 + 0.001, 0.2, 0.2, 0, -0.2, 4, 1, 1
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+	AddFloorIndicator Series4Ind_, left, 7.25, -5.421 + 0.2 + 0.001, 0.5, 0.8, 5.95
+
+    SetAutoSize = true, true
+	
+<EndElevator>
+
+<Elevator 11>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = SE Service Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 10
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = otis4_elevidle.wav
+    CreateElevator true, -2, -3, 1
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+<EndElevator>
+
+<Elevator 12>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = SE Service Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 10
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = otis4_elevidle.wav
+    CreateElevator true, -12, -3, 0
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+<EndElevator>
+
+<Elevators 11 to 12>
+    #floor
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -4.75, -5.721, 2.25, 5.425, 0, 0, 0, 0
+
+    #ceiling
+    SetAutoSize = false, false
+    FloorOrientation = bottom
+    TextureOverride ServiceElevCeilingX, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ServiceElevCeilingX, 0.2, -4.75, -5.721, 2.25, 5.125, 10.5, 10.5, 1, 1
+    SetAutoSize = true, true
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, StainlessSteel, 0.2, 2.25, -5.721, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #left wall
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -4.75, -5.721, -4.75, 5.125, 10.5, 10.5, 0, 0, 0, 0
+	TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -4.75, 5.125, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #panels 1
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevExt, OtisSteel1, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Left Panel, OtisSteel1, 0.5, -4.75, -5.721, -4.5, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, true, true, true, true
+    AddWall Door Gap Cover, OtisSteel1, 0.2, -4.77, -5.921, -4.5, -5.921, 8.9, 8.9, -0.2, -0.2, 0, 0
+
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevExt, OtisSteel1, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Right Panel, OtisSteel1, 0.5, 0, -5.721, 2.25, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, false, false, false, true
+    TextureOverride ElevExt, OtisSteel1, ElevExt, ElevExt, ElevExt, OtisSteel1
+    AddWall Top Panel, OtisSteel1, 0.5, -4.5, -5.721, 0, -5.721, 2.5, 2.5, 8, 8, 0, 0.25
+
+    #doors 1
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, half, OtisSteel1, Black, 0.1, right, 0.51, -2.25, -5.722, 0, -5.722, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, full, OtisSteel1, Black, 0.1, right, 1.02, -4.5, -5.822, -2.25, -5.822, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, -5.722, 0
+	
+    #panels
+    SetAutoSize = false, false
+    CreatePanel Clear, 12, 5, back, 1.125, -5.421 + 0.2 + 0.001, 0.2, 0.2, 0, -0.2, 4, 1, 1
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+	AddFloorIndicator Series4Ind_, back, 1.125, -5.421 + 0.2 + 0.001, 0.5, 0.8, 5.95
+    SetAutoSize = true, true
+	
+<EndElevators>
+
+<Floors 0 to 1>
+
+#Call Buttons
+CallButtonElevators = 10
+CreateCallButtons GrayElevDoorTrim, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 408, -110.05, 4, front, 0.5, 1, true, 0, 0
+
+#Shaft Doors
+WallOrientation = right
+DrawWalls = true, true, true, true, true, true
+TextureOverride ElevDoors6Top, ElevDoors6Top2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 10, 1, top, ElevDoors6Top, GrayElevDoorTrim, 0.2, up, 0.6, -7, -6.551, 7, -6.551, 4, 4, 0, 0, 0, 0
+TextureOverride ElevDoors6Bottom, ElevDoors6Bottom2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 10, 1, bottom, ElevDoors6Bottom, GrayElevDoorTrim, 0.2, down, 0.6, -7, -6.551, 7, -6.551, 4, 0, 0, 0, 0, 0
+FinishShaftDoor 10, 1, -6.551, 0
+
+    CallButtonElevators = 11, 12
+    CreateCallButtons GrayElevDoorTrim, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 380, -110.05, 4, front, 0.5, 1, true, 0, 0
+	
+    #shaft doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 11, 1, half, GrayElevDoorsR, Black, 0.1, right, 0.51, -2.25, -6.122, 0, -6.122, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 11, 1, full, GrayElevDoorsL, Black, 0.1, right, 1.02, -4.5, -6.022, -2.25, -6.022, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 11, 1, -6.022, 0
+	
+	AddShaftDoorComponent 12, 1, half, GrayElevDoorsR, Black, 0.1, right, 0.51, -2.25, -6.122, 0, -6.122, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 12, 1, full, GrayElevDoorsL, Black, 0.1, right, 1.02, -4.5, -6.022, -2.25, -6.022, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 12, 1, -6.022, 0
+	
+    #Gap Filler for Two-Speed Doors
+    #WallOrientation = left
+    #SetAutoSize = false, false
+    #DrawWalls = true, true, true, true, true, true
+    #TextureOverride GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, ElevExt, ElevExt
+    #AddShaftWall 11, ElevDoorGapFiller, ElevExt, 0.2, -6.75 - 4.75, -6.17 + 0.33, -6.75 - 4.5, -6.17 + 0.33, 10, 10, %interfloorheight% - 1, %interfloorheight% - 1, 1, 1
+    #AddShaftWall 12, ElevDoorGapFiller, ElevExt, 0.2, -6.75 - 4.75, -6.17 + 0.33, -6.75 - 4.5, -6.17 + 0.33, 10, 10, %interfloorheight% - 1, %interfloorheight% - 1, 1, 1
+
+#Door Trim
+AddTrim(1, front, true, false, GrayElevDoorTrim, 0.75, 385.75, -110, 4.5, 8, 0, 0.5)
+AddTrim(1, front, true, false, GrayElevDoorTrim, 0.75, 375.75, -110, 4.5, 8, 0, 0.5)
+AddTrim(1, front, true, false, GrayElevDoorTrim, 0.75, 400, -110, 14, 8, 0, 0.5)
+
+AddDirectionalIndicator 10, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 408, -110.05, 6.5, front, 0.5, 1, true, 0, 0
+AddDirectionalIndicator 11, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 381, -110.05, 6.5, front, 0.5, 1, true, 0, 0
+AddDirectionalIndicator 12, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 371, -110.05, 6.5, front, 0.5, 1, true, 0, 0
+
+<EndFloors>
+
+<Elevator 13>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = NE Service Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 11
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = otis4_elevidle.wav
+    CreateElevator true, 2, -3, 1
+	OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+	CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+	MotorStartSound = beno/gen2start.wav
+	MotorRunSound = beno/gen2move.wav
+	MotorStopSound = beno/gen2stop.wav
+	CarStartSound = beno/gen2start.wav
+	CarMoveSound = beno/gen2move.wav
+	CarStopSound = beno/gen2stop.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+    UpMessage = EG881Sounds/otisupmessage.wav
+    DownMessage = EG881Sounds/otisdownmessage.wav
+
+    #floor
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -4.75, -5.721, 2.25, 5.425, 0, 0, 0, 0
+
+    #ceiling
+    SetAutoSize = false, false
+    FloorOrientation = bottom
+    TextureOverride ServiceElevCeilingX, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ServiceElevCeilingX, 0.2, -4.75, -5.721, 2.25, 5.125, 10.5, 10.5, 1, 1
+    SetAutoSize = true, true
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, StainlessSteel, 0.2, 2.25, -5.721, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #left wall
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -4.75, -5.721, -4.75, 5.125, 10.5, 10.5, 0, 0, 0, 0
+	TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -4.75, 5.125, 2.25, 5.125, 10.5, 10.5, 0, 0, 0, 0
+
+    #panels 1
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevExt, OtisSteel1, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Left Panel, OtisSteel1, 0.5, -4.75, -5.721, -4.5, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, true, true, true, true
+    AddWall Door Gap Cover, OtisSteel1, 0.2, -4.77, -5.921, -4.5, -5.921, 8.9, 8.9, -0.2, -0.2, 0, 0
+
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevExt, OtisSteel1, OtisSteel1, OtisSteel1, ElevExt, ElevExt
+    AddWall Right Panel, OtisSteel1, 0.5, 0, -5.721, 2.25, -5.721, 10.5, 10.5, 0, 0, 0, 0
+
+    DrawWalls = true, true, false, false, false, true
+    TextureOverride ElevExt, OtisSteel1, ElevExt, ElevExt, ElevExt, OtisSteel1
+    AddWall Top Panel, OtisSteel1, 0.5, -4.5, -5.721, 0, -5.721, 2.5, 2.5, 8, 8, 0, 0.25
+
+    #doors 1
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, half, OtisSteel1, Black, 0.1, right, 0.51, -2.25, -5.722, 0, -5.722, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, full, OtisSteel1, Black, 0.1, right, 1.02, -4.5, -5.822, -2.25, -5.822, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, -5.722, 0
+	
+    #panels
+    SetAutoSize = false, false
+    CreatePanel Clear, 12, 5, back, 1.125, -5.421 + 0.2 + 0.001, 0.2, 0.2, 0, -0.2, 4, 1, 1
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+	AddFloorIndicator Series4Ind_, back, 1.125, -5.421 + 0.2 + 0.001, 0.5, 0.8, 5.95
+    SetAutoSize = true, true
+	
+<EndElevator>
+
+<Floors 0 to 1>
+    CallButtonElevators = 13
+    CreateCallButtons GrayElevDoorTrim, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 721, 89.95, 4, front, 0.5, 1, true, 0, 0
+	
+    #shaft doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 13, 1, half, GrayElevDoorsR, Black, 0.1, right, 0.51, -2.25, -6.122, 0, -6.122, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 13, 1, full, GrayElevDoorsL, Black, 0.1, right, 1.02, -4.5, -6.022, -2.25, -6.022, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 13, 1, -6.022, 0
+
+    #Gap Filler for Two-Speed Doors
+    #WallOrientation = left
+    #SetAutoSize = false, false
+    #DrawWalls = true, true, true, true, true, true
+    #TextureOverride GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, ElevExt, ElevExt
+    #AddShaftWall 13, ElevDoorGapFiller, ElevExt, 0.2, -6.75 - 4.75, -6.17 + 0.33, -6.75 - 4.5, -6.17 + 0.33, 10, 10, %interfloorheight% - 1, %interfloorheight% - 1, 1, 1
+
+#Door Trim
+AddTrim(1, front, true, false, GrayElevDoorTrim, 0.75, 724.75, 90, 4.5, 8, 0, 0.5)
+
+AddDirectionalIndicator 13, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 721, 89.95, 6.5, front, 0.5, 1, true, 0, 0
+<EndFloors>
+
+<Elevator 14>
+	Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = NE Freight Elevator 2
+    ServicedFloors = 0 - 1
+    AssignedShaft = 12
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+	IdleSound = silence.wav
+    CreateElevator true, 0, 2.5, 1
+	OpenSound 1 = EG881Sounds/clamshelldooropen1.wav
+	CloseSound 1 = EG881Sounds/clamshelldoorclose1b.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+    MotorStartSound = EG881Sounds/motor_start4.wav
+    MotorRunSound = EG881Sounds/motor_running4.wav
+    MotorStopSound = EG881Sounds/motor_stop4.wav
+    CarStartSound = EG881Sounds/motor_start4.wav
+    CarMoveSound = EG881Sounds/motor_running4.wav
+    CarStopSound = EG881Sounds/motor_stop4.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+	DoorTimer 1 = 20000
+	QuickClose 1 = 3000
+	NudgeTimer 1 = 120
+	SlowSpeed 1 = 0.6
+
+    #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -7.5, -6.25, 7.5, 6.25, 0, 0, 6, 6
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeilingB3, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeilingB3, 0.2, -7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 1, 1 #ceiling
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Right, StainlessSteel, 0.2, 7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #right wall
+
+    #front and left walls
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -7.5, -6.25, -7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #left wall
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -7.5, -6.25, 7.5, -6.25, 10.5, 10.5, 0, 0, 1, 1
+	
+    #panels
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ServiceElevPanelMain, ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ServiceElevPanelMain, 0.5, -7.5, 6.25, -7, 6.25, 10.5, 10.5, 0, 0, 1, 1 #left panel
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ServiceElevPanelMain, ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, 7, 6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #right panel
+    DrawWalls = true, true, false, false, false, true
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, -7, 6.25, 7, 6.25, 2.5, 2.5, 8, 8, 1, 1 #right panel
+    SetAutoSize = true, true
+    #doors
+    WallOrientation = left
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh, Black, 0.199, up, 0.2, -7, 6.2515, 7, 6.2515, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh2, Black, 0.2, up, 0.2, -7, 6.251, 7, 6.251, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 0, 6.251
+    SetShaftDoors 1, 0.2, 0, 6.551 #shaft doors
+    WallOrientation = right
+
+  #panels
+    SetAutoSize = false, false
+    CreatePanel Clear, 12, 5, left, 7.25, 5.421 - 0.2 - 0.001, 0.2, 0.2, 0, -0.2, 4, 1, 1
+    AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button2, ButtonLit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, EG881Sounds/otisbeep4.wav, Button1, ButtonLit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, ButtonOpen, 10, 2, open, 1, 1
+	AddControlButton 1, EG881Sounds/otiscall.wav, ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, ButtonClose, 10, 4, close, 1, 1
+
+    AddControlButton 1, ButtonAlarm, 11, 2, alarm, 1, 1
+    AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+	AddFloorIndicator Series4Ind_, left, 7.25, 5.421 - 0.2 - 0.001, 0.5, 0.8, 5.95
+
+    SetAutoSize = true, true
+	
+<EndElevator>
+
+<Floors 0 to 1>
+    CallButtonElevators = 14
+    CreateCallButtons GrayElevDoorTrim, ButtonUp, ButtonUp_Lit, ButtonDown, ButtonDown_Lit, 518, 90.05, 4, back, 0.5, 1, true, 0, 0
+
+#Shaft Doors
+WallOrientation = left
+DrawWalls = true, true, true, true, true, true
+TextureOverride ElevDoors6Top, ElevDoors6Top2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 14, 1, top, ElevDoors6Top, GrayElevDoorTrim, 0.2, up, 0.6, -7, 6.551, 7, 6.551, 4, 4, 0, 0, 0, 0
+TextureOverride ElevDoors6Bottom, ElevDoors6Bottom2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 14, 1, bottom, ElevDoors6Bottom, GrayElevDoorTrim, 0.2, down, 0.6, -7, 6.551, 7, 6.551, 4, 0, 0, 0, 0, 0
+FinishShaftDoor 14, 1, 6.551, 0
+
+#Door Trim
+AddTrim(1, back, true, false, GrayElevDoorTrim, 0.75, 510, 90, 14, 8, 0, 0.5)
+
+AddDirectionalIndicator 14, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 518, 90.05, 6.5, back, 0.5, 1, true, 0, 0
+<EndFloors>
+
+
+#Sears Elevators
+<Elevator 15>
+Name = Car 1
+Type = Local
+Speed = 6
+Acceleration = 0.67
+Deceleration = 2
+AccelJerk = 1
+DecelJerk = 1
+ServicedFloors = 0 - 2
+AssignedShaft = 14
+LevelingOpen = 0.3
+CreateElevator true, 5, -0.3, 1
+<EndElevator>
+
+<Elevator 16>
+Name = Car 2
+Type = Local
+Speed = 6
+Acceleration = 0.67
+Deceleration = 2
+AccelJerk = 1
+DecelJerk = 1
+ServicedFloors = 0 - 2
+AssignedShaft = 14
+LevelingOpen = 0.3
+CreateElevator true, -5, -0.3, 0
+<EndElevator>
+
+<Elevators 15 to 16>
+BeepSound = mt/upchime2.wav
+UpChimeSound 1 = mt/upchime2.wav
+DownChimeSound 1 = mt/downchime2.wav
+
+MotorStartSound = EG881Sounds/motor_start3.wav
+MotorRunSound = EG881Sounds/motor_running3.wav
+MotorStopSound = EG881Sounds/motor_stop3.wav
+CarStartSound = EG881Sounds/elevstart11.wav
+CarMoveSound = EG881Sounds/elevmove11.wav
+CarStopSound = EG881Sounds/elevstop11.wav
+OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+
+
+#SOUTH Facing Elevator Cab
+#Cab Floor
+FloorOrientation = top
+DrawWalls = true, true, true, true, true, true
+TextureOverride ElevExt, Impulse2_Floor, ElevExt, ElevExt, ElevExt, ElevExt
+AddFloor Floor, Impulse2_Floor, 0.2, -7/2, -7/2, 7/2, 7/2, 0, 0, false, false, 0, 0
+
+FloorOrientation = top
+DrawWalls = true, true, true, true, true, true
+TextureOverride Impulse2_Ceiling, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+AddFloor Ceiling, Impulse2_Ceiling, 0, -7/2, -7/2, 7/2, 7/2, 8.25, 8.25, false, false, 1, 1
+
+WallOrientation = Right
+TextureOverride Impulse2_BackWall, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+AddWall Back, Impulse2_BackWall, 0.2, -7/2, 7/2, 7/2, 7/2, 8.25, 8.25, 0, 0, 0, 0
+TextureOverride Impulse2_BackWall, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+AddWall Right, Impulse2_BackWall, 0.2, 7/2,  -7/2, 7/2, 7/2, 8.25, 8.25, 0, 0, 0, 0
+WallOrientation = Left
+TextureOverride ElevExt, Impulse2_BackWall, ElevExt, ElevExt, ElevExt, ElevExt
+AddWall Left, Impulse2_BackWall, 0.2,  -7/2, -7/2, -7/2,7/2, 8.25, 8.25, 0, 0, 0, 0
+
+SetAutoSize = false, false
+WallOrientation = Left
+DrawWalls = true, true, true, true, true, true
+TextureOverride ElevExt, HTVRSilverPanel, HTVRSilverPanel, HTVRSilverPanel, ElevExt, ElevExt
+AddWall LeftPanel, HTVRSilverPanel, 0.2,  -7/2, -7/2, -7/2 + 1.8, -7/2, 8.25, 8.25, 0, 0, 0, 0
+TextureOverride ElevExt, HTVRSilverPanel, HTVRSilverPanel, HTVRSilverPanel, ElevExt, ElevExt
+AddWall RightPanel, HTVRSilverPanel, 0.2, 7/2 - 1.8, -7/2, 7/2, -7/2, 8.25, 8.25, 0, 0, 0, 0
+TextureOverride ElevExt, HTVRSilverPanel, HTVRSilverPanel, HTVRSilverPanel, ElevExt, HTVRSilverPanel
+AddWall TopPanel, HTVRSilverPanel, 0.2, -7/2 + 1.8, -7/2, 7/2 - 1.8, -7/2, 0.25, 0.25, 8, 8, 0, 0
+
+#doors
+WallOrientation = right
+DrawWalls = true, true, true, true, true, true
+AddDoorComponent 1, left, SilverDoor, Black, 0.2, left, 0.9, -1.75, -3.476, 0, -3.476, 8, 0, 0, 0, 0, 0
+AddDoorComponent 1, right, SilverDoor, Black, 0.2, right, 0.9, 0, -3.476, 1.75, -3.476, 8, 0, 0, 0, 0, 0
+FinishDoors 1, 0, -3.126
+SetShaftDoors 1, 0.2, 0, -3.426 #shaft doors
+	
+#elevdoor_center(1, SilverDoor, Black, 0.2, 0, -7/2 - 0.2, 7-4, 8, front, 0.3, false)
+#elevdoor_center(1, SilverDoor, Black, 0.2, 0, -7/2 - 0.4, 7-4, 8, front, 0.3, true)
+CreatePanel MTClear, 6, 3, back,  -7/2 + 1 , -7/2 + 0.21, 0.15, 0.15, 0.3, 0.2, 4, 1, 1
+
+AddControlButton 1, MTCancelButton, 1, 3, cancel, 1, 1
+AddControl 1, switch.wav, 1, 1, 1, 1, 0, 0, MTFireSwitch, MTFireHold, MTFireHold, MTFireSwitch, MTFireHold, MTFireSwitch
+
+AddFloorButton 1, , MTButton3, MTButtonLit3, 3, 2, 2, 1, 1
+AddFloorButton 1, , MTButton2, MTButtonLit2, 4, 2, 1, 1, 1
+AddFloorButton 1, , MTButton1, MTButtonLit1, 5, 2, 0, 1, 1
+
+AddControlButton 1, MTOpenButton, 7, 1, open, 1, 1
+
+AddControlButton 1, MTAlarmButton, 8, 1, alarm, 1, 1
+AddControlButton 1, MTCloseButton, 7, 3, close, 1, 1
+
+#Floor Indicator
+AddFloorIndicator MTIndicator, back,  -7/2 + 1 , -7/2 + 0.21, 0.5, 0.25, 7
+<EndElevators>
+
+<Floors 0 to 2>
+#Buttons
+CallButtonElevators = 15, 16
+CreateCallButtons GrayElevDoorTrim, MTCallUp, MTCallUpLit, MTCallDown, MTCallDownLit, 1300, -60.05, 3.35, front, 0.5, 1, true, 0, 0
+
+#Shaft Doors
+WallOrientation = right
+DrawWalls = true, true, true, true, true, true
+AddShaftDoorComponent 15, 1, left, GrayElevDoorsL, Black, 0.2, left, 0.9, -1.75, -3.826, 0, -3.826, 8, 0, 0, 0, 0, 0
+AddShaftDoorComponent 15, 1, right, GrayElevDoorsR, Black, 0.2, right, 0.9, 0, -3.826, 1.75, -3.826, 8, 0, 0, 0, 0, 0
+FinishShaftDoor 15, 1, 0, -3.426
+
+#Shaft Doors
+WallOrientation = right
+DrawWalls = true, true, true, true, true, true
+AddShaftDoorComponent 16, 1, left, GrayElevDoorsL, Black, 0.2, left, 0.9, -1.75, -3.826, 0, -3.826, 8, 0, 0, 0, 0, 0
+AddShaftDoorComponent 16, 1, right, GrayElevDoorsR, Black, 0.2, right, 0.9, 0, -3.826, 1.75, -3.826, 8, 0, 0, 0, 0, 0
+FinishShaftDoor 16, 1, 0, -3.426
+	
+AddTrim(1, front, true, false, GrayElevDoorTrim, 0.66, 1305, -60, 3.5, 8, 0, 0.5)
+AddTrim(1, front, true, false, GrayElevDoorTrim, 0.66, 1295, -60, 3.5, 8, 0, 0.5)
+<EndFloors>
+
+
+<Elevator 17>
+	Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = Sears Freight Elevator 1
+    ServicedFloors = 0 - 2
+    AssignedShaft = 15
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    CreateElevator true, -1.5, 10, 0
+<EndElevator>
+
+<Elevator 18>
+	Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = Sears Freight Elevator 2
+    ServicedFloors = 0 - 2
+    AssignedShaft = 15
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    CreateElevator true, -1.5, -10, 2
+<EndElevator>
+
+<Elevators 17 to 18>
+	OpenSound 1 = EG881Sounds/clamshelldooropen1.wav
+	CloseSound 1 = EG881Sounds/clamshelldoorclose1b.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+	DoorTimer 1 = 20000
+	QuickClose 1 = 3000
+	NudgeTimer 1 = 120
+	SlowSpeed 1 = 0.6
+	BeepSound = mt/upchime2.wav
+	UpChimeSound 1 = mt/upchime2.wav
+	DownChimeSound 1 = mt/downchime2.wav
+	IdleSound = silence.wav
+	MotorStartSound = EG881Sounds/motor_start4.wav
+    MotorRunSound = EG881Sounds/motor_running4.wav
+    MotorStopSound = EG881Sounds/motor_stop4.wav
+    CarStartSound = EG881Sounds/motor_start4.wav
+    CarMoveSound = EG881Sounds/motor_running4.wav
+    CarStopSound = EG881Sounds/motor_stop4.wav
+
+    #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -7.5, -7.5, 7.5, 7.5, 0, 0, 6, 6
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeilingB3, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeilingB3, 0.2, -7.5, -7.5, 7.5, 7.5, 10.5, 10.5, 1, 1 #ceiling
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Right, StainlessSteel, 0.2, 7.5, -7.5, 7.5, 7.5, 10.5, 10.5, 0, 0, 1, 1 #right wall
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -7.5, 7.5, 7.5, 7.5, 10.5, 10.5, 0, 0, 1, 1
+	
+    #front and left walls
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, StainlessSteel, 0.2, -7.5, -7.5, 7.5, -7.5, 10.5, 10.5, 0, 0, 1, 1
+	
+    #panels
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ServiceElevPanelMain, ServiceElevPanelMain, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ServiceElevPanelMain, 0.5, -7.5, -7.5, -7.5, -7, 10.5, 10.5, 0, 0, 1, 1 #left panel
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ServiceElevPanelMain, ServiceElevPanelMain, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, -7.5, 7, -7.5, 7.5, 10.5, 10.5, 0, 0, 1, 1 #right panel
+    DrawWalls = true, true, false, false, false, true
+    AddWall Top Panel, ServiceElevPanelMain, 0.5, -7.5, -7, -7.5, 7, 2.5, 2.5, 8, 8, 1, 1 #right panel
+    SetAutoSize = true, true
+    #doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh, Black, 0.199, up, 0.2, -6.2515 - 0.75, -7.5, -6.2515 - 0.75, 7, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh2, Black, 0.2, up, 0.2, -6.251 - 0.75, -7.5, -6.251 - 0.75, 7.5, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, -7.301, 0
+    SetShaftDoors 1, 0.2, -7.301, 0 #shaft doors
+    WallOrientation = right
+
+#panels
+SetAutoSize = false, false
+CreatePanel MTClear, 6, 3, back, -6.5, -7.23, 0.15, 0.15, 0.3, 0.2, 4, 1, 1
+AddControlButton 1, MTCancelButton, 1, 3, cancel, 1, 1
+AddControl 1, switch.wav, 1, 1, 1, 1, 0, 0, MTFireSwitch, MTFireHold, MTFireHold, MTFireSwitch, MTFireHold, MTFireSwitch
+
+AddFloorButton 1, , MTButton3, MTButtonLit3, 3, 2, 2, 1, 1
+AddFloorButton 1, , MTButton2, MTButtonLit2, 4, 2, 1, 1, 1
+AddFloorButton 1, , MTButton1, MTButtonLit1, 5, 2, 0, 1, 1
+
+AddControlButton 1, MTOpenButton, 7, 1, open, 1, 1
+
+AddControlButton 1, MTAlarmButton, 8, 1, alarm, 1, 1
+AddControlButton 1, MTCloseButton, 7, 3, close, 1, 1
+
+
+#Floor Indicator
+AddFloorIndicator MTIndicator, back, -6.5, -7.23, 0.5, 0.25, 7
+
+SetAutoSize = true, true
+<EndElevators>
+
+<Floors 0 to 2>
+CallButtonElevators = 17, 18
+CreateCallButtons GrayElevDoorTrim, MTCallUp, MTCallUpLit, MTCallDown, MTCallDownLit, 1539.95, 110, 3.35, left, 0.5, 1, true, 0, 0
+
+#Shaft Doors
+WallOrientation = left
+DrawWalls = true, true, true, true, true, true
+TextureOverride ElevDoors6Top, ElevDoors6Top2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 17, 1, top, ElevDoors6Top, GrayElevDoorTrim, 0.2, up, 0.6, -7.8, -7, -7.8, 7, 4, 4, 0, 0, 0, 0
+TextureOverride ElevDoors6Bottom, ElevDoors6Bottom2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 17, 1, bottom, ElevDoors6Bottom, GrayElevDoorTrim, 0.2, down, 0.6, -7.8, -7, -7.8, 7, 4, 0, 0, 0, 0, 0
+FinishShaftDoor 17, 1, -7.8, 0
+
+TextureOverride ElevDoors6Top, ElevDoors6Top2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 18, 1, top, ElevDoors6Top, GrayElevDoorTrim, 0.2, up, 0.6, -7.8, -7, -7.8, 7, 4, 4, 0, 0, 0, 0
+TextureOverride ElevDoors6Bottom, ElevDoors6Bottom2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 18, 1, bottom, ElevDoors6Bottom, GrayElevDoorTrim, 0.2, down, 0.6, -7.8, -7, -7.8, 7, 4, 0, 0, 0, 0, 0
+FinishShaftDoor 18, 1, -7.8, 0
+
+#Door Trim
+AddTrim(1, left, true, false, GrayElevDoorTrim, 0.67, 1540, 120, 14, 8, 0, 0.5)
+AddTrim(1, left, true, false, GrayElevDoorTrim, 0.67, 1540, 100, 14, 8, 0, 0.5)
+
+#AddDirectionalIndicator 17, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 518, 90.05, 6.5, back, 0.5, 1, true, 0, 0
+#AddDirectionalIndicator 18, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 518, 90.05, 6.5, back, 0.5, 1, true, 0, 0
+
+<EndFloors>
+
+<Elevator 19>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.2
+    Deceleration = 0.2
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = Saks Fifth Avenue Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 16
+    LevelingOffset = 0
+    LevelingOpen = 0
+    CreateElevator true, 0.33, 0, 1
+
+
+ #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ElevFloor, 0.2, -3.75, -3.75, 3.75, 3.75, 0, 0, 3, 3
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeiling2, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeiling2, 0.2, -3.75, -3.75, 3.75, 3.75, 8.25, 8.25, 1, 1
+
+    #front and left walls
+    WallOrientation = left
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride ElevExt, ElevWoodWallSide, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, ElevWoodWallSide, 0.2, -3.75, -3.75, 3.75, -3.75, 8.25, 8.25, 0, 0, 1, 1
+
+    #back and right walls
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride ElevWoodWallSide, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, ElevWoodWallSide, 0.2, -3.75, 3.75, 3.75, 3.75, 8.25, 8.25, 0, 0, 1, 1
+	TextureOverride ElevExt, ElevWoodWallBack, ElevExt, ElevExt, ElevExt, ElevExt
+	AddWall Back, ElevWoodWallBack, 0.2, -3.75, -3.75, -3.75, 3.75, 8.25, 8.25, 0, 0, 1, 1
+
+    #back panel
+    SetAutoSize = false, false
+    WallOrientation = right
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevPanelMain, ElevExt, ElevPanelMain, ElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ElevPanelMain, 0.2, 3.75, -3.75, 3.75, -1.75, 8.25, 8.25, 0, 0, 1, 1
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevPanelMain, ElevExt, ElevPanelMain, ElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ElevPanelMain, 0.2, 3.75, 1.75, 3.75, 3.75, 8.25, 8.25, 0, 0, 1, 1
+	#AddWall Directory, EastDirectory, 0, 3.25, 2.9 + 1.45, -2.25, 2.9 + 1.45, 1.2, 1.2, 4.5, 4.5, 1, 1
+    DrawWalls = true, true, true, false, false, true
+    TextureOverride ElevPanelMain, ElevExt, ElevPanelMain, ElevPanelMain, ElevExt, ElevPanelMain
+    AddWall Top Panel, ElevPanelMain, 0.2, 3.75, -1.75, 3.75, 1.75, 0.25, 0.25, 8, 8, 1, 0.125
+    SetAutoSize = true, true
+
+    WallOrientation = left
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, left, ElevDoors2L, Black, 0.2, left, 0.9, 3.75, -1.75, 3.75, 0, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, right, ElevDoors2R, Black, 0.2, right, 0.9, 3.75, 0, 3.75, 1.75, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 3.75, 0
+    SetShaftDoors 1, 0.2, 4, 0 #shaft doors
+
+    #panel
+    CreatePanel ElevPanel, 12, 5, left, 3.75 - 0.2 - 0.02, -1.75 - 1 + 0.1, 0.25, 0.15, 0.3, -0.2, 4, 0, 0
+
+    #AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    #AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, , KSS2202, KSS220Lit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, , KSS2201, KSS220Lit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, KSS220Open, 10, 2, open, 1, 1
+	#AddControlButton 1, , ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, KSS220Close, 10, 4, close, 1, 1
+
+    AddControlButton 1, KSS220Alarm, 11, 2, alarm, 1, 1
+    #AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+    AddFloorIndicator KSS220Ind, left, 3.75 - 0.2 - 0.02, -1.75 - 1 + 0.1, 0.35, 0.25, 7
+    SetAutoSize = true, true
+<EndElevator>
+
+<Floors 0 to 1>
+    CallButtonElevators =  19
+	CreateCallButtons OtisElevDoorTrim, KS220Up, KS220UpLit, KS220Dn, KS220DnLit, 950.05, -302, 4, right, 0.5, 1, true, 0, 0
+
+ #Shaft Doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 19, 1, left, StainlessSteelDoorL, Black, 0.2, left, 0.9, 4, -1.75, 4, 0, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 19, 1, right, StainlessSteelDoorR, Black, 0.2, right, 0.9, 4, 0, 4, 1.75, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 19, 1, 4, 0
+
+#Door Trim
+AddTrim(1, right, true, false, OtisElevDoorTrim, 0.66, 950, -305, 3.5, 8, 0, 0.5)
+
+AddDirectionalIndicator 19, false, true, true, DiamondDIndSingle, DiamondDIndSingle, DiamondDIndSingleUp, DiamondDIndSingle, DiamondDIndSingleDown, 950.05, -302, 6.5, right, 1.2, 1, false, 0, 0
+
+<EndFloors>
+
+<Elevator 20>
+	Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = Saks Fifth Avenue Freight Elevator
+    ServicedFloors = 0 - 1
+    AssignedShaft = 17
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+	IdleSound = silence.wav
+    CreateElevator true, 0, -2.5, 0
+	OpenSound 1 = EG881Sounds/clamshelldooropen1.wav
+	CloseSound 1 = EG881Sounds/clamshelldoorclose1b.wav
+	DoorTimer 1 = 20000
+	QuickClose 1 = 3000
+	NudgeTimer 1 = 120
+	SlowSpeed 1 = 0.6
+    MotorStartSound = EG881Sounds/motor_start4.wav
+    MotorRunSound = EG881Sounds/motor_running4.wav
+    MotorStopSound = EG881Sounds/motor_stop4.wav
+    CarStartSound = EG881Sounds/motor_start4.wav
+    CarMoveSound = EG881Sounds/motor_running4.wav
+    CarStopSound = EG881Sounds/motor_stop4.wav
+	
+    #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -7.5, -6.25, 7.5, 6.25, 0, 0, 6, 6
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeilingB3, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeilingB3, 0.2, -7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 1, 1 #ceiling
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Front, StainlessSteel, 0.2, -7.5, 6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #front wall
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Right, StainlessSteel, 0.2, 7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #right wall
+
+    #front and left walls
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -7.5, -6.25, -7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #left wall
+
+    #panels
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ServiceElevPanelMain, 0.5, -7.5, -6.25, -7, -6.25, 10.5, 10.5, 0, 0, 1, 1 #left panel
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, 7, -6.25, 7.5, -6.25, 10.5, 10.5, 0, 0, 1, 1 #right panel
+    DrawWalls = true, true, false, false, false, true
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, -7, -6.25, 7, -6.25, 2.5, 2.5, 8, 8, 1, 1 #right panel
+    SetAutoSize = true, true
+    #doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh, Black, 0.199, up, 0.2, -7, -6.2515, 7, -6.2515, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh2, Black, 0.2, up, 0.2, -7, -6.251, 7, -6.251, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 0, -6.251
+    SetShaftDoors 1, 0.2, 0, -6.551 #shaft doors
+    WallOrientation = right
+
+	#panel
+    CreatePanel ElevPanel, 12, 5, left, 7.26, -5.421 + 0.2 + 0.001, 0.25, 0.15, 0.3, -0.2, 4, 0, 0
+
+    #AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, FiremanSwitch, FiremanSwitchHold, FiremanSwitchFireService
+    #AddControlButton 1, ButtonCancel, 2, 4, cancel, 1, 1
+
+    AddFloorButton 1, , KSS2202, KSS220Lit2, 7, 3, 1, 1, 1
+    AddFloorButton 1, , KSS2201, KSS220Lit1, 8, 3, 0, 1, 1
+
+    AddControlButton 1, KSS220Open, 10, 2, open, 1, 1
+	#AddControlButton 1, , ButtonCall, ButtonCall, 10, 3, off, 1, 1
+    AddControlButton 1, KSS220Close, 10, 4, close, 1, 1
+
+    AddControlButton 1, KSS220Alarm, 11, 2, alarm, 1, 1
+    #AddControl 1, switch.wav, 11, 4, 1, 1, 0, 0, Run, Stop, ButtonStopRun, ButtonStopStop
+
+    #Floor Indicator
+    AddFloorIndicator KSS220Ind, left, 7.26, -5.421 + 0.2 + 0.001, 0.35, 0.25, 7
+    SetAutoSize = true, true
+	
+	
+<EndElevator>
+
+<Floors 0 to 1>
+
+#Call Buttons
+CallButtonElevators = 20
+CreateCallButtons GrayElevDoorTrim, KS220Up, KS220UpLit, KS220Dn, KS220DnLit, 768, -330.05, 4, front, 0.5, 1, true, 0, 0
+
+#Shaft Doors
+WallOrientation = right
+DrawWalls = true, true, true, true, true, true
+TextureOverride ElevDoors6Top, ElevDoors6Top2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 20, 1, top, ElevDoors6Top, GrayElevDoorTrim, 0.2, up, 0.6, -7, -6.551, 7, -6.551, 4, 4, 0, 0, 0, 0
+TextureOverride ElevDoors6Bottom, ElevDoors6Bottom2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 20, 1, bottom, ElevDoors6Bottom, GrayElevDoorTrim, 0.2, down, 0.6, -7, -6.551, 7, -6.551, 4, 0, 0, 0, 0, 0
+FinishShaftDoor 20, 1, -6.551, 0
+
+#Door Trim
+AddTrim(1, front, true, false, GrayElevDoorTrim, 0.75, 760, -330, 14, 8, 0, 0.5)
+
+#AddDirectionalIndicator 20, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 768, -330.05, 6.5, front, 0.5, 1, true, 0, 0
+<EndFloors>
+
+#Dillards Elevators
+<Elevator 21>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+    ServicedFloors = -1 - 2
+    AssignedShaft = 18
+    IdleSound = EG881_ThyssenKrupp/TK_fan1.wav
+    CreateElevator true, -5, -0.718, 1
+<EndElevator>
+
+<Elevator 22>
+    Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+    ServicedFloors = -1 - 2
+    AssignedShaft = 18
+    LevelingOffset = 0
+    CreateElevator true, 5, -0.718, 0
+<EndElevator>
+
+<Elevators 21 to 22>
+    BeepSound = BuzzCollection/Buzz12.wav
+    IdleSound = EG881_ThyssenKrupp/TK_fan1.wav
+    OpenSound 1 = Impulse/Sounds/doveropen.wav
+    CloseSound 1 = Impulse/Sounds/doverclose.wav
+    UpChimeSound 1 = EG881Sounds/impulseup1.wav
+    DownChimeSound 1 = EG881Sounds/impulsedown1.wav
+    CarStartSound = EG881Sounds/elevstart11.wav
+    CarMoveSound = EG881Sounds/elevmove11.wav
+    CarStopSound = EG881Sounds/elevstop11.wav
+    AlarmSoundStop = EG881Sounds/doveralarmbellstop.wav
+    AlarmSound = EG881Sounds/doveralarmbell.wav
+
+    #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ElevInt1_FloorX, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ElevInt1_FloorX, 0.2, -3.75, -3.125, 3.75, 3.125, 0, 0, 1, 1
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevInt1_Ceiling, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevInt1_Ceiling, 0.2, -3.75, -3.125, 3.75, 3.125, 8.25 + 2, 8.25 + 2, 4, 3
+
+    #front and left walls
+    WallOrientation = left
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride SilverGlassFrame, SilverGlassFrame, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, SilverGlassFrame, 0.2, -3.75, 3.125, 3.75, 3.125, 8.25 + 2, 8.25 + 2, 0, 0, 1, 1
+    TextureOverride ElevExt, ElevInt1_SideWall, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, ElevInt1_SideWall, 0.2, -3.75, -3.125, -3.75, 3.125, 8.25 + 2, 8.25 + 2, 0, 0, 1, 1
+
+    #right wall
+    WallOrientation = right
+    TextureOverride ElevInt1_SideWall, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Right, ElevInt1_SideWall, 0.2, 3.75, -3.125, 3.75, 3.125, 8.25 + 2, 8.25 + 2, 0, 0, 1, 1
+
+    #panels
+    SetAutoSize = false, false
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ElevExt, Impulse_StainlessSteel, Impulse_StainlessSteel, Impulse_StainlessSteel, ElevExt, ElevExt
+    AddWall Left Panel, Impulse_StainlessSteel, 0.2, -3.75, -3.125, -1.75, -3.125, 8.25 + 2, 8.25 + 2, 0, 0, 1, 1
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ElevExt, Impulse_StainlessSteel, Impulse_StainlessSteel, Impulse_StainlessSteel, ElevExt, ElevExt
+    AddWall Right Panel, Impulse_StainlessSteel, 0.2, 1.75, -3.125, 3.75, -3.125, 8.25 + 2, 8.25 + 2, 0, 0, 1, 1
+    DrawWalls = true, true, true, false, false, true
+    TextureOverride ElevExt, Impulse_StainlessSteel, Impulse_StainlessSteel, Impulse_StainlessSteel, ElevExt, Impulse_StainlessSteel
+    AddWall Top Panel, Impulse_StainlessSteel, 0.2, -1.75, -3.125, 1.75, -3.125, 0.25 + 2, 0.25 + 2, 8, 8, 1, 0.1995
+    SetAutoSize = true, true
+
+    #doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, left, SilverElevDoorsL, Black, 0.2, left, 0.9, -1.75, -3.126, 0, -3.126, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, right, SilverElevDoorsR, Black, 0.2, right, 0.9, 0, -3.126, 1.75, -3.126, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 0, -3.126
+    SetShaftDoors 1, 0.2, 0, -3.426 #shaft doors
+
+    #floor signs
+    #AddFloorSigns true, front, -3.426 - 0.2 - 0.33, 3.5 / 2 - 0.01, 0.5, 0.42, 5.5
+    #AddFloorSigns true, back, -3.426 - 0.2 - 0.33, -3.5 / 2 + 0.01, 0.5, 0.42, 5.5
+
+	#Rope
+    RopePosition = 0, 10.5, 0
+    RopeTexture = Ropes
+
+    #Counterweight
+    CreateCounterweight CounterweightFrame, Counterweight, -3.535 - 0.5, 0, 0.4, 6, 2, 0.5
+
+    #Rails
+    #AddRails Rails, RailsEdge, 0, 0, true, 3.75 + 0.5, 0.1
+    AddRails Rails, RailsEdge, -3.225 - 0.6, 0, true, 1 + 0.06, 0.1
+	AddRails Rails, RailsEdge, 3.225 + 0.6, 0, true, 1 + 0.06, 0.1
+
+    #panel
+    CreatePanel Impulse_PanelSilver, 4, 4, back, -1.75 - 1 + 0.1, -3.125 + 0.2 + 0.001,  0.2, 0.2, 0, 0, 4, 1, 4
+
+    AddControlButton 1, Impulse_ButtonCancel, 1, 1, cancel, 1, 1
+    AddControl 1, switch.wav, 1, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, Impulse_FiremanSwitch, Impulse_FiremanSwitchHold, Impulse_FiremanSwitchFireService
+    AddControl 1, , 1, 3, 1, 1, 0, 0, Off, Off, Impulse_FireInfo1, Impulse_FireInfo1
+    AddControl 1, , 1, 4, 1, 1, 0, 0, Off, Off, Impulse_FireInfo2, Impulse_FireInfo2
+
+	AddFloorButton 1, EG881Sounds/impulsebutton2.wav, Impulse_Button3, Impulse_ButtonLit3, 2, 4, 2, 1, 1
+    AddFloorButton 1, EG881Sounds/impulsebutton2.wav, Impulse_Button2, Impulse_ButtonLit2, 2, 3, 1, 1, 1
+	AddFloorButton 1, EG881Sounds/impulsebutton2.wav, Impulse_Button1, Impulse_ButtonLit1, 2, 2, 0, 1, 1
+	AddFloorButton 1, EG881Sounds/impulsebutton2.wav, Impulse_ButtonLL, Impulse_ButtonLitLL, 2, 1, -1, 1, 1
+
+	AddControlButton 1, Impulse_ButtonOpen, 3, 1, open, 1, 1
+    AddControl 1, switch.wav, 3, 2, 1, 1, 0, 0, Run, Stop, Impulse_ButtonStopRun, Impulse_ButtonStopStop
+    AddControlButton 1, Impulse_ButtonAlarm, 3, 3, alarm, 1, 1
+    AddControlButton 1, Impulse_ButtonClose, 3, 4, close, 1, 1
+	AddControlButton 1, PhoneInd1, 4, 1, off, 1, 1
+	AddControlButton 1, PhoneInd2, 4, 2, off, 1, 1
+	AddControlButton 1, Call_Button1, 4, 3, alarm, 1, 1
+	AddControlButton 1, Call_Button2, 4, 4, off, 1, 1
+
+    #Floor Indicator
+    AddFloorIndicator Dover3500_, back, -1.75 - 1 + 0.1, -3.125 + 0.2 + 0.02, 0.8, 0.7, 6
+	AddFloorIndicator ind_display, back, -1.75 - 1 + 0.2, -3.125 + 0.2 + 0.03, 0.3, 0.2, 6.45
+	SetAutoSize = true, true
+<EndElevators>
+
+<Floors -1 to 2>
+    CallButtonElevators = 21, 22
+    CreateCallButtons OtisElevDoorTrim, Impulse_ButtonUp, Impulse_ButtonUp_Lit, Impulse_ButtonDown, Impulse_ButtonDown_Lit, 850, 198.95, 4, front, 0.5, 1, true, 1, 1
+
+	#Shaft Doors
+    WallOrientation = right
+    DrawWalls = true, true, true, true, true, true
+    AddShaftDoorComponent 21, 1, left, StainlessSteelDoorL, Black, 0.2, left, 0.9, -1.75, -3.426, 0, -3.426, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 21, 1, right, StainlessSteelDoorR, Black, 0.2, right, 0.9, 0, -3.426, 1.75, -3.426, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 21, 1, 0, 3.426
+    AddShaftDoorComponent 22, 1, left, StainlessSteelDoorL, Black, 0.2, left, 0.9, -1.75, -3.426, 0, -3.426, 8, 0, 0, 0, 0, 0
+    AddShaftDoorComponent 22, 1, right, StainlessSteelDoorR, Black, 0.2, right, 0.9, 0, -3.426, 1.75, -3.426, 8, 0, 0, 0, 0, 0
+    FinishShaftDoor 22, 1, 0, 3.426
+
+#Door Trim
+AddTrim(1, front, true, false, OtisElevDoorTrim, 0.66, 845, 200, 3.5, 8, 0, 0.5)
+AddTrim(1, front, true, false, OtisElevDoorTrim, 0.66, 855, 200, 3.5, 8, 0, 0.5)
+
+<EndFloors>
+
+<Elevator 23>
+	Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = Dillards Freight Elevator 1
+    ServicedFloors = -1 - 2
+    AssignedShaft = 19
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = elevidle.wav
+    CreateElevator true, 10, 2.5, 1
+<EndElevator>
+
+<Elevator 24>
+	Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = Dillards Freight Elevator 1
+    ServicedFloors = -1 - 2
+    AssignedShaft = 19
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep4.wav
+    IdleSound = elevidle.wav
+    CreateElevator true, -10, 2.5, 0
+<EndElevator>
+
+<Elevators 23 to 24>
+    OpenSound 1 = EG881Sounds/clamshelldooropen1.wav
+    CloseSound 1 = EG881Sounds/clamshelldoorclose1.wav
+    UpChimeSound 1 = EG881Sounds/impulseup1.wav
+    DownChimeSound 1 = EG881Sounds/impulsedown1.wav
+    MotorStartSound = EG881Sounds/motor_start4.wav
+    MotorRunSound = EG881Sounds/motor_running4.wav
+    MotorStopSound = EG881Sounds/motor_stop4.wav
+    CarStartSound = EG881Sounds/motor_start4.wav
+    CarMoveSound = EG881Sounds/motor_running4.wav
+    CarStopSound = EG881Sounds/motor_stop4.wav
+	DoorTimer 1 = 120000
+	BeepSound = S3/lowbuzz.wav
+
+    #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -7.5, -6.25, 7.5, 6.25, 0, 0, 6, 6
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeilingB3, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeilingB3, 0.2, -7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 1, 1 #ceiling
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Right, StainlessSteel, 0.2, 7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #right wall
+
+    #front and left walls
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -7.5, -6.25, -7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #left wall
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -7.5, -6.25, 7.5, -6.25, 10.5, 10.5, 0, 0, 1, 1
+	
+    #panels
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ServiceElevPanelMain, ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ServiceElevPanelMain, 0.5, -7.5, 6.25, -7, 6.25, 10.5, 10.5, 0, 0, 1, 1 #left panel
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ServiceElevPanelMain, ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, 7, 6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #right panel
+    DrawWalls = true, true, false, false, false, true
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, -7, 6.25, 7, 6.25, 2.5, 2.5, 8, 8, 1, 1 #right panel
+    SetAutoSize = true, true
+    #doors
+    WallOrientation = left
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh, Black, 0.199, up, 0.2, -7, 6.2515, 7, 6.2515, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh2, Black, 0.2, up, 0.2, -7, 6.251, 7, 6.251, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 0, 6.251
+    SetShaftDoors 1, 0.2, 0, 6.551 #shaft doors
+    WallOrientation = right
+
+	CreatePanel StainlessSteel, 8, 2, left, 7.25, 5.421 - 0.2 - 0.001, 0.2, 0.2, 0.2, 0.2, 4, 1, 1
+
+	AddControlButton 1, Impulse_ButtonCancel, 1, 1, cancel, 1, 1
+    AddControl 1, switch.wav, 1, 2, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, Impulse_FiremanSwitch, Impulse_FiremanSwitchHold, Impulse_FiremanSwitchFireService
+
+	AddControl 1, switch.wav, 2, 2, 1, 1, 0, 0, Run, Stop, Impulse_ButtonStopRun, Impulse_ButtonStopStop
+	AddControlButton 1, Impulse_DoorStopBlack, 2, 1, StopDoors, 1, 1
+
+	AddFloorButton 1, EG881Sounds/impulsebutton2.wav, Impulse_Button3, Impulse_ButtonLit3, 3, 2, 2, 1, 1
+	AddFloorButton 1, EG881Sounds/impulsebutton2.wav, Impulse_Button2, Impulse_ButtonLit2, 3, 1, 1, 1, 1
+
+	AddFloorButton 1, EG881Sounds/impulsebutton2.wav, Impulse_Button1, Impulse_ButtonLit1, 4, 2, 0, 1, 1
+	AddFloorButton 1, EG881Sounds/impulsebutton2.wav, Impulse_ButtonLL, Impulse_ButtonLitLL, 4, 1, -1, 1, 1
+	
+	AddControlButton 1, Impulse_ButtonOpenF, 5, 1, open1, 1, 1
+
+	AddControlButton 1, Impulse_ButtonCloseF, 5, 2, close1, 1, 1
+
+    AddControlButton 1, Impulse_ButtonAlarm, 6, 1, alarm, 1, 1
+	AddControl 1, switch.wav, 6, 2, 1, 1, 0, 0, Run, Stop, Impulse_ButtonStopRun2, Impulse_ButtonStopStop2
+
+	AddControlButton 1, PhoneInd2, 7, 1, off, 1, 1
+	AddControlButton 1, Call_Button1, 7, 2, alarm, 1, 1
+
+	AddControlButton 1, Impulse_ButtonUp, 8, 1, up, 1, 1
+	AddControlButton 1, Impulse_ButtonDown, 8, 2, down, 1, 1
+	
+    #Floor Indicator
+    AddFloorIndicator Ind4_, left, 7.25, 5.421 - 0.2 - 0.001, 0.35, 0.25, 7
+    SetAutoSize = true, true
+	
+<EndElevators>
+
+<Floors -1 to 2>
+CallButtonElevators = 23, 24
+CreateCallButtons GrayElevDoorTrim, Impulse_ButtonUp, Impulse_ButtonUp_Lit, Impulse_ButtonDown, Impulse_ButtonDown_Lit, 790, 111.05, 4, back, 0.5, 1, true, 0, 0
+
+#Shaft Doors
+WallOrientation = left
+DrawWalls = true, true, true, true, true, true
+TextureOverride ElevDoors6Top, ElevDoors6Top2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 23, 1, top, ElevDoors6Top, GrayElevDoorTrim, 0.2, up, 0.6, -7, 6.551, 7, 6.551, 4, 4, 0, 0, 0, 0
+TextureOverride ElevDoors6Bottom, ElevDoors6Bottom2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 23, 1, bottom, ElevDoors6Bottom, GrayElevDoorTrim, 0.2, down, 0.6, -7, 6.551, 7, 6.551, 4, 0, 0, 0, 0, 0
+FinishShaftDoor 23, 1, 6.551, 0
+
+TextureOverride ElevDoors6Top, ElevDoors6Top2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 24, 1, top, ElevDoors6Top, GrayElevDoorTrim, 0.2, up, 0.6, -7, 6.551, 7, 6.551, 4, 4, 0, 0, 0, 0
+TextureOverride ElevDoors6Bottom, ElevDoors6Bottom2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 24, 1, bottom, ElevDoors6Bottom, GrayElevDoorTrim, 0.2, down, 0.6, -7, 6.551, 7, 6.551, 4, 0, 0, 0, 0, 0
+FinishShaftDoor 24, 1, 6.551, 0
+
+#Door Trim
+AddTrim(1, back, true, false, GrayElevDoorTrim, 0.75, 800, 110, 14, 8, 0, 0.5)
+AddTrim(1, back, true, false, GrayElevDoorTrim, 0.75, 780, 110, 14, 8, 0, 0.5)
+
+#AddDirectionalIndicator 23, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 1158, 90.05, 6.5, back, 0.5, 1, true, 0, 0
+#AddDirectionalIndicator 24, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 1158, 90.05, 6.5, back, 0.5, 1, true, 0, 0
+
+<EndFloors>
+
+<Elevator 25>
+Name = Neiman Marcus Elevator
+Type = Local
+Speed = 3
+Acceleration = 0.75
+Deceleration = 0.75
+AssignedShaft = 20
+ServicedFloors = 0 - 2
+CreateElevator true, 0.000, 1.05, 1
+LevelingOpen = 0.001
+IdleSound = S3/Palace_sounds/fan.wav
+OpenSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisopen1.wav
+CloseSound 1 = EG881Sounds2/Elevators/Otis/EG881_otisclose1.wav
+BeepSound = EG881Sounds/otisbeep2.wav
+UpChimeSound 1 = otis4_Series1_chimeup.wav
+DownChimeSound 1 = otis4_Series1_chimedown.wav
+MotorStartSound = none.wav
+MotorRunSound = none.wav
+MotorStopSound = none.wav
+OpenSpeed 1 = 2
+CarStartSound = EG881Sounds/otislowrise_start.wav
+CarMoveSound = EG881Sounds/otislowrise_move.wav
+CarStopSound = EG881Sounds/otislowrise_stop.wav
+
+ #floor
+    FloorOrientation = top
+    SetAutoSize = false, false
+    DrawWalls = true, false, true, true, true, true
+    AddFloor Floor, ElevExt, (1/12), -(41/12), -(34.5/12), (41/12), (34.5/12), 0, 0, 1, 1
+    DrawWalls = false, true, false, false, false, false
+    AddFloor Floor, ElevFloor, (1/12), -(41/12), -(34.5/12), (41/12), (34.5/12), 0, 0, 3, 3
+
+    #ceiling
+    FloorOrientation = bottom
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevCeiling2, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeiling2, (1/12), -(41/12), -(34.5/12), (41/12), (34.5/12), 8.5, 8.5, true, true, 1, 1 #ceiling
+
+    #back and left walls
+    WallOrientation = left
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride ElevExt, ElevWeaveWallSide, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, ElevWeaveWallSide, (1/12), -(41/12), -(34.5/12), -(41/12), (34.5/12), 8.5, 8.5, 0, 0, 1, 1 #left wall
+    TextureOverride SilverGlassFrame, SilverGlassFrame, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, SilverGlassFrame, (1/12), -(41/12), -(34.5/12), (41/12), -(34.5/12), 8.5, 8.5, 0, 0, 1, 1 #front wall
+	
+    #right wall
+    WallOrientation = right
+    TextureOverride ElevWeaveWallSide, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Right, ElevWeaveWallSide, (1/12), (41/12), -(34.5/12), (41/12), (34.5/12), 8.5, 8.5, 0, 0, 1, 1 #right wall
+
+    #panels
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride S1_SilverPanel, ElevExt, S1_SilverPanel, S1_SilverPanel, ElevExt, ElevExt
+    AddWall Left Panel, S1_SilverPanel, (3/12), -(41/12), (34.5/12), -1.75, (34.5/12), 8.5, 8.5, 0, 0, 1, 1 #left panel
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride S1_SilverPanel, ElevExt, S1_SilverPanel, S1_SilverPanel, ElevExt, ElevExt
+    AddWall Right Panel, S1_SilverPanel, (3/12), 1.75, (34.5/12), (41/12), (34.5/12), 8.5, 8.5, 0, 0, 1, 1 #right panel
+    DrawWalls = true, true, false, true, false, true
+    TextureOverride S1_SilverPanel, ElevExt, S1_SilverPanel, S1_SilverPanel, S1_SilverPanel, S1_SilverPanel
+    AddWall Top Panel, S1_SilverPanel, (3/12), -1.75, (34.5/12), 1.75, (34.5/12), 0.5, 0.5, 8, 8, 1, 0.111 #top panel
+    SetAutoSize = true, true
+
+	#Rope
+    RopePosition = 0, 10.5, 0
+    RopeTexture = Ropes
+
+    #Counterweight
+    CreateCounterweight CounterweightFrame, Counterweight, -3.535 - 0.5, 0, 0.4, 6, 2, 0.5
+
+    #Rails
+    #AddRails Rails, RailsEdge, 0, 0, true, 3.75 + 0.5, 0.1
+    AddRails Rails, RailsEdge, -3.225 - 0.6, 0, true, 1 + 0.06, 0.1
+	AddRails Rails, RailsEdge, 3.225 + 0.6, 0, true, 1 + 0.06, 0.1
+
+#door track
+FloorOrientation = top
+DrawWalls = false, true, false, false, false, false
+AddFloor DoorTrack, ElevDoorTrackZ, 0.2, -1.75, 2.85, 1.75, 3.2, 0.001, 0.001, 1, -1
+#doors
+WallOrientation = right
+DrawWalls = true, true, true, true, true, true
+AddDoorComponent 1, left, SilverElevDoorsL, Black, 1/6, left, 0.9, -1.75, (34.5/12) + 0.4, 0, (34.5/12) + 0.4, 8, 0, 0, 0, 0, 0
+AddDoorComponent 1, right, SilverElevDoorsL, Black, 1/6, right, 0.9, 0, (34.5/12) + 0.4, 1.75, (34.5/12) + 0.4, 8, 0, 0, 0, 0, 0
+FinishDoors 1, 0, (34.5/12) + 0.4
+SetShaftDoors 1, 0.2, 0, (39.5/12) + 0.5 #shaft doors
+	
+#Control Panel
+#Panel
+WallOrientation = right
+DrawWalls = true, true, true, true, true, true
+TextureOverride S1_SilverFloorPanel, Black, Black, Black, Black, Black
+AddWall ControlPanel, S1_SilverFloorPanel, 0.5, (30.5/12) + (7/12), 3.25, (30.5/12) - (7/12), 3.25, 52/12, 52/12, 29/12, 29/12, 1, 1 #top panel
+
+#Fire Service Instructions
+DrawWalls = true, false, false, false, false, false
+AddWall Top Panel, S1_FireSign, 0.5, (30.5/12) + (3/12), 3.2, (30.5/12) - (3/12), 3.2, 5.5/12, 5.5/12, 4.5, 4.5, 1, 1 #top panel        
+
+FloorOrientation = top
+DrawWalls = false, true, false, false, false, false
+
+#Bottom Control Buttons
+CreatePanel Clear, 2, 3, front, (30.5/12), (31.5/12) + (1/12) + 0.01, 3/12, 1.5/12, 1.25/12, 0, 32/12, 0, 0
+AddControlButton 1, S1_ButtonOpen, 1, 1, open, 1, 1
+AddButton 1, , S1_PhoneLight, S1_PhoneLight, 1, 2, Off, 1, 1
+AddControlButton 1, S1_ButtonClose, 1, 3, close, 1, 1
+AddControlButton 1, S1_ButtonAlarm, 2, 1, alarm, 1, 1
+AddButton 1, EG881Sounds/otiscall.wav, S1_ButtonPhone, S1_ButtonPhone, 2, 2, Off, 1, 1
+AddControl 1, switch.wav, 2, 3, 1, 1, 0, 0, Run, Stop, S1_StopSwitchRun, S1_StopSwitchStop
+
+#Lower Floor Buttonssh
+CreatePanel Clear, 3, 3, front, (30.5/12), (31.5/12) + (1/12) + 0.01, 3/12, 1.5/12, 1.25/12, 0, 36/12, 0, 0
+AddButton 2, EG881Sounds/otisbeep2.wav, S1_Button3, S1_ButtonLit3, 3, 3, 2, 1, 1
+AddButton 2, EG881Sounds/otisbeep2.wav, S1_Button2, S1_ButtonLit2, 3, 2, 1, 1, 1
+AddButton 2, EG881Sounds/otisbeep2.wav, S1_Button1, S1_ButtonLit1, 3, 1, 0, 1, 1
+
+#Service Control Buttons/Switches
+CreatePanel Clear, 3, 3, front, (30.5/12), (31.5/12) + (1/12) + 0.01, 3/12, 1.5/12, 1.25/12, 0, 63/12, 0, 0
+AddControl 3, switch.wav, 1, 1, 1, 1, 0, 0, IndOff, IndOn, S1_IndServiceOff, S1_IndServiceOn
+AddButton 3, , S1_Blank, S1_Blank, 1, 3, Off, 1, 1
+AddButton 3, , S1_PhoneJack, S1_PhoneJack, 2, 1, Off, 1, 1
+AddButton 3, , S1_ExitIndicator, S1_ExitIndicator, 2, 2, Off, 1, 1
+AddControlButton 3, S1_ButtonCancel, 2, 3, cancel, 1, 1
+AddControl 3, switch.wav, 3, 1, 1, 1, 0, 0, InsOff, InsOn, S1_AccessOff, S1_AccessOn
+AddButton 3, , S1_FireHatOff, S1_FireHatOff, 3, 2, Off, 1, 1
+AddControl 3, switch.wav, 3, 3, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, S1_Fire2Off, S1_Fire2Hold, S1_Fire2On
+
+CreatePanel Clear, 2, 3, front, (30.5/12), (31.5/12) + (1/12) + 0.01, 3/12, 1.5/12, 1.25/12, 0, 64.5/12, 0, 0
+AddButton 4, , S1_Speaker, S1_Speaker, 1, 2, Off, 1, 2
+
+#Floor Indicator
+AddFloorIndicator LEDGreen_, front, (30.5/12), (31.5/12) + (1/12) + 0.01, 0.25, 0.12, 6.27
+<EndElevator>
+
+<Floors 0 to 2>
+
+CallButtonElevators = 25
+CreateCallButtons OtisElevDoorTrim, S1_ButtonUp, S1_ButtonUpLit, S1_ButtonDown, S1_ButtonDownLit, 367, 250.05, 3.35, back, 0.5, 0.5, true, 0, 0
+
+#Shaft Doors
+WallOrientation = right
+DrawWalls = true, true, true, true, true, true
+AddShaftDoorComponent 25, 1, right, StainlessSteelDoorL, Black, 1/6, left, 0.9, -1.75, (39.5/12), 0, (39.5/12), 8, 0, 0, 0, 0, 0
+AddShaftDoorComponent 25, 1, left, StainlessSteelDoorR, Black, 1/6, right, 0.9, 0, (39.5/12), 1.75, (39.5/12), 8, 0, 0, 0, 0, 0
+FinishShaftDoor 25, 1, -(39.5/12), 0
+	
+AddTrim(1, back, true, false, OtisElevDoorTrim, 0.66, 370, 250, 3.5, 8, 0, 0.5)
+<EndFloors>
+
+<Elevator 26>
+	Doors = 1
+    Speed = 5
+    Acceleration = 0.1
+    Deceleration = 0.1
+    AccelJerk = 0.2
+    DecelJerk = 0.2
+	Name = Neiman Marcus Freight Elevator
+    ServicedFloors = 0 - 2
+    AssignedShaft = 21
+    LevelingOffset = 0.5
+    LevelingOpen = 0.5
+    BeepSound = EG881Sounds/otisbeep2.wav
+	IdleSound = silence.wav
+    CreateElevator true, 0, 2.5, 1
+	OpenSound 1 = EG881Sounds/clamshelldooropen1.wav
+	CloseSound 1 = EG881Sounds/clamshelldoorclose1b.wav
+    UpChimeSound 1 = otis4_Series1_chimeup.wav
+    DownChimeSound 1 = otis4_Series1_chimedown.wav
+    MotorStartSound = EG881Sounds/motor_start4.wav
+    MotorRunSound = EG881Sounds/motor_running4.wav
+    MotorStopSound = EG881Sounds/motor_stop4.wav
+    CarStartSound = EG881Sounds/motor_start4.wav
+    CarMoveSound = EG881Sounds/motor_running4.wav
+    CarStopSound = EG881Sounds/motor_stop4.wav
+    AlarmSoundStop = otis4_birdbellstop.wav
+    AlarmSound = otis4_birdbell.wav
+	DoorTimer 1 = 20000
+	QuickClose 1 = 3000
+	NudgeTimer 1 = 120
+	SlowSpeed 1 = 0.6
+
+    #floor
+    SetAutoSize = false, false
+    FloorOrientation = top
+    DrawWalls = true, true, true, true, true, true
+    TextureOverride ElevExt, ServiceElevFloor, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Floor, ServiceElevFloor, 0.2, -7.5, -6.25, 7.5, 6.25, 0, 0, 6, 6
+
+    #ceiling
+    FloorOrientation = bottom
+    TextureOverride ElevCeilingB3, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddFloor Ceiling, ElevCeilingB3, 0.2, -7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 1, 1 #ceiling
+
+    #right wall
+    WallOrientation = right
+    DrawWalls = true, true, false, false, false, false
+    TextureOverride StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Right, StainlessSteel, 0.2, 7.5, -6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #right wall
+
+    #front and left walls
+    WallOrientation = left
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Left, StainlessSteel, 0.2, -7.5, -6.25, -7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #left wall
+    TextureOverride ElevExt, StainlessSteel, ElevExt, ElevExt, ElevExt, ElevExt
+    AddWall Back, StainlessSteel, 0.2, -7.5, -6.25, 7.5, -6.25, 10.5, 10.5, 0, 0, 1, 1
+	
+    #panels
+    WallOrientation = left
+    DrawWalls = true, true, false, true, false, false
+    TextureOverride ServiceElevPanelMain, ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Left Panel, ServiceElevPanelMain, 0.5, -7.5, 6.25, -7, 6.25, 10.5, 10.5, 0, 0, 1, 1 #left panel
+    DrawWalls = true, true, true, false, false, false
+    TextureOverride ServiceElevPanelMain, ElevExt, ServiceElevPanelMain, ServiceElevPanelMain, ElevExt, ElevExt
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, 7, 6.25, 7.5, 6.25, 10.5, 10.5, 0, 0, 1, 1 #right panel
+    DrawWalls = true, true, false, false, false, true
+    AddWall Right Panel, ServiceElevPanelMain, 0.5, -7, 6.25, 7, 6.25, 2.5, 2.5, 8, 8, 1, 1 #right panel
+    SetAutoSize = true, true
+    #doors
+    WallOrientation = left
+    DrawWalls = true, true, true, true, true, true
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh, Black, 0.199, up, 0.2, -7, 6.2515, 7, 6.2515, 8, 0, 0, 0, 0, 0
+    AddDoorComponent 1, InsideMesh, ElevDoors6Mesh2, Black, 0.2, up, 0.2, -7, 6.251, 7, 6.251, 8, 0, 0, 0, 0, 0
+    FinishDoors 1, 0, 6.251
+    SetShaftDoors 1, 0.2, 0, 6.551 #shaft doors
+    WallOrientation = right
+
+#Control Panel
+#Panel
+WallOrientation = left
+DrawWalls = true, true, true, true, true, true
+TextureOverride S1_SilverFloorPanel, Black, Black, Black, Black, Black
+AddWall ControlPanel, S1_SilverFloorPanel, 0.5, 7.199, 5.0 + 0.56, 7.199, 5.0 - 0.56, 52/12, 52/12, 29/12, 29/12, 1, 1 #top panel
+
+#Fire Service Instructions
+DrawWalls = true, true, false, false, false, false
+AddWall Top Panel, S1_FireSign, 0.5, 7.19, 5.0 + 0.3, 7.19, 5.0 - 0.3, 5.5/12, 5.5/12, 4.5, 4.5, 1, 1 #top panel        
+
+FloorOrientation = top
+DrawWalls = false, true, false, false, false, false
+
+#Bottom Control Buttons
+CreatePanel Clear, 2, 3, left, 7.199, 5, 3/12, 1.5/12, 1.25/12, 0, 32/12, 0, 0
+AddControlButton 1, S1_ButtonOpen, 1, 1, open, 1, 1
+AddButton 1, , S1_PhoneLight, S1_PhoneLight, 1, 2, Off, 1, 1
+AddControlButton 1, S1_ButtonClose, 1, 3, close, 1, 1
+AddControlButton 1, S1_ButtonAlarm, 2, 1, alarm, 1, 1
+AddButton 1, EG881Sounds/otiscall.wav, S1_ButtonPhone, S1_ButtonPhone, 2, 2, Off, 1, 1
+AddControl 1, switch.wav, 2, 3, 1, 1, 0, 0, Run, Stop, S1_StopSwitchRun, S1_StopSwitchStop
+
+#Lower Floor Buttons
+CreatePanel Clear, 3, 3, left, 7.199, 5, 3/12, 1.5/12, 1.25/12, 0, 36/12, 0, 0
+AddButton 2, EG881Sounds/otisbeep2.wav, S1_Button3, S1_ButtonLit3, 3, 3, 2, 1, 1
+AddButton 2, EG881Sounds/otisbeep2.wav, S1_Button2, S1_ButtonLit2, 3, 2, 1, 1, 1
+AddButton 2, EG881Sounds/otisbeep2.wav, S1_Button1, S1_ButtonLit1, 3, 1, 0, 1, 1
+
+#Service Control Buttons/Switches
+CreatePanel Clear, 3, 3, left, 7.199, 5, 3/12, 1.5/12, 1.25/12, 0, 63/12, 0, 0
+AddControl 3, switch.wav, 1, 1, 1, 1, 0, 0, IndOff, IndOn, S1_IndServiceOff, S1_IndServiceOn
+AddButton 3, , S1_Blank, S1_Blank, 1, 3, Off, 1, 1
+AddButton 3, , S1_PhoneJack, S1_PhoneJack, 2, 1, Off, 1, 1
+AddButton 3, , S1_ExitIndicator, S1_ExitIndicator, 2, 2, Off, 1, 1
+AddControlButton 3, S1_ButtonCancel, 2, 3, cancel, 1, 1
+AddControl 3, switch.wav, 3, 1, 1, 1, 0, 0, InsOff, InsOn, S1_AccessOff, S1_AccessOn
+AddButton 3, , S1_FireHatOff, S1_FireHatOff, 3, 2, Off, 1, 1
+AddControl 3, switch.wav, 3, 3, 1, 1, 0, 0, Fire2Off, Fire2Hold, Fire2On, S1_Fire2Off, S1_Fire2Hold, S1_Fire2On
+
+CreatePanel Clear, 2, 3, left, 7.199, 5, 3/12, 1.5/12, 1.25/12, 0, 64.5/12, 0, 0
+AddButton 4, , S1_Speaker, S1_Speaker, 1, 2, Off, 1, 2
+
+#Floor Indicator
+AddFloorIndicator LEDGreen_, left, 7.19, 6.25 - 0.3 - 1, 0.25, 0.12, 6.27
+
+	
+<EndElevator>
+
+<Floors 0 to 2>
+CallButtonElevators = 26
+CreateCallButtons GrayElevDoorTrim, S1_ButtonUp, S1_ButtonUpLit, S1_ButtonDown, S1_ButtonDownLit, 458, 340.05, 4, back, 0.5, 0.5, true, 0, 0
+
+#Shaft Doors
+WallOrientation = left
+DrawWalls = true, true, true, true, true, true
+TextureOverride ElevDoors6Top, ElevDoors6Top2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 26, 1, top, ElevDoors6Top, GrayElevDoorTrim, 0.2, up, 0.6, -7, 6.551, 7, 6.551, 4, 4, 0, 0, 0, 0
+TextureOverride ElevDoors6Bottom, ElevDoors6Bottom2, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim, GrayElevDoorTrim
+AddShaftDoorComponent 26, 1, bottom, ElevDoors6Bottom, GrayElevDoorTrim, 0.2, down, 0.6, -7, 6.551, 7, 6.551, 4, 0, 0, 0, 0, 0
+FinishShaftDoor 26, 1, 6.551, 0
+
+
+#Door Trim
+AddTrim(1, back, true, false, GrayElevDoorTrim, 0.75, 450, 340, 14, 8, 0, 0.5)
+
+AddDirectionalIndicator 26, false, false, true, GrayElevDoorTrim, IndCircle, IndCircleLit, IndCircle, IndCircleLit, 458, 340.05, 6.5, back, 0.5, 1, true, 0, 0
+<EndFloors>

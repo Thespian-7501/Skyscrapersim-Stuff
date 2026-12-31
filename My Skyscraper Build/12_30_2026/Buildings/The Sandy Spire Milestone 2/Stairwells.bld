@@ -1,0 +1,3222 @@
+#Sandy Spire Resort and Convention Center Stairwells
+#(c) 2024, Skyscraper Simulator Showcase
+
+#Copyright Information
+	#Please do not redistrubute the building file without my prior permission.
+	#If you want to record a video of the building, please give me credit.
+
+	#Note: This is all fictitious and imaginary.
+
+#Building Information
+
+#Globals
+<Globals>
+    Version = Milestone 2
+<EndGlobals>
+
+<Textures>
+
+#Lighting
+Load data/EG881/light1x.jpg, 1x4Light, 1, 0.5
+
+#Interior
+Load data/EG881/cinderblocks4.jpg, StairsWall, 0.3, 8
+Load data/EG881/cem_tr2b.jpg, Stairs, 0.269, 0.25
+Load data/servicedoor2.jpg, StairsDoor, 1, 1
+Load data/floorsign.jpg, FloorSign, 1, 1
+Load data/glasselevator1.gif, RailingA, 0.25, 1
+Load data/EG881/cem_tr2d.jpg, cement, 0.0909, 0.0909
+
+
+<EndTextures>
+
+#Floor Assignments
+
+<Floor -1>
+    ID = B
+    Name = B
+    Type = Basement
+    Height = 16
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor -2>
+    ID = SB
+    Name = SB
+    Type = Basement
+    Height = 16
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor -3>
+    ID = LSB
+    Name = LSB
+    Type = Basement
+    Height = 10.5
+    InterfloorHeight = 1.5
+<EndFloor>
+
+<Floor 0>
+    ID = L
+    Name = Ground Level
+    Type = Lobby
+    Height = 14.5
+    InterfloorHeight = 2.5
+    Altitude = -1.5
+    Group = 0 - 16
+<EndFloor>
+
+<Floor 1>
+    ID = GH
+    Name = Great Hall
+    Type = Lobby
+	Height = 10.5
+    InterfloorHeight = 2.5
+    Group = 0 - 16
+<EndFloor>
+
+<Floor 2>
+    ID = EH
+    Name = Event Halls
+    Type = Lobby
+	Height = 10.5
+    InterfloorHeight = 2.5
+    Group = 0 - 16
+<EndFloor>
+
+<Floors 3 to 13>
+    ID = %floor% -  1
+    Name = Parking Level
+    Type = Parking
+	Height = 10.5
+    InterfloorHeight = 2.5
+	Group = 0 - 16
+<EndFloors>
+
+<Floor 14>
+    ID = %floor%
+    Name = Parking Level
+    Type = Parking
+	Height = 10.5
+    InterfloorHeight = 2.5
+	Group = 0 - 16
+<EndFloor>
+
+<Floor 15>
+    ID = BR
+    Name = Bridge Level
+    Type = Lobby
+	Height = 10.5
+    InterfloorHeight = 2.5
+	Group = 0 - 16
+<EndFloor>
+
+<Floor 16> 
+    ID = OL
+    Name = Office
+    Type = Office
+	Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloor>
+
+<Floors 17 to 53> 
+    ID = %floor%
+    Name = Hotel
+    Type = Hotel
+	Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloors>
+
+<Floor 54>
+    ID = %floor%
+    Name = Mechanical
+    Type = Mechanical
+	Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloor>
+
+<Floor 55>
+    ID = %floor%
+    Name = Lobby
+    Type = Lobby
+	Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloor>
+
+<Floors 56 to 107> 
+    ID = %floor%
+    Name = Hotel
+    Type = Hotel
+	Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloors>
+
+<Floors 108 to 110>
+    ID = %floor%
+    Name = Mechanical
+    Type = Mechanical
+	Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloor>
+
+<Floor 111>
+    ID = RF
+    Name = Roof
+    Type = Roof
+	Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloor>
+
+<Floor 112>
+    ID = RF2
+    Name = Roof
+    Type = Roof
+	Height = 10.5
+    InterfloorHeight = 2.5
+<EndFloor>
+
+<EndFloors>
+
+
+
+#===================================================================================================================================================================================
+#Stairwells 1 and 2
+#===================================================================================================================================================================================
+CreateStairwell 1, 195, -295, -2, 16
+CutStairwell 1, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+<Floor -2>
+
+#Stairs
+AddStairs 1, StairsLower, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 1, StairsIntermediate, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 1, StairsUpper, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 1, LandingLower, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 1, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 5.5, 5.5, 1, 1
+AddStairsFloor 1, LandingUpper, cement, 0.5, 3.9, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 1, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 1, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 1, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 1, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 1, StairsDoor, 0.2, 6, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 1, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 1, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 1, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 1, SignTop, StairwellASign, 0, 9.7, 2, 9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 1, SignBottom, FloorSgn%floor%, 0, 9.7, 2, 9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 1, StairsLower, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 1, StairsIntermediate, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 1, StairsUpper, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 1, LandingLower, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 1, LandingIntermediate, cement, 0.5, 3.9, -4.9, 9.9, 4.9, 5.5, 5.5, 1, 1
+AddStairsFloor 1, LandingUpper, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 1, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 1, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 1, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 1, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 1, StairsDoor, 0.2, 6, -10 + 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 1, Railing1, RailingA, 0, 3.9, -0.01, -3.9, -0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 1, Railing2, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 1, Railing3, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 1, SignTop, StairwellASign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 1, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+
+<Floor 0>
+
+#Stairs
+AddStairs 1, StairsLower, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 1, StairsIntermediate, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 1, StairsUpper, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 1, LandingLower, cement, 0.5, 3.35, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 1, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 5.5, 5.5, 1, 1
+AddStairsFloor 1, LandingUpper, cement, 0.5, 3.9, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 1, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 1, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 1, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 1, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 1, StairsDoor, 0.2, 6, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 1, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 1, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 1, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 1, SignTop, StairwellASign, 0, 9.7, 2, 9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 1, SignBottom, FloorSgn%floor%, 0, 9.7, 2, 9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 16>
+Set 1 = (%height% + Floor(%floor% + 1).InterfloorHeight) / 20 #determine riser size
+
+#Stairs
+Set 11 = (%height% + Floor(%floor% + 1).InterfloorHeight) / 18 #determine riser size
+if[%floor% ! 16] AddStairs 1, StairsLower, cement, left, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 16] AddStairs 1, StairsUpper, cement, right, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 1, LandingLower, cement, 0.5, -9.9, -4.9, -4.0, 4.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 1, LandingLower, cement, 0.5, -9.9, -4.9, -4.55, 4.9, 0, 0, 1, 1
+if[%floor% ! 16] AddStairsFloor 1, LandingUpper, cement, 0.5, 4.55, -4.9, 9.9, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 16] AddStairsFloor 1, Ceiling, cement, 0.5, -9.95, -4.9, 9.95, 4.9, %height% - 0.5, %height% - 0.5, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 1, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 1, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 1, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 1, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 1, StairsDoor, 0.2, 8, -10 + 2.75, 4.9, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 16] AddStairsWall 1, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 16] AddStairsWall 1, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 16] AddStairsWall 1, Railing1, RailingA, 0, -5, 0, -5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 1, SignTop, StairwellASign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 1, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+
+
+CreateStairwell 2, 175, -295, 16, 110
+CutStairwell 2, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+<Floors 16 to 110>
+Set 1 = (%height% + Floor(%floor% + 1).InterfloorHeight) / 20 #determine riser size
+
+#Stairs
+Set 11 = (%height% + Floor(%floor% + 1).InterfloorHeight) / 18 #determine riser size
+if[%floor% ! 110] AddStairs 2, StairsLower, cement, left, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 110] AddStairs 2, StairsUpper, cement, right, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+if[%floor% = 110] AddStairsFloor 2, Ceiling, cement, 0.5, -9.95, -4.9, 9.95, 4.9, %height% - 0.5, %height% - 0.5, 1, 1
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 2, LandingLower, cement, 0.5, -9.95, -4.9, -4.5, 4.9, 0, 0, 1, 1
+if[%floor% = 16]AddStairsFloor 2, LandingLower, cement, 0.5, -9.95, -4.9, 9.95, 4.9, 0, 0, 1, 1
+if[%floor% ! 110] AddStairsFloor 2, LandingUpper, cement, 0.5, 4.5, -4.9, 9.9, 4.9, %11% * 9, %11% * 9, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 2, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 2, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 2, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 2, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 2, StairsDoor, 0.2, 8, -10 + 2.75, 4.9, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 110] AddStairsWall 2, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 110] AddStairsWall 2, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 110] AddStairsWall 2, Railing1, RailingA, 0, -5, 0, -5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 2, SignTop, StairwellASign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 2, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+#===================================================================================================================================================================================
+#Stairwell 3
+#===================================================================================================================================================================================
+CreateStairwell 3, 150, -210, -2, 112
+CutStairwell 3, -4.835, -9.835, 4.835, 9.835, 0, 5
+
+
+<Floor -2>
+
+#Stairs
+AddStairs 3, StairsLower, cement, front, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 3, StairsIntermediate, cement, back, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 3, StairsUpper, cement, front, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 3, LandingLower, cement, 0.5, -4.9, -9.9, 4.9, 9.9, 0, 0, 1, 1
+AddStairsFloor 3, LandingIntermediate, cement, 0.5, -4.9, 3.35, 4.9, 9.9, 5.5, 5.5, 1, 1
+AddStairsFloor 3, LandingUpper, cement, 0.5, -4.9, -9.9, 4.9, -3.35, 11.25, 11.25, 1, 1
+
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 3, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 3, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 3, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 3, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 3, StairsDoor, 0.2, 6, 2.5, -10, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 3, Railing1, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 3, Railing2, RailingA, 0, 0.01, -3.9, 0.01, 3.9, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 3, Railing3, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 3, SignTop, StairwellBSign, 0, -3, -9.7, -2, -9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 3, SignBottom, FloorSgn%floor%, 0, -3, -9.7, -2, -9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 3, StairsLower, cement, back, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 3, StairsIntermediate, cement, front, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 3, StairsUpper, cement, back, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 3, LandingLower, cement, 0.5, -4.9, 3.35, 4.9, 9.9, 0, 0, 1, 1
+AddStairsFloor 3, LandingIntermediate, cement, 0.5, -4.9, -9.9, 4.9, -4, 5.5, 5.5, 1, 1
+AddStairsFloor 3, LandingUpper, cement, 0.5, -4.9, 3.35, 4.9, 9.9, 11.25, 11.25, 1, 1
+
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 3, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 3, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 3, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 3, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 3, StairsDoor, 0.2, 6, 2.5, 10, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 3, Railing1, RailingA, 0, 0.01, 3.9, 0.01, -3.9, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 3, Railing2, RailingA, 0, -0.01, 3.9, -0.01, -3.9, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 3, Railing3, RailingA, 0, 0.01, 3.9, 0.01, -3.9, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 3, SignTop, StairwellBSign, 0, -3, 9.7, -2, 9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 3, SignBottom, FloorSgn%floor%, 0, -3, 9.7, -2, 9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor 0>
+
+#Stairs
+AddStairs 3, StairsLower, cement, front, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 3, StairsIntermediate, cement, back, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 3, StairsUpper, cement, front, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 3, LandingLower, cement, 0.5, -4.9, -9.9, 4.9, -3.35, 0, 0, 1, 1
+AddStairsFloor 3, LandingIntermediate, cement, 0.5, -4.9, 3.85, 4.9, 9.9, 5.75, 5.75, 1, 1
+AddStairsFloor 3, LandingUpper, cement, 0.5, -4.9, -9.9, 4.9, -3.85, 11.25, 11.25, 1, 1
+
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 3, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 3, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 3, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 3, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 3, StairsDoor, 0.2, 6, 2.5, -10, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 3, Railing1, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 3, Railing2, RailingA, 0, 0.01, -3.9, 0.01, 3.9, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 3, Railing3, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 3, SignTop, StairwellBSign, 0, -3, -9.7, -2, -9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 3, SignBottom, FloorSgn%floor%, 0, -3, -9.7, -2, -9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 112>
+#Stairs
+if[%floor% ! 112] AddStairs 3, StairsLower, cement, back, -2.5, 0, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 112] AddStairs 3, StairsUpper, cement, front, 2.5, 0, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 3, LandingLower, cement, 0.5, -4.835, 4.5, 4.835, 9.835, 0, 0, 1, 1
+#AddStairsFloor 3, LandingLower, cement, 0.5, -4.835, -9.835, 4.835, 9.835, 0, 0, 1, 1
+if[%floor% ! 112] AddStairsFloor 3, LandingUpper, cement, 0.5, -4.835, -9.835, 4.835, -4.5, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 112] AddStairsFloor 3, Ceiling, cement, 0.5, -4.95, -9.995, 4.95, 9.95, %height% - 0.5, %height% - 0.5, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 3, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 3, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 3, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 3, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 3, StairsDoor, 0.2, 6, 2.5, 10, 3.5, 8, 0, 1, 1
+
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 112] AddStairsWall 3, Railing1, RailingA, 0, 0.01, 5, 0.01, -5, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 112] AddStairsWall 3, Railing2, RailingA, 0, -0.01, 5, -0.01, -5, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 112] AddStairsWall 3, Railing1, RailingA, 0, 0, 5, -4.5, 5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 3, SignTop, StairwellBSign, 0, -3, 9.7, -2, 9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 3, SignBottom, FloorSgn%floor%, 0, -3, 9.7, -2, 9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+#===================================================================================================================================================================================
+#Stairwells 4 and 5
+#===================================================================================================================================================================================
+CreateStairwell 4, 205, -95, -2, 16
+CutStairwell 4, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+
+<Floor -2>
+
+#Stairs
+AddStairs 4, StairsLower, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 4, StairsIntermediate, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 4, StairsUpper, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 4, LandingLower, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 4, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 5.5, 5.5, 1, 1
+AddStairsFloor 4, LandingUpper, cement, 0.5, 3.9, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 4, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 4, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 4, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 4, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 4, StairsDoor, 0.2, 6, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 4, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 4, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 4, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 4, SignTop, StairwellCSign, 0, 9.7, 2, 9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 4, SignBottom, FloorSgn%floor%, 0, 9.7, 2, 9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 4, StairsLower, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 4, StairsIntermediate, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 4, StairsUpper, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 4, LandingLower, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 4, LandingIntermediate, cement, 0.5, 3.9, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 4, LandingUpper, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 4, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 4, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 4, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 4, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 4, StairsDoor, 0.2, 6, -10 + 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 4, Railing1, RailingA, 0, 3.9, -0.01, -3.9, -0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 4, Railing2, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 4, Railing3, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 4, SignTop, StairwellCSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 4, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor 0>
+
+#Stairs
+AddStairs 4, StairsLower, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 4, StairsIntermediate, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 4, StairsUpper, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 4, LandingLower, cement, 0.5, 3.35, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 4, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 4, LandingUpper, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 4, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 4, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 4, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 4, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 4, StairsDoor, 0.2, 6, 10 - 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 4, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 4, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 4, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 4, SignTop, StairwellCSign, 0, 9.7, 2, 9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 4, SignBottom, FloorSgn%floor%, 0, 9.7, 2, 9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+
+<EndFloor>
+
+<Floors 1 to 16>
+#Stairs
+if[%floor% ! 16] AddStairs 4, StairsLower, cement, left, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 16] AddStairs 4, StairsUpper, cement, right, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 4, LandingLower, cement, 0.5, -9.9, -4.9, -4.0, 4.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 4, LandingLower, cement, 0.5, -9.9, -4.9, -4.5, 4.9, 0, 0, 1, 1
+if[%floor% ! 16] AddStairsFloor 4, LandingUpper, cement, 0.5, 4.5, -4.9, 9.9, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 16] AddStairsFloor 4, Ceiling, cement, 0.5, -9.95, -4.9, 9.95, 4.9, %height% - 0.5, %height% - 0.5, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 4, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 4, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 4, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 4, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 4, StairsDoor, 0.2, 7, -10 + 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 16] AddStairsWall 4, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 16] AddStairsWall 4, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 16] AddStairsWall 4, Railing1, RailingA, 0, -5, 0, -5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 4, SignTop, StairwellCSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 4, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+CreateStairwell 5, 175, -95, 16, 110
+CutStairwell 5, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+<Floors 16 to 110>
+
+#Stairs
+if[%floor% ! 110] AddStairs 5, StairsLower, cement, left, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 110] AddStairs 5, StairsUpper, cement, right, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 5, LandingLower, cement, 0.5, -9.95, -4.9, -4.5, 4.9, 0, 0, 1, 1
+if[%floor% = 16]  AddStairsFloor 5, LandingLower, cement, 0.5, -9.95, -4.9, 9.95, 4.9, 0, 0, 1, 1
+if[%floor% ! 110] AddStairsFloor 5, LandingUpper, cement, 0.5, 4.5, -4.9, 9.9, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 110] AddStairsFloor 5, Ceiling, cement, 0.5, -9.95, -4.9, 9.95, 4.9, %height% - 0.5, %height% - 0.5, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 5, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 5, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 5, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 5, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 5, StairsDoor, 0.2, 7, -10 + 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 110] AddStairsWall 5, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 110] AddStairsWall 5, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 110] AddStairsWall 5, Railing1, RailingA, 0, -5, 0, -5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 5, SignTop, StairwellCSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 5, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+
+#===================================================================================================================================================================================
+#Stairwell 6
+#===================================================================================================================================================================================
+CreateStairwell 6, 150, 210, -2, 112
+CutStairwell 6, -4.835, -9.835, 4.835, 9.835, 0, 5
+
+<Floor -2>
+
+#Stairs
+AddStairs 6, StairsLower, cement, back, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 6, StairsIntermediate, cement, front, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 6, StairsUpper, cement, back, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 6, LandingLower, cement, 0.5, -4.9, -9.9, 4.9, 9.9, 0, 0, 1, 1
+AddStairsFloor 6, LandingIntermediate, cement, 0.5, -4.9, -9.9, 4.9, -3.95, 5.75, 5.75, 1, 1
+AddStairsFloor 6, LandingUpper, cement, 0.5, -4.9, 3.95, 4.9, 9.9, 11.25, 11.25, 1, 1
+
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 6, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 6, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 6, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 6, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 6, StairsDoor, 0.2, 6, 2.5, 10, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 6, Railing1, RailingA, 0, -0.01, 3.9, -0.01, -3.9, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 6, Railing2, RailingA, 0, 0.01, 3.9, 0.01, -3.9, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 6, Railing3, RailingA, 0, -0.01, 3.9, -0.01, -3.9, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 6, SignTop, StairwellESign, 0, -3, 9.7, -2, 9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 6, SignBottom, FloorSgn%floor%, 0, -3, 9.7, -2, 9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 6, StairsLower, cement, front, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 6, StairsIntermediate, cement, back, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 6, StairsUpper, cement, front, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 6, LandingLower, cement, 0.5, -4.9, -9.9, 4.9, -3.95, 0, 0, 1, 1
+AddStairsFloor 6, LandingIntermediate, cement, 0.5, -4.9, 3.95, 4.9, 9.9, 5.5, 5.5, 1, 1
+AddStairsFloor 6, LandingUpper, cement, 0.5, -4.9, -9.9, 4.9, -3.95, 11.25, 11.25, 1, 1
+
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 6, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 6, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 6, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 6, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 6, StairsDoor, 0.2, 6, 2.5, -10, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 6, Railing1, RailingA, 0, 0.01, -3.9, 0.01, 3.9, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 6, Railing2, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 6, Railing3, RailingA, 0, 0.01, -3.9, 0.01, 3.9, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 6, SignTop, StairwellESign, 0, -3, -9.7, -2, -9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 6, SignBottom, FloorSgn%floor%, 0, -3, -9.7, -2, -9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+
+<Floor 0>
+
+#Stairs
+AddStairs 6, StairsLower, cement, back, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 6, StairsIntermediate, cement, front, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 6, StairsUpper, cement, back, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 6, LandingLower, cement, 0.5, -4.9, 3.95, 4.9, 9.9, 0, 0, 1, 1
+AddStairsFloor 6, LandingIntermediate, cement, 0.5, -4.9, -9.9, 4.9, -3.95, 5.75, 5.75, 1, 1
+AddStairsFloor 6, LandingUpper, cement, 0.5, -4.9, 3.95, 4.9, 9.9, 11.25, 11.25, 1, 1
+
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 6, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 6, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 6, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 6, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 6, StairsDoor, 0.2, 6, 2.5, 10, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 6, Railing1, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 6, Railing2, RailingA, 0, 0.01, -3.9, 0.01, 3.9, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 6, Railing3, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 6, SignTop, StairwellESign, 0, -3, 9.7, -2, 9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 6, SignBottom, FloorSgn%floor%, 0, -3, 9.7, -2, 9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 112>
+#Stairs
+#Set 1 = (%height% + Floor(%floor% + 1).InterfloorHeight) / 20 #determine riser size
+#Set 11 = (%height% + Floor(%floor% + 1).InterfloorHeight) / 18 #determine riser size
+if[%floor% ! 112] AddStairs 6, StairsLower, cement, front, -2.5, 0, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 112] AddStairs 6, StairsUpper, cement, back, 2.5, 0, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 6, LandingLower, cement, 0.5, -4.835, -9.835, 4.835, -4.5, 0, 0, 1, 1
+#AddStairsFloor 6, LandingLower, cement, 0.5, -4.835, -9.835, 4.835, 9.835, 0, 0, 1, 1
+if[%floor% ! 112] AddStairsFloor 6, LandingUpper, cement, 0.5, -4.835, 4.5, 4.835, 9.835, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 112] AddStairsFloor 6, Ceiling, cement, 0.5, -4.95, -9.95, 4.95, 9.95, %height% - 0.5, %height% - 0.5, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 6, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 6, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 6, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 6, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 6, StairsDoor, 0.2, 6, 2.5, -10, 3.5, 8, 0, 1, 1
+
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 112] AddStairsWall 6, Railing1, RailingA, 0, 0.01, -5, 0.01, 5, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 112] AddStairsWall 6, Railing2, RailingA, 0, -0.01, -5, -0.01, 5, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 112] AddStairsWall 6, Railing1, RailingA, 0, 0, -5, -4.5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 6, SignTop, StairwellESign, 0, -3, -9.7, -2, -9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 6, SignBottom, FloorSgn%floor%, 0, -3, -9.7, -2, -9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+#===================================================================================================================================================================================
+#Stairwells 7 and 8
+#===================================================================================================================================================================================
+CreateStairwell 7, 205, 95, -2, 16
+CutStairwell 7, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+
+<Floor -2>
+
+#Stairs
+AddStairs 7, StairsLower, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 7, StairsIntermediate, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 7, StairsUpper, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 7, LandingLower, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 7, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 5.5, 5.5, 1, 1
+AddStairsFloor 7, LandingUpper, cement, 0.5, 3.9, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 7, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 7, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 7, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 7, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 7, StairsDoor, 0.2, 6, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 7, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 7, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 7, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 7, SignTop, StairwellDSign, 0, 9.7, 2, 9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 7, SignBottom, FloorSgn%floor%, 0, 9.7, 2, 9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 7, StairsLower, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 7, StairsIntermediate, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 7, StairsUpper, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 7, LandingLower, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 7, LandingIntermediate, cement, 0.5, 3.9, -4.9, 9.9, 4.9, 5.5, 5.5, 1, 1
+AddStairsFloor 7, LandingUpper, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 7, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 7, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 7, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 7, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 7, StairsDoor, 0.2, 6, -10 + 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 7, Railing1, RailingA, 0, 3.9, -0.01, -3.9, -0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 7, Railing2, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 7, Railing3, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 7, SignTop, StairwellDSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 7, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor 0>
+
+#Stairs
+AddStairs 7, StairsLower, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 7, StairsIntermediate, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 7, StairsUpper, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 7, LandingLower, cement, 0.5, 3.35, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 7, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.9, 4.9, 5.5, 5.5, 1, 1
+AddStairsFloor 7, LandingUpper, cement, 0.5, 3.9, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 7, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 7, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 7, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 7, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 7, StairsDoor, 0.2, 6, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 7, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 7, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 7, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 7, SignTop, StairwellDSign, 0, 9.7, 2, 9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 7, SignBottom, FloorSgn%floor%, 0, 9.7, 2, 9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 16>
+#Stairs
+if[%floor% ! 16] AddStairs 7, StairsLower, cement, left, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 16] AddStairs 7, StairsUpper, cement, right, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 7, LandingLower, cement, 0.5, -9.9, -4.9, -4.0, 4.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 7, LandingLower, cement, 0.5, -9.9, -4.9, -4.5, 4.9, 0, 0, 1, 1
+if[%floor% ! 16] AddStairsFloor 7, LandingUpper, cement, 0.5, 4.5, -4.9, 9.9, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 16] AddStairsFloor 7, Ceiling, cement, 0.5, -9.95, -4.9, 9.95, 4.9, %height% - 0.5, %height% - 0.5, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 7, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 7, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 7, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 7, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 7, StairsDoor, 0.2, 8, -10 + 2.75, 4.9, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 16] AddStairsWall 7, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 16] AddStairsWall 7, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 16] AddStairsWall 7, Railing1, RailingA, 0, -5, 0, -5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 7, SignTop, StairwellDSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 7, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+CreateStairwell 8, 175, 95, 16, 110
+CutStairwell 8, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+<Floors 16 to 110>
+
+#Stairs
+if[%floor% ! 110] AddStairs 8, StairsLower, cement, left, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 110] AddStairs 8, StairsUpper, cement, right, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 16]AddStairsFloor 8, LandingLower, cement, 0.5, -9.95, -4.9, 9.95, 4.9, 0, 0, 1, 1
+AddStairsFloor 8, LandingLower, cement, 0.5, -9.95, -4.9, -4.5, 4.9, 0, 0, 1, 1
+if[%floor% ! 110] AddStairsFloor 8, LandingUpper, cement, 0.5, 4.5, -4.9, 9.9, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 110] AddStairsFloor 8, Ceiling, cement, 0.5, -9.95, -4.9, 9.95, 4.9, %height% - 0.5, %height% - 0.5, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 8, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 8, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 8, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 8, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 8, StairsDoor, 0.2, 8, -10 + 2.75, 4.9, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 110] AddStairsWall 8, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 110] AddStairsWall 8, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 110] AddStairsWall 8, Railing1, RailingA, 0, -5, 0, -5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 8, SignTop, StairwellDSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 8, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+#===================================================================================================================================================================================
+#Stairwell 9 and 10
+#===================================================================================================================================================================================
+CreateStairwell 9, 195, 295, -2, 16
+CutStairwell 9, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+
+<Floor -2>
+
+#Stairs
+AddStairs 9, StairsLower, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 9, StairsIntermediate, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 9, StairsUpper, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 9, LandingLower, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 9, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 9, LandingUpper, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 9, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 9, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 9, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 9, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 9, StairsDoor, 0.2, 6, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 9, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 9, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 9, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 9, SignTop, StairwellFSign, 0, 9.7, 2, 9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 9, SignBottom, FloorSgn%floor%, 0, 9.7, 2, 9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 9, StairsLower, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 9, StairsIntermediate, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 9, StairsUpper, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 9, LandingLower, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 0, 0, 1, 1
+AddStairsFloor 9, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 9, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 9, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 9, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 9, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 9, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 9, StairsDoor, 0.2, 6, -10 + 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 9, Railing1, RailingA, 0, 3.9, -0.01, -3.9, -0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 9, Railing2, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 9, Railing3, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 9, SignTop, StairwellFSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 9, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor 0>
+
+#Stairs
+AddStairs 9, StairsLower, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 9, StairsIntermediate, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 9, StairsUpper, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 9, LandingLower, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 9, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 9, LandingUpper, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 9, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 9, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 9, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 9, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 9, StairsDoor, 0.2, 6, 10 - 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 9, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 9, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 9, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 9, SignTop, StairwellFSign, 0, 9.7, 2, 9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 9, SignBottom, FloorSgn%floor%, 0, 9.7, 2, 9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 16>
+#Set 1 = (%height% + Floor(%floor% + 1).InterfloorHeight) / 20 #determine riser size
+
+#Stairs
+#Set 11 = (%height% + Floor(%floor% + 1).InterfloorHeight) / 18 #determine riser size
+if[%floor% ! 16] AddStairs 9, StairsLower, cement, left, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 16] AddStairs 9, StairsUpper, cement, right, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+#if[%floor% = 1]AddStairsFloor 9, LandingLower, cement, 0.5, -9.9, -4.9, -4.0, 4.9, 0, 0, 1, 1
+AddStairsFloor 9, LandingLower, cement, 0.5, -9.9, -4.9, -4.5, 4.9, 0, 0, 1, 1
+if[%floor% ! 16]AddStairsFloor 9, LandingUpper, cement, 0.5, 4.5, -4.95, 9.9, 4.95, %11% * 9, %11% * 9, 1, 1
+#if[%floor% = 16] AddStairsFloor 9, Ceiling, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% = 16] AddStairsFloor 9, Ceiling, cement, 0.5, -9.9, -4.9, 9.9, 4.9, %height%, %height%, 0, 0
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 9, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 9, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 9, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 9, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 9, StairsDoor, 0.2, 7, -10 + 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 16] AddStairsWall 9, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 16] AddStairsWall 9, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 16] AddStairsWall 9, Railing1, RailingA, 0, -5, 0, -5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 9, SignTop, StairwellFSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 9, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+CreateStairwell 10, 175, 295, 16, 110
+CutStairwell 10, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+<Floors 16 to 110>
+#Set 1 = (%height% + Floor(%floor% + 1).InterfloorHeight) / 20 #determine riser size
+
+#Stairs
+#Set 11 = (%height% + Floor(%floor% + 1).InterfloorHeight) / 18 #determine riser size
+if[%floor% ! 110] AddStairs 10, StairsLower, cement, left, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 110] AddStairs 10, StairsUpper, cement, right, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 16] AddStairsFloor 10, Ceiling, cement, 0.5, -9.95, -4.95, 9.95, 4.95, 0, 0, 1, 1
+AddStairsFloor 10, LandingLower, cement, 0.5, -9.95, -4.95, -4.5, 4.95, 0, 0, 1, 1
+if[%floor% ! 110] AddStairsFloor 10, LandingUpper, cement, 0.5, 4.5, -4.95, 9.95, 4.95, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 110] AddStairsFloor 10, Ceiling, cement, 0.5, -9.95, -4.95, 9.95, 4.95, %height%, %height%, 0, 0
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 10, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 10, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 10, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 10, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 10, StairsDoor, 0.2, 7, -10 + 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 110] AddStairsWall 10, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 110] AddStairsWall 10, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 110] AddStairsWall 10, Railing1, RailingA, 0, -5, 0, -5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 10, SignTop, StairwellFSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 10, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+#===================================================================================================================================================================================
+#Stairwell 11
+#===================================================================================================================================================================================
+CreateStairwell 11, -155, -35, -2, 55
+CutStairwell 11, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+<Floor -2>
+
+#Stairs
+AddStairs 11, StairsLower, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 11, StairsIntermediate, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 11, StairsUpper, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 11, LandingLower, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 11, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 11, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 11, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 11, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 11, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 11, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 11, StairsDoor, 0.2, 6, -10 + 2.75, -5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 11, Railing1, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 11, Railing2, RailingA, 0, 3.9, -0.01, -3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 11, Railing3, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 11, SignTop, StairwellGSign, 0, -9.7, -0.5, -9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 11, SignBottom, FloorSgn%floor%, 0, -9.7, -0.5, -9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 11, StairsLower, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 11, StairsIntermediate, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 11, StairsUpper, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 11, LandingLower, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 11, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 11, LandingUpper, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 11, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 11, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 11, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 11, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 11, StairsDoor, 0.2, 6, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 11, Railing1, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 11, Railing2, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 11, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 11, SignTop, StairwellGSign, 0, 9.7, -0.5, 9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 11, SignBottom, FloorSgn%floor%, 0, 9.7, -0.5, 9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+
+<Floor 0>
+
+#Stairs
+AddStairs 11, StairsLower, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 11, StairsIntermediate, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 11, StairsUpper, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 11, LandingLower, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 0, 0, 1, 1
+AddStairsFloor 11, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 11, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 11, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 11, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 11, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 11, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 11, StairsDoor, 0.2, 5, -10 + 2.5, -5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 11, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 11, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 11, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 11, SignTop, StairwellGSign, 0, -9.7, -0.5, -9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 11, SignBottom, FloorSgn%floor%, 0, -9.7, -0.5, -9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 55>
+
+#Stairs
+if[%floor% ! 55] AddStairs 11, StairsLower, cement, right, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 55] AddStairs 11, StairsUpper, cement, left, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 11, LandingLower, cement, 0.5, 4.0, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 11, LandingLower, cement, 0.5, 4.5, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% ! 55] AddStairsFloor 11, LandingUpper, cement, 0.5, -9.9, -4.9, -4.5, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 55] AddStairsFloor 11, Ceiling, cement, 0.5, -9.9, -4.9, 9.9, 4.9, %height%, %height%, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 11, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 11, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 11, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 11, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 11, StairsDoor, 0.2, 5, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 55] AddStairsWall 11, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 55] AddStairsWall 11, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 55] AddStairsWall 11, Railing1, RailingA, 0, 5, 0, 5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 11, SignTop, StairwellGSign, 0, 9.7, -0.5, 9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 11, SignBottom, FloorSgn%floor%, 0, 9.7, -0.5, 9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+
+#===================================================================================================================================================================================
+#Stairwells 12 and 13
+#===================================================================================================================================================================================
+CreateStairwell 12, -155, 35, -2, 37
+CutStairwell 12, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+
+<Floor -2>
+
+#Stairs
+AddStairs 12, StairsLower, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 12, StairsIntermediate, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 12, StairsUpper, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 12, LandingLower, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 12, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 12, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 12, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 12, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 12, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 12, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 12, StairsDoor, 0.2, 6, -10 + 2.75, 5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 12, Railing1, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 12, Railing2, RailingA, 0, 3.9, -0.01, -3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 12, Railing3, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 12, SignTop, StairwellHSign, 0, -9.7, -0.5, -9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 12, SignBottom, FloorSgn%floor%, 0, -9.7, -0.5, -9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 12, StairsLower, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 12, StairsIntermediate, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 12, StairsUpper, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 12, LandingLower, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 12, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 12, LandingUpper, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 12, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 12, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 12, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 12, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 12, StairsDoor, 0.2, 6, 10 - 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 12, Railing1, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 12, Railing2, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 12, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 12, SignTop, StairwellHSign, 0, 9.7, -0.5, 9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 12, SignBottom, FloorSgn%floor%, 0, 9.7, -0.5, 9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+
+<Floor 0>
+#Stairs
+AddStairs 12, StairsLower, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 12, StairsIntermediate, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 12, StairsUpper, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 12, LandingLower, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 0, 0, 1, 1
+AddStairsFloor 12, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 12, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 12, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 12, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 12, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 12, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 12, StairsDoor, 0.2, 6, -10 + 2.5, 5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 12, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 12, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 12, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 12, SignTop, StairwellHSign, 0, -9.7, -0.5, -9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 12, SignBottom, FloorSgn%floor%, 0, -9.7, -0.5, -9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 37>
+
+#Stairs
+if[%floor% ! 37] AddStairs 12, StairsLower, cement, right, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 37] AddStairs 12, StairsUpper, cement, left, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 12, LandingLower, cement, 0.5, 4.0, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 12, LandingLower, cement, 0.5, 4.5, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% ! 37] AddStairsFloor 12, LandingUpper, cement, 0.5, -9.9, -4.9, -4.5, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 37] AddStairsFloor 12, Ceiling, cement, 0.5, -9.9, -4.9, 9.9, 4.9, %height%, %height%, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 12, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 12, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 12, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 12, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 12, StairsDoor, 0.2, 6, 10 - 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 37] AddStairsWall 12, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 37] AddStairsWall 12, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 37] AddStairsWall 12, Railing1, RailingA, 0, 5, 0, 5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 12, SignTop, StairwellHSign, 0, 9.7, -0.5, 9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 12, SignBottom, FloorSgn%floor%, 0, 9.7, -0.5, 9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+
+CreateStairwell 13, -155, 15, 37, 55
+CutStairwell 13, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+<Floors 37 to 55>
+
+#Stairs
+if[%floor% ! 55] AddStairs 13, StairsLower, cement, right, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 55] AddStairs 13, StairsUpper, cement, left, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 37]AddStairsFloor 13, Floor, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% ! 37]AddStairsFloor 13, LandingLower, cement, 0.5, 4.5, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% ! 55]AddStairsFloor 13, LandingUpper, cement, 0.5, -9.9, -4.9, -4.5, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 55]AddStairsFloor 13, Ceiling, cement, 0.5, -9.9, -4.9, 9.9, 4.9, %height%, %height%, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 13, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 13, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 13, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 13, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 13, StairsDoor, 0.2, 6, 10 - 2.75, -5.065, 3.5, 8, 0, 1, 1
+if[%floor% = 37] AddStairsDoor 13, StairsDoor, 0.2, 6, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 55] AddStairsWall 13, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 55] AddStairsWall 13, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 55] AddStairsWall 13, Railing1, RailingA, 0, 5, 0, 5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 13, SignTop, StairwellHSign, 0, 9.7, -0.5, 9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 13, SignBottom, FloorSgn%floor%, 0, 9.7, -0.5, 9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+#===================================================================================================================================================================================
+#Stairwell 14
+#===================================================================================================================================================================================
+CreateStairwell 14, -165, 295, -2, 17
+CutStairwell 14, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+
+<Floor -2>
+
+#Stairs
+AddStairs 14, StairsLower, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 14, StairsIntermediate, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 14, StairsUpper, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 14, LandingLower, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 14, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 14, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 14, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 14, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 14, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 14, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 14, StairsDoor, 0.2, 6, -10 + 2.75, -5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 14, Railing1, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 14, Railing2, RailingA, 0, 3.9, -0.01, -3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 14, Railing3, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 14, SignTop, StairwellISign, 0, -9.7, -3, -9.7, -2, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 14, SignBottom, FloorSgn%floor%, 0, -9.7, -3, -9.7, -2, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 14, StairsLower, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 14, StairsIntermediate, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 14, StairsUpper, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 14, LandingLower, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 14, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 14, LandingUpper, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 14, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 14, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 14, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight% + 1, %fullheight% + 1, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 14, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 14, StairsDoor, 0.2, 6, 10 - 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 14, Railing1, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 14, Railing2, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 14, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 14, SignTop, StairwellISign, 0, 9.7, -3, 9.7, -2, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 14, SignBottom, FloorSgn%floor%, 0, 9.7, -3, 9.7, -2, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+
+<Floor 0>
+#Stairs
+AddStairs 14, StairsLower, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 14, StairsIntermediate, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 14, StairsUpper, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 14, LandingLower, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 0, 0, 1, 1
+AddStairsFloor 14, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 14, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 14, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 14, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+#AddStairsWall 14, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 14, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 14, StairsDoor, 0.2, 1, -10, 2.5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 14, Railing1, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 14, Railing2, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 14, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 14, SignTop, StairwellISign, 0, -9.7, -3, -9.7, -2, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 14, SignBottom, FloorSgn%floor%, 0, -9.7, -3, -9.7, -2, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 17>
+
+#Stairs
+if[%floor% ! 17] AddStairs 14, StairsLower, cement, right, 0, 2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 17] AddStairs 14, StairsUpper, cement, left, 0, -2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 14, LandingLower, cement, 0.5, 4.0, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 14, LandingLower, cement, 0.5, 4.5, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% ! 17] AddStairsFloor 14, LandingUpper, cement, 0.5, -9.9, -4.9, -4.5, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 17] AddStairsFloor 14, Ceiling, cement, 0.5, -9.9, -4.9, 9.9, 4.9, %height%, %height%, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 14, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 14, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+#AddStairsWall 14, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 14, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 14, StairsDoor, 0.2, 6, 10 - 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 17] AddStairsWall 14, Railing1, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 17] AddStairsWall 14, Railing2, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 17] AddStairsWall 14, Railing1, RailingA, 0, 5, 0, 5, 5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 14, SignTop, StairwellISign, 0, 9.7, -0.5, 9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 14, SignBottom, FloorSgn%floor%, 0, 9.7, -0.5, 9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+#===================================================================================================================================================================================
+#Stairwell 15
+#===================================================================================================================================================================================
+CreateStairwell 15, -165, -295, -2, 17
+CutStairwell 15, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+<Floor -2>
+
+#Stairs
+AddStairs 15, StairsLower, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 15, StairsIntermediate, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 15, StairsUpper, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 15, LandingLower, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 15, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 15, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 15, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 15, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 15, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 15, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 15, StairsDoor, 0.2, 6, -10 + 2.75, 5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 15, Railing1, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 15, Railing2, RailingA, 0, 3.9, -0.01, -3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 15, Railing3, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 15, SignTop, StairwellJSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 15, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 15, StairsLower, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 15, StairsIntermediate, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 15, StairsUpper, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 15, LandingLower, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 15, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 15, LandingUpper, cement, 0.5, 3.9, -4.95, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 15, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 15, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight% + 1.5, %fullheight% + 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 15, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 15, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 15, StairsDoor, 0.2, 6, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 15, Railing1, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 15, Railing2, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 15, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 15, SignTop, StairwellJSign, 0, 9.7, -3, 9.7, -2, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 15, SignBottom, FloorSgn%floor%, 0, 9.7, -3, 9.7, -2, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor 0>
+#Stairs
+AddStairs 15, StairsLower, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 15, StairsIntermediate, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 15, StairsUpper, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 15, LandingLower, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 0, 0, 1, 1
+AddStairsFloor 15, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 15, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 15, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+#AddStairsWall 15, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 15, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 15, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 15, StairsDoor, 0.2, 1, -10, -2.5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 15, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 15, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 15, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 15, SignTop, StairwellJSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 15, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 17>
+
+#Stairs
+if[%floor% ! 17] AddStairs 15, StairsLower, cement, right, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 17] AddStairs 15, StairsUpper, cement, left, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 15, LandingLower, cement, 0.5, 4.0, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 15, LandingLower, cement, 0.5, 4.5, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% ! 17] AddStairsFloor 15, LandingUpper, cement, 0.5, -9.9, -4.9, -4.5, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 17] AddStairsFloor 15, Ceiling, cement, 0.5, -9.9, -4.9, 9.9, 4.9, %height%, %height%, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 15, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+#AddStairsWall 15, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 15, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 15, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 15, StairsDoor, 0.2, 5, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 17] AddStairsWall 15, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 17] AddStairsWall 15, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 17] AddStairsWall 15, Railing1, RailingA, 0, 5, 0, 5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 15, SignTop, StairwellJSign, 0, 9.7, -0.5, 9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 15, SignBottom, FloorSgn%floor%, 0, 9.7, -0.5, 9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+
+#===================================================================================================================================================================================
+#Stairwell 16
+#===================================================================================================================================================================================
+CreateStairwell 16, -510, -290, 1, 17
+CutStairwell 16, -14.835, -9.835, 14.835, 9.835, 0, 5
+
+<Floors 1 to 17>
+
+#Stairs
+if[%floor% ! 17] AddStairs 16, StairsLower, cement, right, 0, -5, 9.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 17] AddStairs 16, StairsUpper, cement, left, 0, 5, 9.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 16, LandingLower, cement, 0.5, -14.9, -9.9, 14.9, 9.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 16, LandingLower, cement, 0.5, 4.5, -9.9, 14.9, 9.9, 0, 0, 1, 1
+if[%floor% ! 17] AddStairsFloor 16, LandingUpper, cement, 0.5, -14.9, -9.9, -4.5, 9.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 17] AddStairsFloor 16, Ceiling, cement, 0.5, -14.9, -9.9, 14.9, 9.9, %height%, %height%, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 16, LeftWall, StairsWall, 0.3, -14.835, -9.835, -14.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+#AddStairsWall 16, FrontWall, StairsWall, 0.3, -14.835, -9.835, 14.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 16, BackWall, StairsWall, 0.3, -14.835, 9.835, 14.835, 9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 16, RightWall, StairsWall, 0.3, 14.835, -9.835, 14.835, 9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 16, StairsDoor, 0.2, 3, 15, -5 + 1.75, 3.5, 8, 0, 1, 1
+AddStairsDoor 16, StairsDoor, 0.2, 2, 15, -5 - 1.75, 3.5, 8, 0, 1, 1
+
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 17] AddStairsWall 16, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 17] AddStairsWall 16, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+if[%floor% < 17] AddStairsWall 16, Railing3, RailingA, 0, -5, -5.01, 5, -5.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 17] AddStairsWall 16, Railing4, RailingA, 0, -5, 5.01, 5, 5.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 17] AddStairsWall 16, Railing1, RailingA, 0, 5, 0, 5, -10, 3.5, 3.5, 0, 0, 2, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 16, SignTop, StairwellKSign, 0, 14.7, 4, 14.7, 5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 16, SignBottom, FloorSgn%floor%, 0, 14.7, 4, 14.7, 5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+#===================================================================================================================================================================================
+#Stairwell 17
+#===================================================================================================================================================================================
+CreateStairwell 17, -510, 290, 1, 17
+CutStairwell 17, -14.835, -9.835, 14.835, 9.835, 0, 5
+
+<Floors 1 to 17>
+
+#Stairs
+if[%floor% ! 17] AddStairs 17, StairsLower, cement, right, 0, 5, 9.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 17] AddStairs 17, StairsUpper, cement, left, 0, -5, 9.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 17, LandingLower, cement, 0.5, -14.9, -9.9, 14.9, 9.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 17, LandingLower, cement, 0.5, 4.5, -9.9, 14.9, 9.9, 0, 0, 1, 1
+if[%floor% ! 17] AddStairsFloor 17, LandingUpper, cement, 0.5, -14.9, -9.9, -4.5, 9.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 17] AddStairsFloor 17, Ceiling, cement, 0.5, -14.9, -9.9, 14.9, 9.9, %height%, %height%, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 17, LeftWall, StairsWall, 0.3, -14.835, -9.835, -14.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 17, FrontWall, StairsWall, 0.3, -14.835, -9.835, 14.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+#AddStairsWall 17, BackWall, StairsWall, 0.3, -14.835, 9.835, 14.835, 9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 17, RightWall, StairsWall, 0.3, 14.835, -9.835, 14.835, 9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 17, StairsDoor, 0.2, 3, 15, 5 + 1.75, 3.5, 8, 0, 1, 1
+AddStairsDoor 17, StairsDoor, 0.2, 2, 15, 5 - 1.75, 3.5, 8, 0, 1, 1
+
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 17] AddStairsWall 17, Railing1, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 17] AddStairsWall 17, Railing2, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+if[%floor% < 17] AddStairsWall 17, Railing3, RailingA, 0, -5, 5.01, 5, 5.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 17] AddStairsWall 17, Railing4, RailingA, 0, -5, -5.01, 5, -5.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 17] AddStairsWall 17, Railing1, RailingA, 0, 5, 0, 5, 10, 3.5, 3.5, 0, 0, 2, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 17, SignTop, StairwellLSign, 0, 14.7, -5, 14.7, -4, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 17, SignBottom, FloorSgn%floor%, 0, 14.7, -5, 14.7, -4, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+#===================================================================================================================================================================================
+#Stairwell 18
+#===================================================================================================================================================================================
+CreateStairwell 18, -485, -135, -2, 17
+CutStairwell 18, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+<Floor -2>
+
+#Stairs
+AddStairs 18, StairsLower, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 18, StairsIntermediate, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 18, StairsUpper, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 18, LandingLower, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 18, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 18, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 18, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 18, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 18, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 18, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 18, StairsDoor, 0.2, 6, -10 + 2.75, 5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 18, Railing1, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 18, Railing2, RailingA, 0, 3.9, -0.01, -3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 18, Railing3, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 18, SignTop, StairwellMSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 18, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 18, StairsLower, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 18, StairsIntermediate, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 18, StairsUpper, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 18, LandingLower, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 18, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 18, LandingUpper, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 18, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 18, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 18, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 18, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 18, StairsDoor, 0.2, 6, 10 - 2.75, 5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 18, Railing1, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 18, Railing2, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 18, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 18, SignTop, StairwellMSign, 0, 9.7, 2, 9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 18, SignBottom, FloorSgn%floor%, 0, 9.7, 2, 9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+
+<Floor 0>
+#Stairs
+AddStairs 18, StairsLower, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 18, StairsIntermediate, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 18, StairsUpper, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 18, LandingLower, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 0, 0, 1, 1
+AddStairsFloor 18, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 18, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 18, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 18, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 18, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 18, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 18, StairsDoor, 0.2, 1, -10, -2.5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 18, Railing1, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 18, Railing2, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 18, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 18, SignTop, StairwellMSign, 0, -9.7, 2, -9.7, 3, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 18, SignBottom, FloorSgn%floor%, 0, -9.7, 2, -9.7, 3, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 17>
+
+#Stairs
+if[%floor% ! 17] AddStairs 18, StairsLower, cement, right, 0, -2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 17] AddStairs 18, StairsUpper, cement, left, 0, 2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 18, LandingLower, cement, 0.5, 4.0, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 18, LandingLower, cement, 0.5, 4.5, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% ! 17] AddStairsFloor 18, LandingUpper, cement, 0.5, -9.9, -4.9, -4.5, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 17] AddStairsFloor 18, Ceiling, cement, 0.5, -9.9, -4.9, 9.9, 4.9, %height%, %height%, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 18, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 18, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 18, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 18, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+if[%floor% < 15]AddStairsDoor 18, StairsDoor, 0.2, 5, 10 - 2.75, 5, 3.5, 8, 0, 1, 1
+if[%floor% = 15]AddStairsDoor 18, StairsDoor, 0.2, 7, 10 - 2.75, 5, 3.5, 8, 0, 1, 1
+if[%floor% = 15]AddStairsDoor 18, StairsDoor, 0.2, 1, 10, 2.5, 3.5, 8, 0, 1, 1
+if[%floor% = 16]AddStairsDoor 18, StairsDoor, 0.2, 5, 10 - 2.75, 5, 3.5, 8, 0, 1, 1
+if[%floor% = 17]AddStairsDoor 18, StairsDoor, 0.2, 5, 10 - 2.75, 5, 3.5, 8, 0, 1, 1
+
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 17] AddStairsWall 18, Railing1, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 17] AddStairsWall 18, Railing2, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 17] AddStairsWall 18, Railing1, RailingA, 0, 5, 0, 5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 18, SignTop, StairwellMSign, 0, 9.7, -0.5, 9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 18, SignBottom, FloorSgn%floor%, 0, 9.7, -0.5, 9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+#===================================================================================================================================================================================
+#Stairwell 19
+#===================================================================================================================================================================================
+CreateStairwell 19, -485, 135, -2, 17
+CutStairwell 19, -9.835, -4.835, 9.835, 4.835, 0, 5
+
+<Floor -2>
+
+#Stairs
+AddStairs 19, StairsLower, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 19, StairsIntermediate, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 19, StairsUpper, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 19, LandingLower, cement, 0.5, -9.9, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 19, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 19, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 19, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 19, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 19, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 19, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 19, StairsDoor, 0.2, 6, -10 + 2.75, 5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 19, Railing1, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 19, Railing2, RailingA, 0, 3.9, -0.01, -3.9, -0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 19, Railing3, RailingA, 0, 3.9, 0.01, -3.9, 0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 19, SignTop, StairwellNSign, 0, -9.7, -3, -9.7, -2, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 19, SignBottom, FloorSgn%floor%, 0, -9.7, -3, -9.7, -2, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 19, StairsLower, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 19, StairsIntermediate, cement, left, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 19, StairsUpper, cement, right, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 19, LandingLower, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 0, 0, 1, 1
+AddStairsFloor 19, LandingIntermediate, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 19, LandingUpper, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 19, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 19, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 19, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 19, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 19, StairsDoor, 0.2, 6, 10 - 2.75, -5.065, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 19, Railing1, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 5.5, 0, 1, 1
+AddStairsWall 19, Railing2, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 5.5, 11.25, 1, 1
+AddStairsWall 19, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, %fullheight%, 11.25, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 19, SignTop, StairwellNSign, 0, 9.7, -3, 9.7, -2, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 19, SignBottom, FloorSgn%floor%, 0, 9.7, -3, 9.7, -2, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor 0>
+#Stairs
+AddStairs 19, StairsLower, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 19, StairsIntermediate, cement, right, 0, 2.5, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 19, StairsUpper, cement, left, 0, -2.5, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 19, LandingLower, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 0, 0, 1, 1
+AddStairsFloor 19, LandingIntermediate, cement, 0.5, 3.95, -4.9, 9.9, 4.9, 5.75, 5.75, 1, 1
+AddStairsFloor 19, LandingUpper, cement, 0.5, -9.9, -4.9, -3.95, 4.9, 11.25, 11.25, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 19, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 19, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 19, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 19, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+AddStairsDoor 19, StairsDoor, 0.2, 1, -10, 2.5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 19, Railing1, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 19, Railing2, RailingA, 0, -3.9, 0.01, 3.9, 0.01, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 19, Railing3, RailingA, 0, -3.9, -0.01, 3.9, -0.01, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 19, SignTop, StairwellNSign, 0, -9.7, -3, -9.7, -2, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 19, SignBottom, FloorSgn%floor%, 0, -9.7, -3, -9.7, -2, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 17>
+
+#Stairs
+if[%floor% ! 17] AddStairs 19, StairsLower, cement, right, 0, 2.5, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 17] AddStairs 19, StairsUpper, cement, left, 0, -2.5, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+if[%floor% = 1]AddStairsFloor 19, LandingLower, cement, 0.5, 4.0, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% > 1]AddStairsFloor 19, LandingLower, cement, 0.5, 4.5, -4.9, 9.9, 4.9, 0, 0, 1, 1
+if[%floor% ! 17] AddStairsFloor 19, LandingUpper, cement, 0.5, -9.9, -4.9, -4.5, 4.9, %11% * 9, %11% * 9, 1, 1
+if[%floor% = 17] AddStairsFloor 19, Ceiling, cement, 0.5, -9.9, -4.9, 9.9, 4.9, %height%, %height%, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 19, LeftWall, StairsWall, 0.3, -9.835, -4.835, -9.835, 4.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 19, FrontWall, StairsWall, 0.3, -9.835, -4.835, 9.835, -4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 19, BackWall, StairsWall, 0.3, -9.835, 4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 19, RightWall, StairsWall, 0.3, 9.835, -4.835, 9.835, 4.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+	
+if[%floor% < 15]AddStairsDoor 19, StairsDoor, 0.2, 8, 10 - 2.75, -5, 3.5, 8, 0, 1, 1
+if[%floor% = 15]AddStairsDoor 19, StairsDoor, 0.2, 6, 10 - 2.75, -5, 3.5, 8, 0, 1, 1
+if[%floor% = 15]AddStairsDoor 19, StairsDoor, 0.2, 4, 10, -2.5, 3.5, 8, 0, 1, 1
+if[%floor% = 16]AddStairsDoor 19, StairsDoor, 0.2, 8, 10 - 2.75, -5, 3.5, 8, 0, 1, 1
+if[%floor% = 17]AddStairsDoor 19, StairsDoor, 0.2, 8, 10 - 2.75, -5, 3.5, 8, 0, 1, 1
+
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 17] AddStairsWall 19, Railing1, RailingA, 0, -5, -0.01, 5, -0.01, 3.5, 3.5, %1% * 10, 0, 1, 1
+if[%floor% < 17] AddStairsWall 19, Railing2, RailingA, 0, -5, 0.01, 5, 0.01, 3.5, 3.5, %1% * 10, %1% * 20, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 17] AddStairsWall 19, Railing1, RailingA, 0, 5, 0, 5, -5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 19, SignTop, StairwellNSign, 0, 9.7, -0.5, 9.7, 0.5, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 19, SignBottom, FloorSgn%floor%, 0, 9.7, -0.5, 9.7, 0.5, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+
+#===================================================================================================================================================================================
+#Stairwell 20
+#===================================================================================================================================================================================
+CreateStairwell 20, -160, 0, -2, 16
+CutStairwell 20, -4.835, -9.835, 4.835, 9.835, 0, 5
+
+
+<Floor -2>
+
+#Stairs
+AddStairs 20, StairsLower, cement, front, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 20, StairsIntermediate, cement, back, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 20, StairsUpper, cement, front, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 20, LandingLower, cement, 0.5, -4.9, -9.9, 4.9, 9.9, 0, 0, 1, 1
+AddStairsFloor 20, LandingIntermediate, cement, 0.5, -4.9, 3.95, 4.9, 9.9, 5.75, 5.75, 1, 1
+AddStairsFloor 20, LandingUpper, cement, 0.5, -4.9, -9.9, 4.9, -3.95, 11.25, 11.25, 1, 1
+
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 20, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 20, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 20, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 20, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 20, StairsDoor, 0.2, 6, 2.5, -10, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 20, Railing1, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 20, Railing2, RailingA, 0, 0.01, -3.9, 0.01, 3.9, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 20, Railing3, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 20, SignTop, StairwellOSign, 0, -3, -9.7, -2, -9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 20, SignBottom, FloorSgn%floor%, 0, -3, -9.7, -2, -9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floor -1>
+
+#Stairs
+AddStairs 20, StairsLower, cement, back, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 20, StairsIntermediate, cement, front, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 20, StairsUpper, cement, back, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+#Syntax: AddStairs number, name, riser_texture, tread_texture, direction, CenterX, CenterZ, width, risersize, treadsize, num_stairs, voffset, tw, th
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 20, LandingLower, cement, 0.5, -4.9, 3.95, 4.9, 9.9, 0, 0, 1, 1
+AddStairsFloor 20, LandingIntermediate, cement, 0.5, -4.9, -9.9, 4.9, -3.95, 5.75, 5.75, 1, 1
+AddStairsFloor 20, LandingUpper, cement, 0.5, -4.9, 3.95, 4.9, 9.9, 11.25, 11.25, 1, 1
+
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 20, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 20, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 20, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 20, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight% - 1.5, %fullheight% - 1.5, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 20, StairsDoor, 0.2, 3, -5, 10  - 2.5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 20, Railing1, RailingA, 0, 0.01, 3.9, 0.01, -3.9, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 20, Railing2, RailingA, 0, -0.01, 3.9, -0.01, -3.9, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 20, Railing3, RailingA, 0, 0.01, 3.9, 0.01, -3.9, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 20, SignTop, StairwellOSign, 0, -3, 9.7, -2, 9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 20, SignBottom, FloorSgn%floor%, 0, -3, 9.7, -2, 9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+
+<Floor 0>
+
+#Stairs
+AddStairs 20, StairsLower, cement, front, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 0, 0, 0
+AddStairs 20, StairsIntermediate, cement, back, -2.5, 0, 4.95, 0.72, 9 / 8, 8, 5.5, 0, 0
+AddStairs 20, StairsUpper, cement, front, 2.5, 0, 4.95, 0.72, 9 / 8, 8, 11.25, 0, 0
+
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 20, LandingLower, cement, 0.5, -4.9, -9.9, 4.9, -3.95, 0, 0, 1, 1
+AddStairsFloor 20, LandingIntermediate, cement, 0.5, -4.9, 3.95, 4.9, 9.9, 5.75, 5.75, 1, 1
+AddStairsFloor 20, LandingUpper, cement, 0.5, -4.9, -9.9, 4.9, -3.95, 11.25, 11.25, 1, 1
+
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 20, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 20, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 20, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 20, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+AddStairsDoor 20, StairsDoor, 0.2, 3, -5, -10 + 2.5, 3.5, 8, 0, 1, 1
+	
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+AddStairsWall 20, Railing1, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, 0, 5.5, 1, 1
+AddStairsWall 20, Railing2, RailingA, 0, 0.01, -3.9, 0.01, 3.9, 3.5, 3.5, 11.25, 5.5, 1, 1
+AddStairsWall 20, Railing3, RailingA, 0, -0.01, -3.9, -0.01, 3.9, 3.5, 3.5, 11.25, %fullheight%, 1, 1
+
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 20, SignTop, StairwellOSign, 0, -0.5, -9.7, 0.5, -9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 20, SignBottom, FloorSgn%floor%, 0, -0.5, -9.7, 0.5, -9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloor>
+
+<Floors 1 to 16>
+#Stairs
+if[%floor% ! 16] AddStairs 20, StairsLower, cement, back, -2.5, 0, 4.95, %11%, 9 / 8, 9, 0, 0, 0
+if[%floor% ! 16] AddStairs 20, StairsUpper, cement, front, 2.5, 0, 4.95, %11%, 9 / 8, 9, %11% * 9, 0, 0
+
+#Landings
+SetAutoSize = true, true
+DrawWalls = true, true, true, true, true, true
+FloorOrientation = top
+AddStairsFloor 20, LandingLower, cement, 0.5, -4.835, 4.5, 4.835, 9.835, 0, 0, 1, 1
+#AddStairsFloor 20, LandingLower, cement, 0.5, -4.835, -9.835, 4.835, 9.835, 0, 0, 1, 1
+if[%floor% ! 16] AddStairsFloor 20, LandingUpper, cement, 0.5, -4.835, -9.835, 4.835, -4.5, %11% * 9, %11% * 9, 1, 1
+
+#Stair Walls
+SetAutoSize = true, false
+WallOrientation = right
+DrawWalls = false, true, false, false, false, false
+AddStairsWall 20, LeftWall, StairsWall, 0.3, -4.835, -9.835, -4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 20, FrontWall, StairsWall, 0.3, -4.835, -9.835, 4.835, -9.835, %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+WallOrientation = left
+DrawWalls = true, false, false, false, false, false
+AddStairsWall 20, BackWall, StairsWall, 0.3, -4.835, 9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+AddStairsWall 20, RightWall, StairsWall, 0.3, 4.835, -9.835, 4.835, 9.835,  %fullheight%, %fullheight%, -%interfloorheight%, -%interfloorheight%, 0, 0
+SetAutoSize = true, true
+
+if[%floor% ! 16]AddStairsDoor 20, StairsDoor, 0.2, 3, -5, 10  - 2.5, 3.5, 8, 0, 1, 1
+if[%floor% = 16]AddStairsDoor 20, StairsDoor, 0.2, 2, 5, 10  - 2.5, 3.5, 8, 0, 1, 1
+
+#railings
+SetAutoSize = false, false
+DrawWalls = true, true, false, false, false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+if[%floor% < 16] AddStairsWall 20, Railing1, RailingA, 0, 0.01, 5, 0.01, -5, 3.5, 3.5, 0, %1% * 10, 1, 1
+if[%floor% < 16] AddStairsWall 20, Railing2, RailingA, 0, -0.01, 5, -0.01, -5, 3.5, 3.5, %1% * 20, %1% * 10, 1, 1
+SetTextureMapping 0, 0, 0, 1, 2, 0, 2, 2, 1
+if[%floor% = 16] AddStairsWall 20, Railing1, RailingA, 0, 0, 5, -4.5, 5, 3.5, 3.5, 0, 0, 1, 1
+ResetTextureMapping = true
+SetAutoSize = true, true
+DrawWalls = true, true, false, false, false, false
+
+#Signs
+SetAutoSize = false, false
+AddStairsWall 20, SignTop, StairwellOSign, 0, -0.5, 9.7, 0.5, 9.7, 0.25, 0.25, 5, 5, 1, 1
+AddStairsWall 20, SignBottom, FloorSgn%floor%, 0, -0.5, 9.7, 0.5, 9.7, 0.75, 0.75, 4.25, 4.25, 1, 1
+SetAutoSize = true, true
+<EndFloors>
+
+#===================================================================================================================================================================================
+#Pool Stairs
+#===================================================================================================================================================================================
+CreateStairwell 21, 0, 0, 0, 2
+<Floor 0>
+
+AddStairs 21, PoolStairsN, cement, front, 355, 76.49, 19.95, 0.6071428571428571, 1, 28, 0, 0, 0
+AddStairs 21, PoolStairsS, cement, back, 355, -76.49, 19.95, 0.6071428571428571, 1, 28, 0, 0, 0
+
+#railings
+SetAutoSize = false, false
+SetTextureMapping 0, 0, 0, 1, 3, 0, 2, 3, 1
+#AddStairsWall 21, Railing1, RailingA, 0, -0.01, 3.9, -0.01, -3.9, 3.5, 3.5, 0, 5.5, 1, 1
+AddWall Railing2101, RailingA, 0, 365, 63, 365, 90, 3.5, 3.5, 0.6, 17, 3, 1, false
+AddWall Railing2102, RailingA, 0, 355, 63, 355, 90, 3.5, 3.5, 0.6, 17, 3, 1, false
+AddWall Railing2103, RailingA, 0, 345, 63, 345, 80, 3.5, 3.5, 0.6, 12, 2, 1, false
+
+AddWall Railing2104, RailingA, 0, 365, -63, 365, -90, 3.5, 3.5, 0.6, 17, 3, 1, false
+AddWall Railing2105, RailingA, 0, 355, -63, 355, -90, 3.5, 3.5, 0.6, 17, 3, 1, false
+AddWall Railing2106, RailingA, 0, 345, -63, 345, -80, 3.5, 3.5, 0.6, 12, 2, 1, false
+
+ResetTextureMapping = true
+SetAutoSize = true, true
+<EndFloor>

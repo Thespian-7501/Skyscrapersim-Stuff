@@ -1,0 +1,548 @@
+#Palace Grand Lots
+#(c) 2025, Skyscraper Simulator Showcase
+
+#--------------------------------------------------------------------------------------
+#<Include data/scripts/elevator_doors.txt>
+<Include SROC/Scripts/r1_script.txt>
+<Include ObjectPlus/Scripts/OP_Script1.txt>
+<Include ObjectPlus/Scripts/OP_Script2.txt>
+
+#Globals
+<Globals>
+    Name = Palace Grand Lots
+    Designer = 
+    Location = 
+    Description = 
+    Version = 2
+    HorizScale = 1
+    CameraFloor = 0
+    CameraPosition = 0, 0
+    CameraRotation = 0, 0, 0
+    Sky = night
+	Location = 25, -80
+<EndGlobals>
+
+<Textures>
+#Core
+Load data/grid.png, Grid, 0.1, 0.1
+Load data/S3/ConcreteRoads/1lane2x.jpg, 1Lane2X, 1, 1, force
+Load data/S3/ConcreteRoads/1lane2z.jpg, 1Lane2Z, 1, 1, force
+Load data/S3/ConcreteRoads/2lane2centerx.jpg, 2LaneCenter2X, 1, 1, force
+Load data/S3/ConcreteRoads/2lane2centerz.jpg, 2LaneCenter2Z, 1, 1, force
+Load data/S3/ConcreteRoads/2lane2x.jpg, 2Lane2X, 1, 1, force
+Load data/S3/ConcreteRoads/2lane2z.jpg, 2Lane2Z, 1, 1, force
+Load data/EG881/grass2.jpg, Grass, 0.125, 0.125
+Load data/S3/ConcreteRoads/squarex.jpg, SquareX, 0.1, 0.1
+Load data/EG881/Parking/bluehandicapsignx.png, HandicapX, 1, 1, false
+Load data/EG881/Parking/bluehandicapsignz.png, Handicapz, 1, 1, false
+Load data/EG881/Parking/vanacc_parkingislandx.png, HandicapIslX, 1, 1, false
+Load data/EG881/Parking/vanacc_parkingislandz.png, HandicapIslZ, 1, 1, false
+Load data/walkway.jpg, Walkway, 0.03125, 0.03125
+Load data/S3/handicapparkingspacex.png, HandicapSpaceX, 1, 1, false
+Load data/S3/handicapparkingspacez.png, HandicapSpaceZ, 1, 1, false
+Load data/EG881/parkingspacex.png, ParkingSpaceXB, 1, 1, false
+Load data/EG881/parkingspacez.png, ParkingSpaceZB, 1, 1, false
+Load data/S3/sqltgraypaver.jpg, GrayBlockWall, 0.2, 0.2, false
+Load data/S3/ConcreteRoads/2lane1z.jpg, 2Lane1Z, 1, 1, force
+Load data/S3/ConcreteRoads/2lane1x.jpg, 2Lane1X, 1, 1, force
+Load data/EG881/cem_tr2d.jpg, Concrete1, 0.075225, 0.0625
+
+
+#Trees
+Load data/S3/Trees/coconutpalm_short.png, coconutpalmshort, 1, 1, force
+Load data/S3/Trees/coconutpalm_tall.png, coconutpalmtall, 1, 1, force
+Load data/S3/Trees/coconutpalm_medium.png, coconutpalmmedium, 1, 1, force
+Load data/S3/Trees/coconutpalm2.png, coconutpalm2, 1, 1, force
+Load data/S3/Trees/pinetree1.png, PineTree1, 1, 1, force
+Load data/S3/Trees/OakTree.png, OakTree, 1, 1, force
+Load data/S3/Trees/datepalm.png, datepalm, 1, 1, force
+Load data/EG881/Trees_Other/tree1_bush.gif, bush, 1, 1, force
+Load data/EG881/Trees_Summer/BradfordPear1.png, PearTree, 1, 1, force
+Load data/EG881/tree1.gif, ThinTree, 1, 1, force
+Load data/glasselevator1.gif, RailingA, 0.25, 1
+<EndTextures>
+
+
+#Floor Assignments
+
+
+<Floor 0>
+    ID = 1
+    Name = 1
+    Type = Lobby
+    Height = 12.5
+    InterfloorHeight = 2.5
+    Altitude = -2.4
+	Group = -1
+    Group = 1
+	Group = 2
+	Group = 3
+	Group = 4
+<EndFloor>
+
+<Floor 1>
+    ID = 2
+    Name = 2
+    Type = Lobby
+	Height = 12.5
+    InterfloorHeight = 2.5
+	Group = -1
+    Group = 0
+	Group = 2
+	Group = 3
+	Group = 4
+<EndFloor>
+
+
+<Floor 0>
+AddFloor Sidewalk101, Walkway, 0.5, 1660, -160, 1900, -150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk102, Walkway, 0.5, 1260, -160, 1560, -150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk103, Walkway, 0.5, 1380, -150, 1410, -140, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk104, Walkway, 0.5, 1030, -160, 1260, -140, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk105, Walkway, 0.5, 1000, -160, 1030, -130, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk106, Walkway, 0.5, 980, -160, 1000, -150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk107, Walkway, 0.5, 980, -450, 990, -150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk108, Walkway, 0.5, 730, -450, 980, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk109, Walkway, 0.5, 680, -450, 690, -305, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk110, Walkway, 0.5, 680, -305, 720, -255, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk111, Walkway, 0.5, 680, -255, 690, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk112, Walkway, 0.5, 650, -190, 700, -130, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk114, Walkway, 0.5, 550, -160, 650, -150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk115, Walkway, 0.5, 520, -160, 550, -130, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk116, Walkway, 0.5, 510, -180, 520, -150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk117, Walkway, 0.5, 450, -190, 520, -180, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk118, Walkway, 0.5, 390, -190, 420, -130, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Road101, 1Lane2X, 0.5, 1020, -190, 1900, -160, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road102, SquareX, 0.5, 990, -190, 1020, -160, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road103, 1Lane2Z, 0.5, 990, -450, 1020, -190, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road104, SquareX, 0.5, 990, -480, 1020, -450, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road105, 1Lane2X, 0.5, 1020, -480, 1900, -450, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road106, SquareX, 0.5, 1560, -160, 1660, -100, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road107, 2LaneCenter2Z, 0.5, 1900, -160, 1970, 160, %interfloorheight%, %interfloorheight% + 15, False, True, 6, 1, True
+AddFloor Road108, 2LaneCenter2Z, 0.5, 1900, -450, 1970, -190, %interfloorheight%, %interfloorheight%, False, True, 6, 1, True
+AddFloor Road109, SquareX, 0.5, 1900, -190, 1970, -160, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road110, SquareX, 0.5, 1900, -480, 1970, -450, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road111, 1Lane2X, 0.5, 680, -480, 990, -450, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road112, 2LaneCenter2Z, 0.5, 1900, 480, 1970, 800, %interfloorheight% + 15, %interfloorheight%, False, True, 6, 1, True
+
+AddFloor Lot101, SquareX, 0.5, 1030, -440, 1870, -200, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101A, SquareX, 0.5, 1050, -200, 1080, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101B, SquareX, 0.5, 1120, -200, 1150, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101C, SquareX, 0.5, 1190, -200, 1220, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101D, SquareX, 0.5, 1260, -200, 1290, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101E, SquareX, 0.5, 1330, -200, 1360, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101F, SquareX, 0.5, 1400, -200, 1430, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101G, SquareX, 0.5, 1470, -200, 1500, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101H, SquareX, 0.5, 1540, -200, 1570, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101I, SquareX, 0.5, 1610, -200, 1640, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101J, SquareX, 0.5, 1680, -200, 1710, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101K, SquareX, 0.5, 1750, -200, 1780, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101L, SquareX, 0.5, 1820, -200, 1850, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101M, SquareX, 0.5, 1050, -450, 1080, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101N, SquareX, 0.5, 1120, -450, 1150, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101O, SquareX, 0.5, 1190, -450, 1220, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101P, SquareX, 0.5, 1260, -450, 1290, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101Q, SquareX, 0.5, 1330, -450, 1360, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101R, SquareX, 0.5, 1400, -450, 1430, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101S, SquareX, 0.5, 1470, -450, 1500, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101T, SquareX, 0.5, 1540, -450, 1570, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101U, SquareX, 0.5, 1610, -450, 1640, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101V, SquareX, 0.5, 1680, -450, 1710, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101W, SquareX, 0.5, 1750, -450, 1780, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101X, SquareX, 0.5, 1820, -450, 1850, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+
+AddFloor ParkingSpace101, ParkingSpaceXB, 0.5, 1030, -440, 1050, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace102, ParkingSpaceXB, 0.5, 1080, -440, 1100, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace103, ParkingSpaceXB, 0.5, 1100, -440, 1120, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace104, ParkingSpaceXB, 0.5, 1150, -440, 1170, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace105, ParkingSpaceXB, 0.5, 1170, -440, 1190, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace106, ParkingSpaceXB, 0.5, 1220, -440, 1240, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace107, ParkingSpaceXB, 0.5, 1240, -440, 1260, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace108, ParkingSpaceXB, 0.5, 1290, -440, 1310, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace109, ParkingSpaceXB, 0.5, 1310, -440, 1330, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace110, ParkingSpaceXB, 0.5, 1360, -440, 1380, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace111, ParkingSpaceXB, 0.5, 1380, -440, 1400, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace112, ParkingSpaceXB, 0.5, 1430, -440, 1450, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace115, ParkingSpaceXB, 0.5, 1450, -440, 1470, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace116, ParkingSpaceXB, 0.5, 1500, -440, 1520, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace117, ParkingSpaceXB, 0.5, 1520, -440, 1540, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace118, ParkingSpaceXB, 0.5, 1570, -440, 1590, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace119, ParkingSpaceXB, 0.5, 1590, -440, 1610, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace120, ParkingSpaceXB, 0.5, 1640, -440, 1660, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace121, ParkingSpaceXB, 0.5, 1660, -440, 1680, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace122, ParkingSpaceXB, 0.5, 1710, -440, 1730, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace123, ParkingSpaceXB, 0.5, 1730, -440, 1750, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace124, ParkingSpaceXB, 0.5, 1780, -440, 1800, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+AddFloor ParkingSpace125, ParkingSpaceXB, 0.5, 1800, -440, 1820, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 24, True
+AddFloor ParkingSpace126, ParkingSpaceXB, 0.5, 1850, -440, 1870, -200, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 24, True
+
+AddWall DividerWall101, GrayBlockWall, 0, 1560, -100, 1660, -100, %fullheight% + 4, %fullheight% + 4, 2.5, 2.5, 0, 0, True
+AddWall DividerWall102, GrayBlockWall, 0, 1660, -130, 1660, -100, %fullheight% + 4, %fullheight% + 4, 2.5, 2.5, 0, 0, True
+AddWall DividerWall103, GrayBlockWall, 0, 1660, -130, 1880, -130, %fullheight% + 4, %fullheight% + 4, 2.5, 2.5, 0, 0, True
+AddWall DividerWall104, GrayBlockWall, 0, 1880, -130, 1880, 160, %fullheight% + 4, %fullheight% + 4, 2.5, 2.5, 0, 0, True
+
+#Trees
+AddWall Tree101A, ThinTree, 0, 1890 - 10, -140, 1890 + 10, -140, 24, 24, 2.5, 2.5, 1, 1, True
+AddWall Tree101B, ThinTree, 0, 1890, -140 - 10, 1890, -140 + 10, 24, 24, 2.5, 2.5, 1, 1, True
+AddWall Tree102A, ThinTree, 0, 1840 - 10, -140, 1840 + 10, -140, 24, 24, 2.5, 2.5, 1, 1, True
+AddWall Tree102B, ThinTree, 0, 1840, -140 - 10, 1840, -140 + 10, 24, 24, 2.5, 2.5, 1, 1, True
+AddWall Tree103A, ThinTree, 0, 1790 - 10, -140, 1790 + 10, -140, 24, 24, 2.5, 2.5, 1, 1, True
+AddWall Tree103B, ThinTree, 0, 1790, -140 - 10, 1790, -140 + 10, 24, 24, 2.5, 2.5, 1, 1, True
+AddWall Tree104A, ThinTree, 0, 1740 - 10, -140, 1740 + 10, -140, 24, 24, 2.5, 2.5, 1, 1, True
+AddWall Tree104B, ThinTree, 0, 1740, -140 - 10, 1740, -140 + 10, 24, 24, 2.5, 2.5, 1, 1, True
+AddWall Tree105A, ThinTree, 0, 1690 - 10, -140, 1690 + 10, -140, 24, 24, 2.5, 2.5, 1, 1, True
+AddWall Tree105B, ThinTree, 0, 1690, -140 - 10, 1690, -140 + 10, 24, 24, 2.5, 2.5, 1, 1, True
+
+AddWall Tree106A, coconutpalmtall, 0, 1525, -145, 1555, -145, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree106B, coconutpalmtall, 0, 1445, -145, 1475, -145, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree106C, coconutpalmtall, 0, 1315, -145, 1345, -145, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree106D, coconutpalmtall, 0, 1265, -145, 1295, -145, 35, 35, 2.5, 2.5, 3, 1, True
+
+AddWall Tree107A, coconutpalmtall, 0, 975, -195, 975, -165, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree107B, coconutpalmtall, 0, 975, -245, 975, -215, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree107C, coconutpalmtall, 0, 975, -345, 975, -315, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree107D, coconutpalmtall, 0, 975, -395, 975, -365, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree107E, coconutpalmtall, 0, 935, -435, 965, -435, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree107F, coconutpalmtall, 0, 885, -435, 915, -435, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree107G, coconutpalmtall, 0, 785, -435, 815, -435, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree107H, coconutpalmtall, 0, 735, -435, 765, -435, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree107I, coconutpalmtall, 0, 725, -245, 725, -215, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree107J, coconutpalmtall, 0, 725, -345, 725, -315, 35, 35, 2.5, 2.5, 3, 1, True
+
+<EndFloor>
+
+<Floor 1>
+AddFloor GrassLot101, Grass, 0.5, 1030, 190, 1570, 430, %interfloorheight% - 0.1, %interfloorheight% - 0.1, 0, 0, True
+AddFloor GrassLot102, Grass, 0.5, 1610, -60, 1830, 150, %interfloorheight% - 0.1, %interfloorheight% - 0.1, 0, 0, True
+
+AddFloor Grass101, Grass, 0.5, 1660, -130, 1860, -100, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass102, Grass, 0.5, 1860, -130, 1880, 160, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass103, Grass, 0.5, 1610, -70, 1830, -60, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass104, Grass, 0.5, 1610, 150, 1830, 160, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass105, Grass, 0.5, 1560, -100, 1570, -10, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass106, Grass, 0.5, 1560, 40, 1570, 140, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass107, Grass, 0.5, 1495, 140, 1570, 150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass108, Grass, 0.5, 1260, 140, 1360, 150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass109, Grass, 0.5, 1610, 190, 1900, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass110, Grass, 0.5, 1570, 190, 1580, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass111, Grass, 0.5, 1020, 190, 1030, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass112, Grass, 0.5, 970, 160, 980, 260, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass114, Grass, 0.5, 970, 300, 980, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Sidewalk101, Walkway, 0.5, 1260, 150, 1580, 160, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk102, Walkway, 0.5, 1370, 140, 1480, 150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk103, Walkway, 0.5, 1570, -100, 1580, 150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk104, Walkway, 0.5, 1560, 0, 1570, 30, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk105, Walkway, 0.5, 970, 140, 1160, 160, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk106, Walkway, 0.5, 980, 160, 990, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk107, Walkway, 0.5, 970, 260, 980, 300, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Road101, 1Lane2X, 0.5, 1580, -70, 1610, 160, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road102, SquareX, 0.5, 1580, 160, 1610, 190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road103, 1Lane2X, 0.5, 1020, 160, 1580, 190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road104, SquareX, 0.5, 990, 160, 1020, 190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road105, 1Lane2X, 0.5, 990, 190, 1020, 430, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road106, SquareX, 0.5, 990, 430, 1020, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road107, 1Lane2X, 0.5, 1020, 430, 1580, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road108, 1Lane2X, 0.5, 1580, 190, 1610, 430, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road109, SquareX, 0.5, 1580, 430, 1610, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road110, SquareX, 0.5, 1580, -100, 1610, -70, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road111, 1Lane2X, 0.5, 1610, -100, 1830, -70, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road112, 1Lane2X, 0.5, 1610, 160, 1830, 190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road114, 1Lane2X, 0.5, 1830, -70, 1860, 160, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road115, SquareX, 0.5, 1830, 160, 1860, 190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road116, SquareX, 0.5, 1830, -100, 1860, -70, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road117, 1Lane2X, 0.5, 1860, 160, 1900, 190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road118, SquareX, 0.5, 1900, 160, 1970, 190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road119, 1Lane2X, 0.5, 1610, 430, 1900, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road120, SquareX, 0.5, 1900, 430, 1970, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road121, 2LaneCenter2Z, 0.5, 1900, 190, 1970, 430, %interfloorheight%, %interfloorheight%, False, True, 5, 1, True
+AddFloor Road122, 1Lane2X, 0.5, 710, 430, 990, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road123, 2LaneCenter2Z, 0.5, 1900, 460, 1970, 480, %interfloorheight%, %interfloorheight%, False, True, 0.5, 1, True
+AddFloor Road124, SquareX, 0.5, 1160, 100, 1260, 160, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Lot101, SquareX, 0.5, 1030, 200, 1570, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101A, SquareX, 0.5, 1540, 190, 1570, 200, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101B, SquareX, 0.5, 1470, 190, 1500, 200, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101C, SquareX, 0.5, 1400, 190, 1430, 200, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101D, SquareX, 0.5, 1330, 190, 1360, 200, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101E, SquareX, 0.5, 1330, 190, 1360, 200, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101F, SquareX, 0.5, 1260, 190, 1290, 200, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101G, SquareX, 0.5, 1190, 190, 1220, 200, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101H, SquareX, 0.5, 1120, 190, 1150, 200, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101I, SquareX, 0.5, 1050, 190, 1080, 200, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101J, SquareX, 0.5, 1540, 420, 1570, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101K, SquareX, 0.5, 1470, 420, 1500, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101L, SquareX, 0.5, 1400, 420, 1430, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101M, SquareX, 0.5, 1330, 420, 1360, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101N, SquareX, 0.5, 1330, 420, 1360, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101O, SquareX, 0.5, 1260, 420, 1290, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101P, SquareX, 0.5, 1190, 420, 1220, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101Q, SquareX, 0.5, 1120, 420, 1150, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot101R, SquareX, 0.5, 1050, 420, 1080, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Lot102, SquareX, 0.5, 1620, -60, 1820, 150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot102A, SquareX, 0.5, 1610, -40, 1620, -10, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot102B, SquareX, 0.5, 1610, 30, 1620, 60, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot102C, SquareX, 0.5, 1610, 100, 1620, 130, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot102D, SquareX, 0.5, 1820, -40, 1830, -10, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot102E, SquareX, 0.5, 1820, 30, 1830, 60, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot102F, SquareX, 0.5, 1820, 100, 1830, 130, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor ParkingSpace101, ParkingSpaceXB, 0.5, 1030, 200, 1050, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 22, True
+AddFloor ParkingSpace102, ParkingSpaceXB, 0.5, 1080, 200, 1100, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace103, ParkingSpaceXB, 0.5, 1100, 200, 1120, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 22, True
+AddFloor ParkingSpace104, ParkingSpaceXB, 0.5, 1150, 200, 1170, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace105, ParkingSpaceXB, 0.5, 1170, 200, 1190, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 22, True
+AddFloor ParkingSpace106, ParkingSpaceXB, 0.5, 1220, 200, 1240, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace107, ParkingSpaceXB, 0.5, 1240, 200, 1260, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 22, True
+AddFloor ParkingSpace108, ParkingSpaceXB, 0.5, 1290, 200, 1310, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace109, ParkingSpaceXB, 0.5, 1310, 200, 1330, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 22, True
+AddFloor ParkingSpace110, ParkingSpaceXB, 0.5, 1360, 200, 1380, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace111, ParkingSpaceXB, 0.5, 1380, 200, 1400, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 22, True
+AddFloor ParkingSpace112, ParkingSpaceXB, 0.5, 1430, 200, 1450, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace115, ParkingSpaceXB, 0.5, 1450, 200, 1470, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 22, True
+AddFloor ParkingSpace116, ParkingSpaceXB, 0.5, 1500, 200, 1520, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 22, True
+AddFloor ParkingSpace117, ParkingSpaceXB, 0.5, 1520, 200, 1540, 420, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 22, True
+
+AddFloor ParkingSpace118, ParkingSpaceZB, 0.5, 1620, -60, 1820, -40, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 20, -1, True
+AddFloor ParkingSpace119, ParkingSpaceZB, 0.5, 1620, -10, 1820, 10, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 20, 1, True
+AddFloor ParkingSpace120, ParkingSpaceZB, 0.5, 1620, 10, 1820, 30, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 20, -1, True
+AddFloor ParkingSpace121, ParkingSpaceZB, 0.5, 1620, 60, 1820, 80, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 20, 1, True
+AddFloor ParkingSpace122, ParkingSpaceZB, 0.5, 1620, 80, 1820, 100, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 20, -1, True
+AddFloor ParkingSpace123, ParkingSpaceZB, 0.5, 1620, 130, 1820, 150, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 20, 1, True
+
+
+#Trees
+AddWall Tree101A, coconutpalmmedium, 0, 1565, 100, 1565, 130, 24, 24, 2.5, 2.5, 3, 1, True
+AddWall Tree101B, coconutpalmmedium, 0, 1565, 50, 1565, 80, 24, 24, 2.5, 2.5, 3, 1, True
+AddWall Tree101C, coconutpalmmedium, 0, 1565, -50, 1565, -20, 24, 24, 2.5, 2.5, 3, 1, True
+AddWall Tree102A, coconutpalmmedium, 0, 1265, 145, 1295, 145, 24, 24, 2.5, 2.5, 3, 1, True
+AddWall Tree102B, coconutpalmmedium, 0, 1320, 145, 1350, 145, 24, 24, 2.5, 2.5, 3, 1, True
+AddWall Tree102C, coconutpalmmedium, 0, 1520, 145, 1550, 145, 24, 24, 2.5, 2.5, 3, 1, True
+
+AddWall Tree201A, coconutpalmtall, 0, 975, 215, 975, 245, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree201B, coconutpalmtall, 0, 975, 315, 975, 345, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree201C, coconutpalmtall, 0, 875, 415, 905, 415, 35, 35, 2.5, 2.5, 3, 1, True
+AddWall Tree201D, coconutpalmtall, 0, 765, 415, 825, 415, 35, 35, 2.5, 2.5, 6, 1, True
+AddWall Tree201E, coconutpalmtall, 0, 725, 225, 725, 285, 35, 35, 2.5, 2.5, 6, 1, True
+AddWall Tree201F, coconutpalmtall, 0, 495, 280, 495, 300, 35, 35, 2.5, 2.5, 2, 1, True
+AddWall Tree201G, coconutpalmtall, 0, 250, 365, 270, 365, 35, 35, 2.5, 2.5, 2, 1, True
+AddWall Tree201H, coconutpalmtall, 0, 245, 280, 245, 300, 35, 35, 2.5, 2.5, 2, 1, True
+AddWall Tree201I, coconutpalmtall, 0, 245, 160, 245, 200, 35, 35, 2.5, 2.5, 4, 1, True
+
+<EndFloor>
+
+<Floor 0>
+AddFloor Road201, 1Lane2Z, 0.5, 650, -450, 680, -220, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road202, SquareX, 0.5, 690, -450, 730, -370, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road203, SquareX, 0.5, 650, -480, 680, -450, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road204, 1Lane2Z, 0.5, 390, -450, 420, -240, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road205, SquareX, 0.5, 390, -520, 420, -450, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road206, SquareX, 0.5, 390, -240, 420, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road207, SquareX, 0.5, 650, -220, 680, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road208, 1Lane2Z, 0.5, 420, -220, 650, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road209, SquareX, 0.5, 340, -240, 390, -130, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road210, SquareX, 0.5, 620, -190, 650, -160, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road211, SquareX, 0.5, 520, -190, 550, -160, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road212, SquareX, 0.5, 550, -180, 620, -160, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road214, SquareX, 0.5, 420, -190, 450, -130, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road215, 1Lane2Z, 0.5, 420, -480, 650, -450, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road216, 1Lane2Z, 0.5, 120, -520, 390, -490, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Lot201, SquareX, 0.5, 430, -440, 640, -230, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot201A, SquareX, 0.5, 450, -450, 480, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot201B, SquareX, 0.5, 520, -450, 550, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot201C, SquareX, 0.5, 590, -450, 620, -440, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot201D, SquareX, 0.5, 450, -230, 480, -220, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot201E, SquareX, 0.5, 520, -230, 550, -220, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot201F, SquareX, 0.5, 590, -230, 620, -220, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor ParkingSpace201, ParkingSpaceXB, 0.5, 430, -440, 450, -230, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 21, True
+AddFloor ParkingSpace202, ParkingSpaceXB, 0.5, 480, -440, 500, -230, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 21, True
+AddFloor ParkingSpace203, ParkingSpaceXB, 0.5, 500, -440, 520, -230, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 21, True
+AddFloor ParkingSpace204, ParkingSpaceXB, 0.5, 550, -440, 570, -230, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 21, True
+AddFloor ParkingSpace205, ParkingSpaceXB, 0.5, 570, -440, 590, -230, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 21, True
+AddFloor ParkingSpace206, ParkingSpaceXB, 0.5, 620, -440, 640, -230, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 21, True
+<EndFloor>
+
+<Floor 1>
+AddFloor GrassLot201, Grass, 0.5, 540, 260, 680, 430, %interfloorheight% - 0.1, %interfloorheight% - 0.1, 0, 0, True
+AddFloor GrassLot202, Grass, 0.5, -120, 570, 150, 880, %interfloorheight% - 0.1, %interfloorheight% - 0.1, 0, 0, True
+
+AddFloor Grass201, Grass, 0.5, 870, 410, 970, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass202, Grass, 0.5, 730, 410, 830, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass203, Grass, 0.5, 720, 330, 730, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass204, Grass, 0.5, 720, 210, 730, 290, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass205, Grass, 0.5, 490, 270, 500, 360, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass206, Grass, 0.5, 240, 270, 250, 360, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass207, Grass, 0.5, 240, 150, 250, 210, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass208, Grass, 0.5, 240, 360, 340, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Grass209, Grass, 0.5, 400, 360, 500, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor ConcreteSlab201, Concrete1, 0.5, 490, 110, 730, 210, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Sidewalk201, Walkway, 0.5, 720, 420, 980, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk202, Walkway, 0.5, 710, 230, 720, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk203, Walkway, 0.5, 500, 210, 720, 230, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk204, Walkway, 0.5, 500, 230, 510, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk205, Walkway, 0.5, 230, 420, 510, 430, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk206, Walkway, 0.5, 230, 150, 240, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk207, Walkway, 0.5, 130, 110, 250, 150, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk208, Walkway, 0.5, 130, 150, 170, 180, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk209, Walkway, 0.5, 140, 180, 150, 570, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk210, Walkway, 0.5, -120, 560, 140, 570, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk211, Walkway, 0.5, 170, 150, 230, 180, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk212, Walkway, 0.5, 830, 410, 870, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk214, Walkway, 0.5, 720, 290, 730, 330, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk215, Walkway, 0.5, 490, 210, 500, 270, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk216, Walkway, 0.5, 340, 360, 400, 420, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Sidewalk217, Walkway, 0.5, 240, 210, 250, 270, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Road201, 1Lane2X, 0.5, 680, 260, 710, 430, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road202, 1Lane2X, 0.5, 510, 260, 540, 430, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road203, 1Lane2X, 0.5, 540, 230, 680, 260, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road204, SquareX, 0.5, 510, 230, 540, 260, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road205, SquareX, 0.5, 680, 230, 710, 260, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road206, SquareX, 0.5, 510, 430, 540, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road207, SquareX, 0.5, 680, 430, 710, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road208, 1Lane2X, 0.5, 540, 430, 680, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road209, 1Lane2X, 0.5, 230, 430, 510, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road210, SquareX, 0.5, 150, 430, 230, 460, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road211, 2Lane1X, 0.5, 200, 210, 230, 430, %interfloorheight%, %interfloorheight%, true, true, 3, 1, True
+AddFloor Road212, 2Lane1X, 0.5, 150, 210, 180, 430, %interfloorheight%, %interfloorheight%, true, true, 3, -1, True
+AddFloor Road214, SquareX, 0.5, 180, 180, 200, 210, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road215, SquareX, 0.5, 150, 180, 180, 210, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road216, SquareX, 0.5, 200, 180, 230, 210, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road217, SquareX, 0.5, 150, 570, 230, 600, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road218, 2Lane1X, 0.5, 200, 460, 230, 570, %interfloorheight%, %interfloorheight%, true, true, 1.5, 1, True
+AddFloor Road219, 2Lane1X, 0.5, 150, 460, 180, 570, %interfloorheight%, %interfloorheight%, true, true, 1.5, -1, True
+AddFloor Road220, 1Lane2X, 0.5, -80, 570, 150, 600, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road221, SquareX, 0.5, -110, 570, -80, 600, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road222, 2Lane1X, 0.5, 200, 600, 230, 820, %interfloorheight%, %interfloorheight%, true, true, 4, 1, True
+AddFloor Road223, 2Lane1X, 0.5, 150, 600, 180, 820, %interfloorheight%, %interfloorheight%, true, true, 4, -1, True
+AddFloor Road224, 1Lane2Z, 0.5, -110, 600, -80, 820, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road225, 1Lane2X, 0.5, -80, 820, 150, 850, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road226, SquareX, 0.5, -110, 820, -80, 850, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road227, SquareX, 0.5, 150, 820, 230, 850, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road228, 2Lane1X, 0.5, 200, 850, 230, 910, %interfloorheight%, %interfloorheight%, true, true, 1, 1, True
+AddFloor Road229, 2Lane1X, 0.5, 150, 850, 180, 910, %interfloorheight%, %interfloorheight%, true, true, 1, -1, True
+AddFloor Road230, SquareX, 0.5, 150, 910, 230, 980, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+
+AddFloor Lot201, SquareX, 0.5, 550, 275, 670, 415, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot201A, SquareX, 0.5, 540, 295, 550, 325, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot201B, SquareX, 0.5, 540, 365, 550, 395, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot201C, SquareX, 0.5, 670, 295, 680, 325, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot201D, SquareX, 0.5, 670, 365, 680, 395, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Lot202, SquareX, 0.5, -70, 610, 140, 810, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot202A, SquareX, 0.5, -50, 600, -20, 610, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot202B, SquareX, 0.5, 20, 600, 50, 610, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot202C, SquareX, 0.5, 90, 600, 120, 610, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot202D, SquareX, 0.5, -50, 810, -20, 820, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot202E, SquareX, 0.5, 20, 810, 50, 820, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot202F, SquareX, 0.5, 90, 810, 120, 820, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+
+AddFloor ParkingSpace201, ParkingSpaceZB, 0.5, 550, 275, 670, 295, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 12, -1, True
+AddFloor ParkingSpace202, ParkingSpaceZB, 0.5, 550, 325, 670, 345, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 12, 1, True
+AddFloor ParkingSpace203, ParkingSpaceZB, 0.5, 550, 345, 670, 365, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 12, -1, True
+AddFloor ParkingSpace204, ParkingSpaceZB, 0.5, 550, 395, 670, 415, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 12, 1, True
+
+AddFloor ParkingSpace205, ParkingSpaceXB, 0.5, -70, 610, -50, 810, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 20, True
+AddFloor ParkingSpace206, ParkingSpaceXB, 0.5, -20, 610, 0, 810, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 20, True
+AddFloor ParkingSpace207, ParkingSpaceXB, 0.5, 0, 610, 20, 810, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 20, True
+AddFloor ParkingSpace208, ParkingSpaceXB, 0.5, 50, 610, 70, 810, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 20, True
+AddFloor ParkingSpace209, ParkingSpaceXB, 0.5, 70, 610, 90, 810, %interfloorheight% + 0.05, %interfloorheight% + 0.05, -1, 20, True
+AddFloor ParkingSpace210, ParkingSpaceXB, 0.5, 120, 610, 140, 810, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 1, 20, True
+
+<EndFloor>
+
+<Floor 0>
+AddFloor Road301, 1Lane2Z, 0.5, 90, -490, 120, -220, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road302, 1Lane2Z, 0.5, -120, -560, -90, -220, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road303, 1Lane2X, 0.5, -90, -220, 90, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road304, SquareX, 0.5, 90, -520, 120, -490, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road305, SquareX, 0.5, -120, -590, -90, -560, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road306, SquareX, 0.5, 90, -220, 120, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road307, SquareX, 0.5, -120, -220, -90, -190, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road308, SquareX, 0.5, 90, -590, 120, -560, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road309, 1Lane2X, 0.5, -90, -590, 90, -560, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road310, 1Lane2Z, 0.5, 90, -560, 120, -520, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road311, 1Lane2X, 0.5, -330, -590, -120, -560, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road312, 1Lane2Z, 0.5, -360, -820, -330, -650, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road314, SquareX, 0.5, -370, -650, -330, -540, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road315, 1Lane2X, 0.5, -330, -850, -120, -820, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road316, SquareX, 0.5, -360, -820, -330, -820, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road317, 1Lane2Z, 0.5, -120, -820, -90, -590, %interfloorheight%, %interfloorheight%, true, true, 0, 0, True
+AddFloor Road318, SquareX, 0.5, -120, -850, -90, -820, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Road319, SquareX, 0.5, -360, -850, -330, -820, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Lot301, SquareX, 0.5, -80, -520, 80, -240, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot301A, SquareX, 0.5, -90, -290, -80, -260, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot301B, SquareX, 0.5, -90, -360, -80, -330, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot301C, SquareX, 0.5, -90, -430, -80, -400, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot301D, SquareX, 0.5, -90, -500, -80, -470, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot301E, SquareX, 0.5, 80, -290, 90, -260, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot301F, SquareX, 0.5, 80, -360, 90, -330, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot301G, SquareX, 0.5, 80, -430, 90, -400, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot301H, SquareX, 0.5, 80, -500, 90, -470, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor Lot302, SquareX, 0.5, -320, -810, -130, -600, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot302A, SquareX, 0.5, -330, -650, -320, -620, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot302B, SquareX, 0.5, -330, -720, -320, -690, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot302C, SquareX, 0.5, -330, -790, -320, -760, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot302D, SquareX, 0.5, -130, -650, -120, -620, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot302E, SquareX, 0.5, -130, -720, -120, -690, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor Lot302F, SquareX, 0.5, -130, -790, -120, -760, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+AddFloor ParkingSpace301, ParkingSpaceZB, 0.5, -80, -260, 80, -240, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 16, 1, True
+AddFloor ParkingSpace302, ParkingSpaceZB, 0.5, -80, -310, 80, -290, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 16, -1, True
+AddFloor ParkingSpace303, ParkingSpaceZB, 0.5, -80, -330, 80, -310, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 16, 1, True
+AddFloor ParkingSpace304, ParkingSpaceZB, 0.5, -80, -380, 80, -360, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 16, -1, True
+AddFloor ParkingSpace305, ParkingSpaceZB, 0.5, -80, -400, 80, -380, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 16, 1, True
+AddFloor ParkingSpace306, ParkingSpaceZB, 0.5, -80, -450, 80, -430, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 16, -1, True
+AddFloor ParkingSpace307, ParkingSpaceZB, 0.5, -80, -470, 80, -450, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 16, 1, True
+AddFloor ParkingSpace308, ParkingSpaceZB, 0.5, -80, -520, 80, -500, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 16, -1, True
+
+AddFloor ParkingSpace309, ParkingSpaceZB, 0.5, -320, -620, -130, -600, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 19, 1, True
+AddFloor ParkingSpace310, ParkingSpaceZB, 0.5, -320, -670, -130, -650, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 19, -1, True
+AddFloor ParkingSpace311, ParkingSpaceZB, 0.5, -320, -690, -130, -670, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 19, 1, True
+AddFloor ParkingSpace312, ParkingSpaceZB, 0.5, -320, -740, -130, -720, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 19, -1, True
+AddFloor ParkingSpace315, ParkingSpaceZB, 0.5, -320, -760, -130, -740, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 19, 1, True
+AddFloor ParkingSpace316, ParkingSpaceZB, 0.5, -320, -810, -130, -790, %interfloorheight% + 0.05, %interfloorheight% + 0.05, 19, -1, True
+
+
+
+AddWall DividerWall301, GrayBlockWall, 0, -370, -820, -370, -540, %fullheight% + 4, %fullheight% + 4, 2.5, 2.5, 0, 0, True
+
+
+
+<EndFloor>
+
+<Floor 1>
+
+<EndFloor>
+
+<Floor 0>
+AddWall DividerWall401, GrayBlockWall, 0, -120, 540, -120, 880, %fullheight% + 4, %fullheight% + 4, 2.5, 2.5, 0, 0, True
+AddWall DividerWall402, GrayBlockWall, 0, -120, 880, 150, 880, %fullheight% + 4, %fullheight% + 4, 2.5, 2.5, 0, 0, True
+AddWall DividerWall403, GrayBlockWall, 0, -120, 540, -110, 540, %fullheight% + 4, %fullheight% + 4, 2.5, 2.5, 0, 0, True
+
+<EndFloor>
+
+<Floor 0>
+AddFloor BigGrassEdgeRamp1, Grass, 0.5, 230, 480, 1900, 800, %interfloorheight% + 15, %interfloorheight%, False, True, 0, 0, True
+AddFloor BigGrassEdgeRamp2, Grass, 0.5, 250, 480, 570, 910, %interfloorheight% + 15, %interfloorheight%, True, False, 0, 0, True
+
+<EndFloor>
+
+<Floor 1>
+AddFloor BigGrassEdge1, Grass, 0.5, 230, 460, 1900, 480, %interfloorheight%, %interfloorheight%, 0, 0, True
+AddFloor BigGrassEdge2, Grass, 0.5, 230, 480, 250, 910, %interfloorheight%, %interfloorheight%, 0, 0, True
+
+<EndFloor>
+
