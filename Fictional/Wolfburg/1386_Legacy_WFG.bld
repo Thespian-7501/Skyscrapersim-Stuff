@@ -68,11 +68,11 @@ NB_Map(1)
 
 #Advanced Objects
 #Remove the hashtag before the line below to import the Advanced Objects module (enabling any object listed in the user manual as an Advanced Object (things such as shopfronts, parking, skylights, floor signs and more). This should only be done if you intend to use these objects in your building.
-#NB_ImportAdvanced()
+NB_ImportAdvanced()
 
 #Furniture
 #Remove the hashtag before the line below to import the Furniture module, enabling realistic furniture functions. This should only be done if you intend to use these objects in your building.
-#NB_ImportFurniture()
+NB_ImportFurniture()
 
 #Cars
 #Remove the hashtag before the line below to import the Cars module, enabling realistic randomly generated car models. This should only be done if you intend to add these cars to your building.
@@ -100,6 +100,10 @@ NB_SpawnRotation(0, 0, 0)
 NB_Build(-100, -100, 100, 50) #Main structure
 NB_Atrium(-40, -70, 40, 20, true, true, true, true, 0, 44, true)
 NB_DoorTexture(Door6)
+NB_FloorSigns(0, 44, front) #Freight elevator signage
+
+NB_FloorSigns(-16, -70.5, front) #West elevator signage
+NB_FloorSigns(16, -70.5, front) #East elevator signage
 
 <EndFloors>
 
@@ -120,6 +124,7 @@ NB_Elevator(0, 44, 18, 3, 2, 0, 50, 5, 1, 3, 1, Wall1, true, 1) # Freight
 NB_ElevWallTexture(LiftWall2)
 NB_ElevCeilingTexture(LiftCeiling2)
 NB_ElevFloorTexture(Carpet2)
+NB_ButtonPanelTexture(Trim5)
 
 NB_Elevator(0, 20, 5, 2, 3, 20, -66.5, 5, 1, 3, 2, Wall1, true, 1) #Locals to 20
 
@@ -192,7 +197,7 @@ NB_Door(47, 44, 1, left, left)
 
 #West Block Bathrooms
 NB_Room(-57, -87, -47, -63, true, true, false, true)
-NB_Door(-52, -87, 1, front, left)
+NB_Door(-52, -87, 1, front, left)aaw
 NB_Door(-52, -63, 1, back, left)
 NB_Room(-57, -37, -47, -13, true, true, false, true)
 NB_Door(-52, -37, 1, front, left)
@@ -212,6 +217,9 @@ NB_Door(52, -13, 1, back, right)
 NB_Room(47, 13, 57, 37, true, false, true, true)
 NB_Door(52, 13, 1, front, right)
 NB_Door(52, 37, 1, back, right)
+
+#Furniture in apartments:
+
 
 <EndFloors>
 
